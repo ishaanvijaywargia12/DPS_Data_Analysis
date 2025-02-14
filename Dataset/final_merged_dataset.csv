@@ -1,0 +1,194 @@
+School_ID,School_Name,State,Website,primary_1_to_5,upper_primary_6_to_8,secondary_9_10,higher_secondary_11_12,Overall_Performance_Score,Performance_Category
+18,DPS PATNA,Bihar,http://www.dpspatna.com/,60.7,61.4,62.7,63.9,62.175,Good
+19,DPS PATNA EAST,Bihar,http://www.dpspatnaeast.com/,60.7,61.4,62.7,63.9,62.175,Good
+20,DPS CHANDIGARH,Chandigarh,https://www.dpschd.com/,3.4,2.9,3.1,3.1,3.125,Poor
+21,"DPS ATAL NAGAR, NAVA RAIPUR",Chhattisgarh,https://www.dpsnavaraipur.in/,44.5,44.8,46.1,46.4,45.45,Average
+22,DPS BALCO KORBA,Chhattisgarh,http://www.dpsbalco.com/,44.5,44.8,46.1,46.4,45.45,Average
+23,DPS BHILAI,Chhattisgarh,http://www.dpsbhilai.in/,44.5,44.8,46.1,46.4,45.45,Average
+24,DPS BILASPUR,Chhattisgarh,https://www.dpsbilaspur.com/,44.5,44.8,46.1,46.4,45.45,Average
+25,DPS DURG,Chhattisgarh,http://www.dpsdurg.com/,44.5,44.8,46.1,46.4,45.45,Average
+26,DPS JAGDALPUR,Chhattisgarh,http://dpsjdp.in/,44.5,44.8,46.1,46.4,45.45,Average
+27,DPS KORBA,Chhattisgarh,http://www.dpskorba.in/,44.5,44.8,46.1,46.4,45.45,Average
+28,DPS RAIPUR,Chhattisgarh,http://www.dpsraipur.com/,44.5,44.8,46.1,46.4,45.45,Average
+29,DPS AHMEDABAD,Gujarat,http://www.calorxdps.org/,47,48,47.1,48,47.525,Average
+30,DPS AHMEDABAD EAST,Gujarat,http://www.calorxdpseast.com/,47,48,47.1,48,47.525,Average
+31,DPS Anand,Gujarat,https://dpsanand.com,47,48,47.1,48,47.525,Average
+32,DPS Bharuch,Gujarat,www.dpsbharuch.com,47,48,47.1,48,47.525,Average
+33,DPS GANDHIDHAM,Gujarat,http://www.dpsgandhidham.org/,47,48,47.1,48,47.525,Average
+34,DPS GANDHINAGAR,Gujarat,http://www.dps-gandhinagar.com/,47,48,47.1,48,47.525,Average
+35,DPS GODHRA,Gujarat,,47,48,47.1,48,47.525,Average
+36,"DPS HARNI, VADODARA",Gujarat,http://www.dpsharni.com/,47,48,47.1,48,47.525,Average
+37,DPS  Jamnagar,Gujarat,http://www.dpsjamnagar.edu.in/,47,48,47.1,48,47.525,Average
+38,DPS SURAT,Gujarat,http://www.dpssurat.net/,47,48,47.1,48,47.525,Average
+39,DPS TAPI SURAT,Gujarat,http://www.dpstapi.net/,47,48,47.1,48,47.525,Average
+40,DPS VADODARA,Gujarat,http://www.dpsvadodara.com/,47,48,47.1,48,47.525,Average
+41,DPS VAPI,Gujarat,https://www.dpsvapi.net/,47,48,47.1,48,47.525,Average
+42,DPS Greater Faridabad,Haryana,http://www.dpsgfaridabad.com/,31.1,31.4,30,30,30.625,Average
+43,DPS GURGAON,Haryana,http://dpsgurgaon.org/,31.1,31.4,30,30,30.625,Average
+44,DPS HISAR,Haryana,http://www.dps-hisar.in/,31.1,31.4,30,30,30.625,Average
+45,"DPS International 
+				    Sector -50, Gurgaon",Haryana,http://www.dpsiedge.edu.in/,31.1,31.4,30,30,30.625,Average
+46,DPS Kaithal,Haryana,http://www.dpskaithal.org.in/,31.1,31.4,30,30,30.625,Average
+47,DPS KARNAL,Haryana,http://www.dpskarnal.com/,31.1,31.4,30,30,30.625,Average
+48,DPS Mahender  Garh,Haryana,http://www.dpsmahendrgarh.com/,31.1,31.4,30,30,30.625,Average
+49,DPS MARUTI KUNJ,Haryana,http://www.dpsmarutikunj.org/,31.1,31.4,30,30,30.625,Average
+50,DPS PALWAL,Haryana,http://www.dpspalwal.edu.in/,31.1,31.4,30,30,30.625,Average
+53,DPS REWARI,Haryana,http://www.dpsrewari.com/,31.1,31.4,30,30,30.625,Average
+54,"DPS Sector 84,
+				     Gurugram",Haryana,http://dpsgurugram84.com/,31.1,31.4,30,30,30.625,Average
+55,"DPS Sector 102,
+				    Dwarka Expressway, Gurgaon",Haryana,http://www.dpsgurgaon.in/,31.1,31.4,30,30,30.625,Average
+56,DPS Sikri (Ballabhgarh),Haryana,http://www.dpsballabgarh.edu.in/,31.1,31.4,30,30,30.625,Average
+57,"DPS SUSHANT LOK,
+                    GURGAON",Haryana,http://www.dpssl.net/,31.1,31.4,30,30,30.625,Average
+58,DPS YAMUNA NAGAR,Haryana,http://www.dpsynr.com/,31.1,31.4,30,30,30.625,Average
+63,DPS MANALI,Himachal Pradesh,http://www.dpsmanali.in/,13.4,13.1,13.8,13.6,13.475,Poor
+64,DPS SHIMLA,Himachal Pradesh,https://dpsshimla.com/,13.4,13.1,13.8,13.6,13.475,Poor
+65,DPS ANANTNAG,Jammu & Kashmir,http://www.dpsanantnag.co.in/,47,48,47.1,48,47.525,Average
+66,DPS BARAMULLA,Jammu & Kashmir,http://www.dpsbaramulla.net/,47,48,47.1,48,47.525,Average
+67,DPS BUDGAM,Jammu & Kashmir,http://www.dpsbudgam.com/,47,48,47.1,48,47.525,Average
+68,DPS JAMMU,Jammu & Kashmir,http://www.dpsjammu.com/,47,48,47.1,48,47.525,Average
+69,DPS Kathua,Jammu & Kashmir,http://www.dpskathua.com,47,48,47.1,48,47.525,Average
+70,DPS KATRA,Jammu & Kashmir,http://www.dpskatra.in,47,48,47.1,48,47.525,Average
+71,DPS LEH,Jammu & Kashmir,http://www.dpsleh.com/,47,48,47.1,48,47.525,Average
+72,DPS Nagbani,Jammu & Kashmir,http://www.dpsnagbani.com/,47,48,47.1,48,47.525,Average
+73,DPS RAJOURI,Jammu & Kashmir,NA,47,48,47.1,48,47.525,Average
+74,DPS SRINAGAR,Jammu & Kashmir,http://www.dpssrinagar.com/,47,48,47.1,48,47.525,Average
+75,DPS UDHAMPUR,Jammu & Kashmir,http://www.dpsudhampur.in,47,48,47.1,48,47.525,Average
+77,DPS DHANBAD,Jharkhand,http://www.dpsdhanbad.net/,47.4,47.7,48.4,49.3,48.2,Average
+78,DPS Hazaribagh,Jharkhand,http://www.dpshazaribag.in/,47.4,47.7,48.4,49.3,48.2,Average
+79,"DPS Chas, Bokaro (Mouza – Khamarbendi Bokaro)",Jharkhand,http://www.dpschasbokaro.com,47.4,47.7,48.4,49.3,48.2,Average
+80,DPS RANCHI,Jharkhand,http://www.dpsranchi.com,47.4,47.7,48.4,49.3,48.2,Average
+81,DPS BANGALORE- EAST,Karnataka,http://east.dpsbangalore.edu.in,63.3,63.2,62.4,62.6,62.875,Good
+82,DPS BANGALORE – NORTH,Karnataka,http://east.dpsbangalore.edu.in/,63.3,63.2,62.4,62.6,62.875,Good
+83,DPS BANGALORE - SOUTH,Karnataka,http://www.dpsbangalore.net/,63.3,63.2,62.4,62.6,62.875,Good
+84,DPS BANGALORE WEST,Karnataka,#,63.3,63.2,62.4,62.6,62.875,Good
+85,"DPS Electronic City, Bangalore",Karnataka,http://www.dpsecity.com/,63.3,63.2,62.4,62.6,62.875,Good
+86,DPS MANGALORE,Karnataka,www.dpsmrpl.com,63.3,63.2,62.4,62.6,62.875,Good
+87,DPS Mysore,Karnataka,http://dpsmysore.co.in/,63.3,63.2,62.4,62.6,62.875,Good
+88,DPS VIJAYAPURA,Karnataka,http://www.dpsvijayapura.co.in/,63.3,63.2,62.4,62.6,62.875,Good
+89,DPS Whitefield Bangalore,Karnataka,dpswhitefield.org,63.3,63.2,62.4,62.6,62.875,Good
+90,DPS KOLLAM,Kerala,http://dpskollam.com/,69.4,69.4,68.3,68.5,68.9,Good
+92,"DPS Chhatarpur, Khajuraho Highway",Madhya Pradesh,http://www.dpschhatarpur.org/,43.1,43,43.7,44,43.45,Average
+93,DPS Chhindwada,Madhya Pradesh,NA,43.1,43,43.7,44,43.45,Average
+94,DPS GWALIOR,Madhya Pradesh,http://www.dpsgwalior.com,43.1,43,43.7,44,43.45,Average
+95,DPS INDORE,Madhya Pradesh,NA,43.1,43,43.7,44,43.45,Average
+96,"DPS JABALPUR -
+                          SANSKARDHANI",Madhya Pradesh,#,43.1,43,43.7,44,43.45,Average
+98,DPS NIGAHI,Madhya Pradesh,http://www.dpsnigahi.org/,43.1,43,43.7,44,43.45,Average
+99,DPS RAU INDORE,Madhya Pradesh,http://www.dpsrau.org/,43.1,43,43.7,44,43.45,Average
+100,DPS UJJAIN,Madhya Pradesh,http://dpsujjain.org//,43.1,43,43.7,44,43.45,Average
+101,DPS VIJAIPUR,Madhya Pradesh,http://www.dpsvijaipur.com/,43.1,43,43.7,44,43.45,Average
+102,DPS VINDHYANAGAR,Madhya Pradesh,http://dpsvindhyanagar.edu.in,43.1,43,43.7,44,43.45,Average
+103,DPS Amravati,Maharastra,http://www.dpsamravati.com,47,48,47.1,48,47.525,Average
+104,DPS HINJAWADI,MAHARASHTRA,https://www.dpshinjawadi.com/,47,48,47.1,48,47.525,Average
+105,"DPS Kamptee Road, Nagpur",Maharashtra,http://www.dpsnagpurcity.com/,31.8,31.7,32.2,31.9,31.9,Average
+106,"DPS Lava, Nagpur",Maharashtra,http://www.dpsnagpurcity.com/,31.8,31.7,32.2,31.9,31.9,Average
+107,DPS Mihan,Maharashtra,http://www.dpsmihan.com,31.8,31.7,32.2,31.9,31.9,Average
+108,DPS Nasik,Maharashtra,http://www.dpsnashik.com/,31.8,31.7,32.2,31.9,31.9,Average
+109,DPS Panvel,Maharashtra,http://www.dpspanvel.com/,31.8,31.7,32.2,31.9,31.9,Average
+110,DPS PUNE,Maharashtra,http://www.dpspune.com/,31.8,31.7,32.2,31.9,31.9,Average
+111,DPS KHANAPARA,Meghalaya,http://www.dpskhanapara.com/,0.6,0.6,0.9,0.7,0.7,Poor
+112,DPS DIMAPUR,Nagaland,http://dpsdimapur.org/,2.8,2.4,2.5,2.3,2.5,Poor
+113,DPS DAMANJODI,ODISHA,http://www.dpsdamanjodi.com/,47,48,47.1,48,47.525,Average
+114,DPS Dhenkanal,ODISHA,http://www.dpsdhenkanal.com/,47,48,47.1,48,47.525,Average
+116,DPS NALCO NAGAR,ODISHA,http://dpsnalconagar.org/,47,48,47.1,48,47.525,Average
+117,"DPS PARADIP
+                          REFINARY",ODISHA,http://dpsparadip.edu.in/,47,48,47.1,48,47.525,Average
+118,DPS ROURKELA,ODISHA,http://www.dpsrkl.in,47,48,47.1,48,47.525,Average
+119,DPS Abohar,Punjab,http://www.dps.edu.in/,14.8,15.2,15.5,16.1,15.4,Poor
+120,DPS AMRITSAR,Punjab,http://www.dpsasr.com/,14.8,15.2,15.5,16.1,15.4,Poor
+121,DPS BATHINDA,Punjab,http://www.dpsbathinda.com,14.8,15.2,15.5,16.1,15.4,Poor
+122,DPS Ferozepur,Punjab,http://www.dpsferozepur.com/,14.8,15.2,15.5,16.1,15.4,Poor
+123,DPS Jalandhar,Punjab,http://www.dpsjalandhar.com/,14.8,15.2,15.5,16.1,15.4,Poor
+124,DPS Khanna,Punjab,http://www.dpskhanna.com/,14.8,15.2,15.5,16.1,15.4,Poor
+125,DPS LUDHIANA,Punjab,http://www.dpsludhiana.com/,14.8,15.2,15.5,16.1,15.4,Poor
+126,DPS Mohali,Punjab,http://www.dpsmohali.com/,14.8,15.2,15.5,16.1,15.4,Poor
+127,DPS Pathankot,Punjab,http://www.dpspathankot.com/,14.8,15.2,15.5,16.1,15.4,Poor
+128,DPS Patiala,Punjab,http://www.dpsmohali.com/,14.8,15.2,15.5,16.1,15.4,Poor
+129,DPS Rajpura,Punjab,http://dpsrajpura.com,14.8,15.2,15.5,16.1,15.4,Poor
+130,DPS Sangrur,Punjab,http://www.dpssangrur.com/,14.8,15.2,15.5,16.1,15.4,Poor
+131,DPS ABU ROAD,Rajastahn,http://dpsaburoad.com,47,48,47.1,48,47.525,Average
+132,DPS JODHPUR,Rajasthan,http://www.dpsjodhpur.in/,48.5,48.1,48.7,48.5,48.45,Average
+133,DPS Kota,Rajasthan,http://dpskota.com/,48.5,48.1,48.7,48.5,48.45,Average
+134,"DPS Pali Road,
+                          Jodhpur",Rajasthan,http://dpsjodhpur.org/,48.5,48.1,48.7,48.5,48.45,Average
+135,DPS JAIPUR,Rajasthan,https://www.dpsjaipur.com/,48.5,48.1,48.7,48.5,48.45,Average
+136,DPS UDAIPUR,Rajasthan,https://www.dpsudaipur.com,48.5,48.1,48.7,48.5,48.45,Average
+137,DPS GANGTOK  Commencing from 2025,Sikkim,https://dpsgangtok.com/,36.7,38.9,39.3,38.8,38.425,Average
+138,DPS Coimbatore,Tamil Nadu,https://www.dpscoimbatore.com,67.8,67.4,67.8,67.6,67.65,Good
+139,"DPS Ghatkesar, Hyderabad
+                          East",Telangana,https://www.dpsghatkesar.org.in/,49.6,49.5,49.4,49.4,49.475,Average
+140,DPS HYDERABAD,Telangana,http://www.dpshyderabad.com/,49.6,49.5,49.4,49.4,49.475,Average
+141,DPS KOLLUR,Telangana,https://dpskollur.in/home/,49.6,49.5,49.4,49.4,49.475,Average
+142,"DPS MAHENDRA HILLS,
+                          SECUNDERABAD",Telangana,#,49.6,49.5,49.4,49.4,49.475,Average
+143,"DPS Miyapur
+                          Hyderabad",Telangana,http://www.dpsmiyapur.com/,49.6,49.5,49.4,49.4,49.475,Average
+144,"DPS Nadergul
+                          Hyderabad",Telangana,http://www.dpsnadergul.in/,49.6,49.5,49.4,49.4,49.475,Average
+145,"DPS NACHARAM CAMPUS, SECUNDERABAD",Telangana,http://www.dpssecunderabad.in/,49.6,49.5,49.4,49.4,49.475,Average
+146,"DPS SAINIKPURI, SECUNDERABAD",Telangana,http://www.dps-secunderabad.in/,49.6,49.5,49.4,49.4,49.475,Average
+147,DPS SHAMSHABAD,Telangana,#,49.6,49.5,49.4,49.4,49.475,Average
+148,DPS JAFFERGUDA,Telangana,http://dpsjafferguda.com/,49.6,49.5,49.4,49.4,49.475,Average
+149,DPS Warangal,Telangana,http://www.dpswarangal.in,49.6,49.5,49.4,49.4,49.475,Average
+150,DPS DEHRADUN,Uttrakhand,http://www.dpsdehradun.in/,47,48,47.1,48,47.525,Average
+151,DPS Haldwani,Uttrakhand,http://www.dpshld.com/,47,48,47.1,48,47.525,Average
+152,DPS Kashipur,Uttrakhand,http://www.dpskashipur.edu.in/,47,48,47.1,48,47.525,Average
+153,DPS PHERUPUR,Uttrakhand,http://www.dpspherupur.com/,47,48,47.1,48,47.525,Average
+154,"DPS RANIPUR, HARDWAR",Uttrakhand,http://www.dpshardwar.com/,47,48,47.1,48,47.525,Average
+155,"DPS Daulatpur, Haridwar",Uttrakhand,http://www.dpsdaulatpur.com/,47,48,47.1,48,47.525,Average
+156,DPS Rishikesh,Uttrakhand,http://www.dpsrishikesh.com,47,48,47.1,48,47.525,Average
+157,DPS Roorkee,Uttrakhand,http://www.dpsroorkee.com/,47,48,47.1,48,47.525,Average
+158,DPS Rudrapur,Uttrakhand,http://www.dpsrudrapur.com,47,48,47.1,48,47.525,Average
+159,DPS VIKASNAGAR,Uttrakhand,http://www.dps.ac.in/,47,48,47.1,48,47.525,Average
+160,DPS AGRA,Uttar Pradesh,http://www.dps.ac.in/,54.2,54.7,52.5,53,53.6,Good
+161,DPS ALIGARH,Uttar Pradesh,http://www.dpsaligarh.org/,54.2,54.7,52.5,53,53.6,Good
+162,DPS PRAYAGRAJ,Uttar Pradesh,http://www.dpsallahabad.com/,54.2,54.7,52.5,53,53.6,Good
+163,DPS Azaad Nagar Kanpur,Uttar Pradesh,http://www.dpsazaadnagar.com/,54.2,54.7,52.5,53,53.6,Good
+164,DPS BADAUN,Uttar Pradesh,http://www.dpsbudaun.com,54.2,54.7,52.5,53,53.6,Good
+165,DPS BAREILLY,Uttar Pradesh,NA,54.2,54.7,52.5,53,53.6,Good
+166,DPS Barra Kanpur South,Uttar Pradesh,http://www.dpsbarra.com/,54.2,54.7,52.5,53,53.6,Good
+167,DPS BIJNOR,Uttar Pradesh,http://www.dpsbijnor.com/,54.2,54.7,52.5,53,53.6,Good
+168,"DPS Civil Lines, Aligarh",Uttar Pradesh,http://www.dpsclalg.org/,54.2,54.7,52.5,53,53.6,Good
+169,DPS DADRI,Uttar Pradesh,http://www.dpsvndadri.com/,54.2,54.7,52.5,53,53.6,Good
+170,DPS DEOBAND,Uttar Pradesh,http://www.dpsdeoband.com,54.2,54.7,52.5,53,53.6,Good
+171,DPS ETAH,Uttar Pradesh,http://www.dpsetah.com/,54.2,54.7,52.5,53,53.6,Good
+174,"DPS GOMTI NAGAR
+                          EXTENSION, LUCKNOW",Uttar Pradesh,http://www.dpsgomtinagar.com/,54.2,54.7,52.5,53,53.6,Good
+175,DPS GORAKHPUR,Uttar Pradesh,https://www.dpsgorakhpur.co.in/,54.2,54.7,52.5,53,53.6,Good
+176,DPS HAPUR,Uttar Pradesh,http://www.dpshapur.com/,54.2,54.7,52.5,53,53.6,Good
+178,DPS Hathras,Uttar Pradesh,http://www.dpshathras.org/,54.2,54.7,52.5,53,53.6,Good
+179,DPS LUCKNOW-INDIRA NAGAR,Uttar Pradesh,http://www.dpsindiranagar.com/,54.2,54.7,52.5,53,53.6,Good
+180,DPS INDIRAPURAM,Uttar Pradesh,http://www.dpsindirapuram.com/,54.2,54.7,52.5,53,53.6,Good
+181,DPS Jankipuram,Uttar Pradesh,http://www.dpsjankipuram.com/,54.2,54.7,52.5,53,53.6,Good
+182,DPS Jhansi,Uttar Pradesh,http://www.dpsjhansi.in/,54.2,54.7,52.5,53,53.6,Good
+184,DPS KASHI,Uttar Pradesh,http://www.dpskashi.com/,54.2,54.7,52.5,53,53.6,Good
+185,DPS LUCKNOW - ELDECO,Uttar Pradesh,http://www.dpseldeco.com/,54.2,54.7,52.5,53,53.6,Good
+186,DPS MATHURA,Uttar Pradesh,http://www.dpsmathura.edu.in/,54.2,54.7,52.5,53,53.6,Good
+187,DPS MATHURA REFINERY,Uttar Pradesh,http://www.dpsmrn.org/,54.2,54.7,52.5,53,53.6,Good
+188,DPS Modinagar,Uttar Pradesh,http://www.dpsmodinagar.com,54.2,54.7,52.5,53,53.6,Good
+189,DPS MEERUT,Uttar Pradesh,http://www.dpsmeerut.in,54.2,54.7,52.5,53,53.6,Good
+190,DPS PILIBHIT,Uttar Pradesh,NA,54.2,54.7,52.5,53,53.6,Good
+191,DPS Rajnagar,Uttar Pradesh,http://www.dps.ind.in/,54.2,54.7,52.5,53,53.6,Good
+192,"DPS Rajnagar Extension
+                          (Ghaziabad)",Uttar Pradesh,http://www.dpsrnext.com/,54.2,54.7,52.5,53,53.6,Good
+193,DPS Saharanpur,Uttar Pradesh,http://www.dpssaharanpur.com/,54.2,54.7,52.5,53,53.6,Good
+194,"DPS SIDDHARTHA VIHAR,
+                    GHAZIABAD",Uttar Pradesh,https://www.dpssv.in/,54.2,54.7,52.5,53,53.6,Good
+195,DPS Shikohabad,Uttar Pradesh,www.shikohabaddps.in/,54.2,54.7,52.5,53,53.6,Good
+196,"DPS Sector -132, Expressway,
+                    Gautam Buddh Nagar""",Uttar Pradesh,https://www.dps-gbn.org/,54.2,54.7,52.5,53,53.6,Good
+202,DPS Dooars Ethelbari,West Bengal,http://www.dpsdooars.com/,12.9,12.8,15.7,15.7,14.275,Poor
+203,"DPS Fulbari Jalpaiguri
+                    (Commencing 2018)",West Bengal,https://www.dpsfulbarisiliguri.com/,12.9,12.8,15.7,15.7,14.275,Poor
+204,DPS Howrah (Domjur),West Bengal,https://www.dpshowrah.in/,12.9,12.8,15.7,15.7,14.275,Poor
+205,DPS Asansol,West Bengal,http://www.dpsasansol.com/,12.9,12.8,15.7,15.7,14.275,Poor
+206,"DPS BARASAT, KOLKATA",West Bengal,http://www.dpsmbarasat.in/,12.9,12.8,15.7,15.7,14.275,Poor
+207,DPS Durgapur,West Bengal,https://www.dpsdurgapur.com/,12.9,12.8,15.7,15.7,14.275,Poor
+208,"DPS Joka, Kolkata",West Bengal,http://www.dpsjoka.com/,12.9,12.8,15.7,15.7,14.275,Poor
+209,DPS KOLKATA - MEGACITY,West Bengal,http://www.dpsmegacity.in/,12.9,12.8,15.7,15.7,14.275,Poor
+210,DPS KOLKATA - NEWTOWN,West Bengal,http://www.dpsnewtownkolkata.com/,12.9,12.8,15.7,15.7,14.275,Poor
+211,DPS KOLKATA - RUBY PARK,West Bengal,https://www.dpskolkata.com/,12.9,12.8,15.7,15.7,14.275,Poor
+212,DPS RAMPURHAT,West Bengal,https://www.dpsrampurhat.org/,12.9,12.8,15.7,15.7,14.275,Poor
+213,DPS SILIGURI,West Bengal,http://www.dpssiliguri.com/,12.9,12.8,15.7,15.7,14.275,Poor
