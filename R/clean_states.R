@@ -25,10 +25,10 @@ STATE_REGIONS <- tibble::tribble(
   "Lakshadweep", "South", "UT", "Andaman and Nicobar Islands", "South", "UT",
   "Bihar", "East", "State", "Jharkhand", "East", "State",
   "Odisha", "East", "State", "West Bengal", "East", "State",
-  "Sikkim", "North-East", "State", "Assam", "North-East", "State",
-  "Arunachal Pradesh", "North-East", "State", "Nagaland", "North-East", "State",
-  "Manipur", "North-East", "State", "Mizoram", "North-East", "State",
-  "Tripura", "North-East", "State", "Meghalaya", "North-East", "State"
+  "Sikkim", "Northeast", "State", "Assam", "Northeast", "State",
+  "Arunachal Pradesh", "Northeast", "State", "Nagaland", "Northeast", "State",
+  "Manipur", "Northeast", "State", "Mizoram", "Northeast", "State",
+  "Tripura", "Northeast", "State", "Meghalaya", "Northeast", "State"
 )
 
 # Key used for matching: lower-case letters only, "&" read as "and".

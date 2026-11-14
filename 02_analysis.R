@@ -3,7 +3,7 @@ suppressMessages(library(dplyr))
 source("R/analysis_vars.R"); source("R/analysis.R")
 dir.create("output", showWarnings = FALSE)
 
-panel <- readr::read_csv("data/processed/udise_long.csv", show_col_types = FALSE)
+panel <- readr::read_csv("data/processed/udise_long.csv.gz", show_col_types = FALSE)
 dps   <- readr::read_csv("data/processed/dps_branches.csv", show_col_types = FALSE)
 ap    <- build_analysis_panel(panel, dps)
 readr::write_csv(ap, "data/processed/analysis_panel.csv")

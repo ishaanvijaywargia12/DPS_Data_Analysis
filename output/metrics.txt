@@ -1,0 +1,72 @@
+== UDISE+ files cached and parsed
+# A tibble: 3 × 4
+  year    files parsed_ok cells
+  <chr>   <int>     <int> <dbl>
+1 2019-20   110       110 45372
+2 2020-21   119       119 46694
+3 2021-22   166       166 66489
+
+== Tidy panel (36 states/UTs, India row excluded)
+states: 36  years: 3  state-year-indicator observations: 151571 
+distinct indicator series: 3021 
+# A tibble: 3 × 4
+  year    states indicators observations
+  <chr>    <int>      <int>        <int>
+1 2019-20     36       1194        42300
+2 2020-21     36       1262        45122
+3 2021-22     36       1792        64149
+indicator keys: 3021 | in all 3 years: 234 | in 2 years: 759 | 1 year: 2028 | complete 36x3 (108 obs): 81 
+unit type (all keys)
+count  rate 
+ 2138   883 
+
+== Cleaning log
+# A tibble: 6 × 3
+  step                                                                          
+  <chr>                                                                         
+1 duplicate state rows inside one table column dropped (first kept)             
+2 indicators disambiguated with table id (same title+header in several tables o…
+3 remaining duplicate (year, indicator, state) rows dropped (first kept)        
+4 non-numeric / empty state-row cells dropped                                   
+5 2019-20 DNH + Daman & Diu: count indicators summed into merged UT             
+6 2019-20 DNH / Daman & Diu rows replaced (ratio indicators left missing for me…
+      n detail                                                  
+  <dbl> <chr>                                                   
+1    49 mostly repeated 'India' total rows in 2021-22 sub-tables
+2    69 see indicator labels with [Table x.y]                   
+3     0 identical title+header+table across pages               
+4  1200 e.g. '#', '-', stray header text                        
+5   861 <NA>                                                    
+6  2388 <NA>                                                    
+
+== State-sum vs India-total validation (count indicators)
+series checked: 2789  max relative gap: 2.133196e-05  share within 1%: 1 
+
+== DPS branches
+branches: 177  by source:
+
+legacy_csv    scraped 
+         1        176 
+states/UTs with >=1 branch: 23  raw state spellings: 26  unmapped: 0 
+raw spellings corrected: # A tibble: 6 × 3
+  State_raw       state                 n
+  <chr>           <chr>             <int>
+1 Jammu & Kashmir Jammu and Kashmir    11
+2 MAHARASHTRA     Maharashtra           1
+3 Maharastra      Maharashtra           1
+4 ODISHA          Odisha                5
+5 Rajastahn       Rajasthan             1
+6 Uttrakhand      Uttarakhand          10
+
+== Analysis panel
+rows: 108  states: 36  years: 3  missing cells by variable:
+          ger_sec       dropout_sec transition_sec_hs           ptr_sec 
+                1                 2                 2                 1 
+             elec             water      girls_toilet          computer 
+                1                 1                 1                 1 
+         internet          handwash       infra_index 
+                1                 1                 1 
+states with >=1 DPS branch (2021-22): 23 of 36 
+
+== Report figures
+figure chunks in report.qmd: 15 (plotly: 3 )

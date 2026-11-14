@@ -1,8 +1,8 @@
 state,region,n_years,first,last,slope,outcome
 Andaman and Nicobar Islands,South,3,78.3,68.6,-4.850000000001649,ger_sec
 Andhra Pradesh,South,3,81.4,85.4,2.0000000000004263,ger_sec
-Arunachal Pradesh,North-East,3,62.3,66.5,2.100000000000198,ger_sec
-Assam,North-East,3,74,74.5,0.2499999999999471,ger_sec
+Arunachal Pradesh,Northeast,3,62.3,66.5,2.100000000000198,ger_sec
+Assam,Northeast,3,74,74.5,0.2499999999999471,ger_sec
 Bihar,East,3,58.5,64.9,3.20000000000065,ger_sec
 Chandigarh,North,3,87.6,90.1,1.2500000000002287,ger_sec
 Chhattisgarh,Central,3,86.9,78.3,-4.300000000001422,ger_sec
@@ -20,25 +20,25 @@ Ladakh,North,3,58.2,58.8,0.30000000000004606,ger_sec
 Lakshadweep,South,3,63.1,63.3,0.0999999999987799,ger_sec
 Madhya Pradesh,Central,3,75.5,70,-2.750000000000596,ger_sec
 Maharashtra,West,3,91.4,93.7,1.1500000000002737,ger_sec
-Manipur,North-East,3,73.3,76,1.3500000000002437,ger_sec
-Meghalaya,North-East,3,83.2,85.1,0.9500000000001596,ger_sec
-Mizoram,North-East,3,94.7,93.4,-0.6499999999999572,ger_sec
-Nagaland,North-East,3,58.1,62.2,2.050000000000545,ger_sec
+Manipur,Northeast,3,73.3,76,1.3500000000002437,ger_sec
+Meghalaya,Northeast,3,83.2,85.1,0.9500000000001596,ger_sec
+Mizoram,Northeast,3,94.7,93.4,-0.6499999999999572,ger_sec
+Nagaland,Northeast,3,58.1,62.2,2.050000000000545,ger_sec
 Odisha,East,3,79,80.3,0.6499999999997356,ger_sec
 Puducherry,South,3,80.3,76.1,-2.100000000000609,ger_sec
 Punjab,North,3,103.1,95.1,-4.000000000001891,ger_sec
 Rajasthan,West,3,84.2,79.2,-2.5000000000009144,ger_sec
-Sikkim,North-East,3,99.4,89.1,-5.150000000000971,ger_sec
+Sikkim,Northeast,3,99.4,89.1,-5.150000000000971,ger_sec
 Tamil Nadu,South,3,90.5,95.6,2.5500000000006793,ger_sec
 Telangana,South,3,88,94.1,3.050000000000649,ger_sec
-Tripura,North-East,3,89.5,81.3,-4.100000000000518,ger_sec
+Tripura,Northeast,3,89.5,81.3,-4.100000000000518,ger_sec
 Uttar Pradesh,Central,3,65.8,69.3,1.750000000000537,ger_sec
 Uttarakhand,North,3,91.4,89.6,-0.900000000000329,ger_sec
 West Bengal,East,3,86.3,88.2,0.9499999999999053,ger_sec
 Andaman and Nicobar Islands,South,3,15.7,5,-5.350000000001098,dropout_sec
 Andhra Pradesh,South,3,14.8,16.3,0.7500000000000911,dropout_sec
-Arunachal Pradesh,North-East,3,34.3,11.7,-11.30000000000184,dropout_sec
-Assam,North-East,3,32.3,20.3,-6.000000000001934,dropout_sec
+Arunachal Pradesh,Northeast,3,34.3,11.7,-11.30000000000184,dropout_sec
+Assam,Northeast,3,32.3,20.3,-6.000000000001934,dropout_sec
 Bihar,East,3,21.4,20.5,-0.4499999999998321,dropout_sec
 Chandigarh,North,3,4.7,0,-2.350000000000535,dropout_sec
 Chhattisgarh,Central,3,18.3,9.7,-4.300000000001065,dropout_sec
@@ -56,25 +56,25 @@ Ladakh,North,3,0,4.9,2.4500000000005433,dropout_sec
 Lakshadweep,South,3,6.7,0,-3.3500000000005685,dropout_sec
 Madhya Pradesh,Central,3,23.2,10.1,-6.550000000002477,dropout_sec
 Maharashtra,West,3,15.2,10.7,-2.250000000000434,dropout_sec
-Manipur,North-East,3,9.2,1.3,-3.950000000001359,dropout_sec
-Meghalaya,North-East,3,22.2,21.7,-0.2500000000005756,dropout_sec
-Mizoram,North-East,3,20.4,11.9,-4.2500000000014175,dropout_sec
-Nagaland,North-East,3,21.2,17.5,-1.8500000000009038,dropout_sec
+Manipur,Northeast,3,9.2,1.3,-3.950000000001359,dropout_sec
+Meghalaya,Northeast,3,22.2,21.7,-0.2500000000005756,dropout_sec
+Mizoram,Northeast,3,20.4,11.9,-4.2500000000014175,dropout_sec
+Nagaland,Northeast,3,21.2,17.5,-1.8500000000009038,dropout_sec
 Odisha,East,3,23.6,27.3,1.8500000000012735,dropout_sec
 Puducherry,South,3,7.9,6.3,-0.8000000000001889,dropout_sec
 Punjab,North,3,1.6,17.2,7.8000000000020195,dropout_sec
 Rajasthan,West,3,12.3,7.7,-2.3000000000004954,dropout_sec
-Sikkim,North-East,3,23.2,11.9,-5.650000000001979,dropout_sec
+Sikkim,Northeast,3,23.2,11.9,-5.650000000001979,dropout_sec
 Tamil Nadu,South,3,9.6,4.5,-2.5500000000005953,dropout_sec
 Telangana,South,3,12.3,13.7,0.7000000000000975,dropout_sec
-Tripura,North-East,3,26.7,8.3,-9.200000000003389,dropout_sec
+Tripura,Northeast,3,26.7,8.3,-9.200000000003389,dropout_sec
 Uttar Pradesh,Central,3,14.4,9.7,-2.3500000000006205,dropout_sec
 Uttarakhand,North,3,8.4,5,-1.7000000000006392,dropout_sec
 West Bengal,East,2,15.7,18,2.299999999998644,dropout_sec
 Andaman and Nicobar Islands,South,3,97.13,94.1,-1.514999999999907,transition_sec_hs
 Andhra Pradesh,South,3,74.24,71.7,-1.269999999999973,transition_sec_hs
-Arunachal Pradesh,North-East,3,60.38,83,11.310000000002306,transition_sec_hs
-Assam,North-East,3,51.1,70.6,9.750000000003318,transition_sec_hs
+Arunachal Pradesh,Northeast,3,60.38,83,11.310000000002306,transition_sec_hs
+Assam,Northeast,3,51.1,70.6,9.750000000003318,transition_sec_hs
 Bihar,East,3,55.8,57.8,1.0000000000001181,transition_sec_hs
 Chandigarh,North,3,116.1,116,-0.04999999999867817,transition_sec_hs
 Chhattisgarh,Central,3,72.8,87.4,7.300000000002364,transition_sec_hs
@@ -92,18 +92,18 @@ Ladakh,North,2,93.2,91.5,-1.6999999999989654,transition_sec_hs
 Lakshadweep,South,3,99.69,99.8,0.05499999999997757,transition_sec_hs
 Madhya Pradesh,Central,3,65.32,89.2,11.940000000003945,transition_sec_hs
 Maharashtra,West,3,74.38,79.2,2.4100000000002493,transition_sec_hs
-Manipur,North-East,3,84.79,101.1,8.155000000002886,transition_sec_hs
-Meghalaya,North-East,3,59.46,62.3,1.4200000000010318,transition_sec_hs
-Mizoram,North-East,3,61.41,76.3,7.4450000000022705,transition_sec_hs
-Nagaland,North-East,3,74.56,74.6,0.020000000000341158,transition_sec_hs
+Manipur,Northeast,3,84.79,101.1,8.155000000002886,transition_sec_hs
+Meghalaya,Northeast,3,59.46,62.3,1.4200000000010318,transition_sec_hs
+Mizoram,Northeast,3,61.41,76.3,7.4450000000022705,transition_sec_hs
+Nagaland,Northeast,3,74.56,74.6,0.020000000000341158,transition_sec_hs
 Odisha,East,3,61.24,49.9,-5.670000000001876,transition_sec_hs
 Puducherry,South,3,90.25,89.3,-0.4750000000000745,transition_sec_hs
 Punjab,North,3,87.99,79.2,-4.395000000000351,transition_sec_hs
 Rajasthan,West,3,77.87,86.7,4.415000000001337,transition_sec_hs
-Sikkim,North-East,3,76.96,89.9,6.470000000001326,transition_sec_hs
+Sikkim,Northeast,3,76.96,89.9,6.470000000001326,transition_sec_hs
 Tamil Nadu,South,3,85.85,90.5,2.3250000000006095,transition_sec_hs
 Telangana,South,3,74.15,72.6,-0.7749999999999064,transition_sec_hs
-Tripura,North-East,3,58.39,95.5,18.555000000005197,transition_sec_hs
+Tripura,Northeast,3,58.39,95.5,18.555000000005197,transition_sec_hs
 Uttar Pradesh,Central,3,68.64,80.4,5.880000000001589,transition_sec_hs
 Uttarakhand,North,3,79.91,90.4,5.245000000001794,transition_sec_hs
 West Bengal,East,3,78.65,80,0.6750000000000581,transition_sec_hs

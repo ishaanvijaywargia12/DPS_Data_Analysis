@@ -1,0 +1,88 @@
+- The project is out-of-sync -- use `renv::status()` for details.
+[31m
+
+processing file: report.qmd
+[39m1/57                     
+2/57 [setup]             
+3/57                     
+4/57 [summary-numbers]   
+5/57                     
+6/57 [panel-coverage]    
+7/57                     
+8/57 [cleaning-log]      
+9/57                     
+10/57 [validation]        
+11/57                     
+12/57 [vars-table]        
+13/57                     
+14/57 [fig-dps-bar]       
+15/57                     
+16/57 [fig-dps-map]       
+17/57                     
+18/57 [fig-outcome-dist]  
+19/57                     
+20/57 [fig-choropleth]    
+21/57                     
+22/57 [fig-infra-heat]    
+23/57                     
+24/57 [fig-corr]          
+25/57                     
+26/57 [reg-table]         
+27/57                     
+28/57 [fig-forest]        
+29/57                     
+30/57 [fig-scatter-plotly]
+31/57                     
+32/57 [fig-scatter-all]   
+33/57                     
+34/57 [diag-table]        
+35/57                     
+36/57 [fig-diag]          
+37/57                     
+38/57 [anova-table]       
+39/57                     
+40/57 [fig-region-box]    
+41/57                     
+42/57 [fig-tukey]         
+43/57                     
+44/57 [tukey-sig]         
+45/57                     
+46/57 [region-means]      
+47/57                     
+48/57 [fig-trend-plotly]  
+49/57                     
+50/57 [fig-trend-bars]    
+51/57                     
+52/57 [fig-slope-national]
+53/57                     
+54/57 [trend-table]       
+55/57                     
+56/57 [findings-numbers]  
+57/57                     
+[31moutput file: report.knit.md
+
+[39m[1mpandoc [22m
+  to: html
+  output-file: report.html
+  standalone: true
+  embed-resources: true
+  section-divs: true
+  html-math-method: mathjax
+  wrap: none
+  default-image-extension: png
+  toc: true
+  toc-depth: 2
+  number-sections: true
+  
+[1mmetadata[22m
+  document-css: false
+  link-citations: true
+  date-format: long
+  lang: en
+  title: Do more DPS branches mean better school outcomes? A state-level look at UDISE+ 2019-22
+  subtitle: Scraped UDISE+ panel for 36 states/UTs, DPS branch density, regression, ANOVA and trends
+  theme: cosmo
+  
+Output created: report.html
+
+quarto render report.qmd  6.36s user 0.58s system 80% cpu 8.612 total

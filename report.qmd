@@ -1,0 +1,340 @@
+---
+title: "Do more DPS branches mean better school outcomes? A state-level look at UDISE+ 2019-22"
+subtitle: "Scraped UDISE+ panel for 36 states/UTs, DPS branch density, regression, ANOVA and trends"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    code-fold: true
+    code-tools: true
+    embed-resources: true
+    theme: cosmo
+    fig-width: 8
+    fig-height: 5
+    fig-dpi: 110
+execute:
+  echo: true
+  warning: false
+  message: false
+---
+
+```{r setup}
+library(dplyr); library(tidyr); library(ggplot2); library(plotly); library(scales)
+library(knitr); library(forcats); library(patchwork); library(stringr)
+source("R/clean_states.R"); source("R/geo.R"); source("R/analysis.R"); source("R/analysis_vars.R")
+
+theme_set(theme_minimal(base_size = 12) +
+            theme(plot.title.position = "plot", panel.grid.minor = element_blank()))
+REGION_COLS <- c(North = "#1b6ca8", Central = "#7a5195", West = "#ef8a17",
+                 South = "#2a9d8f", East = "#c0392b", Northeast = "#6b8e23")
+
+panel <- readr::read_csv("data/processed/udise_long.csv.gz", show_col_types = FALSE)
+cat_  <- readr::read_csv("data/processed/indicator_catalog.csv", show_col_types = FALSE)
+dps   <- readr::read_csv("data/processed/dps_branches.csv", show_col_types = FALSE)
+ap    <- readr::read_csv("data/processed/analysis_panel.csv", show_col_types = FALSE)
+clog  <- readr::read_csv("data/processed/cleaning_log.csv", show_col_types = FALSE)
+reg_c <- readr::read_csv("output/regression_coefficients.csv", show_col_types = FALSE)
+reg_d <- readr::read_csv("output/regression_diagnostics.csv", show_col_types = FALSE)
+holm  <- readr::read_csv("output/regression_dps_holm.csv", show_col_types = FALSE)
+an_s  <- readr::read_csv("output/anova_summary.csv", show_col_types = FALSE)
+an_t  <- readr::read_csv("output/anova_tukey.csv", show_col_types = FALSE)
+an_g  <- readr::read_csv("output/anova_group_means.csv", show_col_types = FALSE)
+trend <- readr::read_csv("output/state_trends.csv", show_col_types = FALSE)
+regs  <- readRDS("output/regression_fits.rds")
+shp   <- load_india_states()
+
+cs <- ap |> filter(year == "2021-22")
+st <- panel |> filter(state != "India", state %in% STATE_REGIONS$state)
+fmt_p <- function(p) ifelse(p < 0.001, "<0.001", sprintf("%.3f", p))
+```
+
+## Summary {.unnumbered}
+
+```{r summary-numbers}
+n_states <- n_distinct(st$state); n_years <- n_distinct(st$year)
+n_ind <- n_distinct(st$indicator)
+n_ind3 <- sum(cat_$n_years == 3)
+n_dps <- nrow(dps); n_dps_states <- n_distinct(dps$state)
+d_dps <- holm |> filter(outcome == "dropout_sec")
+```
+
+* **Data.** The pipeline scrapes UDISE+ report tables for **`r n_years` years (2019-20, 2020-21, 2021-22)** and **`r n_states` states/UTs** into a tidy `state, year, indicator, value` panel with **`r comma(n_ind)` distinct indicator series** (`r n_ind3` have identical definitions in all three years), plus **`r n_dps` DPS branches** across **`r n_dps_states` states/UTs**.
+* **DPS density vs outcomes.** After controlling for secondary pupil-teacher ratio and an infrastructure index, DPS branches per million students show **no detectable association** with secondary GER, dropout or transition (e.g. dropout: coefficient `r sprintf("%.2f", d_dps$estimate)` percentage points per branch-per-million, robust *p* = `r fmt_p(d_dps$p_robust)`). Infrastructure and pupil-teacher ratio *are* associated with dropout and transition.
+* **Regions.** One-way ANOVA finds regional differences in secondary dropout (*p* = `r fmt_p(an_s$p[an_s$outcome=="dropout_sec"])`) driven by North vs East in Tukey's test, but the result is fragile (Welch *p* = `r fmt_p(an_s$welch_p[an_s$outcome=="dropout_sec"])`).
+* This is a 36-observation, observational, state-level analysis. Nothing here is causal.
+
+# Data and method
+
+## Sources
+
+| Source | What | How |
+|---|---|---|
+| UDISE+ report tables 2019-20, 2020-21, 2021-22 | PDF tables converted to CSV in the public repo `gsidhu/udise-csv-data` (data owned by DoSEL, MoE, GoI) | GitHub API listing + `httr` download, cached to `data/raw/udise/` |
+| DPS branch list | `dpsfamily.org/school-in-india1..10.html` | `rvest`; the live site returned HTTP 500 on the day of the rebuild, so pages were fetched from the Internet Archive snapshots (source of each page in `data/raw/dps/_sources.csv`) and the one branch missing from the snapshots was restored from the originally committed dataset |
+| State boundaries | district polygons from `udit-001/india-maps-data`, dissolved to 36 states/UTs | `sf` |
+
+## Tidy panel
+
+```{r panel-coverage}
+cov <- st |> group_by(year) |>
+  summarise(states = n_distinct(state), indicators = n_distinct(indicator), observations = n())
+kable(cov, format.args = list(big.mark = ","), caption = "Panel coverage by year (India national rows excluded).")
+```
+
+The UDISE+ tables come from PDFs, so layouts differ between years. The parser is layout-agnostic (state rows are found by name, multi-level headers are rebuilt) and **every** step is logged:
+
+```{r cleaning-log}
+kable(clog, format.args = list(big.mark = ","), caption = "Cleaning log (data/processed/cleaning_log.csv).")
+```
+
+State names are standardised with a lookup table (e.g. *Maharastra*, *MAHARASHTRA*, *Rajastahn*, *Uttrakhand*, *Jammu & Kashmir*, *Daman and Diu and Dadra and Nagar Haveli*). 2019-20 reports Dadra & Nagar Haveli and Daman & Diu separately (merged from 2020): additive counts were summed, and ratio indicators for the merged UT are left missing in 2019-20 rather than invented.
+
+**Validation.** For every additive (count) indicator that has an "India" row, the sum of the 36 states equals the India total within 0.003%:
+
+```{r validation}
+v <- panel |> filter(unit == "count") |> group_by(year, indicator) |>
+  summarise(india = value[state == "India"][1], n = sum(state != "India"),
+            s = sum(value[state != "India"]), .groups = "drop") |>
+  filter(!is.na(india), n == 36, india > 0) |> mutate(rel = abs(s - india) / india)
+tibble(`series checked` = nrow(v), `max relative gap` = max(v$rel),
+       `share within 1%` = mean(v$rel <= 0.01)) |> kable(digits = 6)
+```
+
+## Analysis variables
+
+The 3,000+ series are too heterogeneous to model directly, so ten comparable variables were selected by pattern and each had to match **exactly one** series per year (asserted in `R/analysis_vars.R`, checked against raw rows):
+
+```{r vars-table}
+readr::read_csv("output/analysis_variable_sources.csv", show_col_types = FALSE) |>
+  distinct(var) |> left_join(ANALYSIS_VARS |> select(var, label), by = "var") |>
+  mutate(label = coalesce(label, "Total enrolment, pre-primary to 12 (DPS-density denominator)")) |>
+  kable(col.names = c("variable", "definition"))
+```
+
+* **Outcomes**: secondary GER, secondary dropout rate, secondary-to-higher-secondary transition rate.
+* **Controls**: secondary pupil-teacher ratio and an **infrastructure index** = mean of six "% of schools with ..." indicators (electricity, drinking water, girls' toilet, computers, internet, hand-wash).
+* **DPS density** = DPS branches per million enrolled students (same year). The branch list is a single snapshot (2024-25), so density is time-invariant while outcomes are 2019-22.
+* **Regions** use a standard six-zone grouping chosen by the analyst (North, Central, West, South, East, Northeast).
+
+# Descriptive results
+
+## DPS branches
+
+```{r fig-dps-bar, fig.cap="DPS branches per state/UT in the scraped list."}
+dps |> count(state) |> ggplot(aes(n, fct_reorder(state, n))) +
+  geom_col(fill = "#1b6ca8") + geom_text(aes(label = n), hjust = -0.2, size = 3.3) +
+  labs(x = "DPS branches", y = NULL,
+       title = sprintf("%d branches in %d states/UTs", nrow(dps), n_distinct(dps$state)),
+       subtitle = "The list has no branches for Delhi and several other states, so zero may mean 'not listed'") +
+  coord_cartesian(clip = "off") + scale_x_continuous(expand = expansion(mult = c(0, .1)))
+```
+
+```{r fig-dps-map, fig.cap="DPS branches per million students by state/UT (2021-22 enrolment)."}
+shp |> left_join(cs, by = "state") |>
+  ggplot() + geom_sf(aes(fill = dps_per_million_students), colour = "white", linewidth = .2) +
+  scale_fill_viridis_c(option = "mako", direction = -1, name = "per million\nstudents") +
+  labs(title = "DPS branch density", subtitle = "Zero where no branch is listed") +
+  theme_void(base_size = 12) + theme(plot.title.position = "plot")
+```
+
+## Outcomes in 2021-22
+
+```{r fig-outcome-dist, fig.cap="Distribution across the 36 states/UTs of the three outcomes (2021-22).", fig.height=3.6}
+cs |> pivot_longer(c(ger_sec, dropout_sec, transition_sec_hs), names_to = "o", values_to = "v") |>
+  mutate(o = OUTCOMES[o]) |>
+  ggplot(aes(v)) + geom_histogram(bins = 12, fill = "#2a9d8f", colour = "white") +
+  facet_wrap(~o, scales = "free_x") + labs(x = NULL, y = "states/UTs")
+```
+
+```{r fig-choropleth, fig.cap="Interactive choropleth: secondary dropout rate, 2021-22 (hover for values).", fig.height=6}
+m <- shp |> left_join(cs, by = "state") |>
+  mutate(tip = sprintf("%s<br>Dropout: %.1f%%<br>PTR: %.0f<br>DPS branches: %d", state, dropout_sec, ptr_sec, dps_branches))
+ggplotly(
+  ggplot(m) + geom_sf(aes(fill = dropout_sec, text = tip), colour = "white", linewidth = .2) +
+    scale_fill_viridis_c(option = "rocket", direction = -1, name = "dropout %") +
+    labs(title = "Secondary dropout rate (2021-22)") + theme_void(),
+  tooltip = "text")
+```
+
+```{r fig-infra-heat, fig.cap="Infrastructure indicators by state/UT, 2021-22 (percent of schools).", fig.height=7.5}
+cs |> select(state, region, all_of(INFRA_VARS)) |>
+  pivot_longer(all_of(INFRA_VARS), names_to = "var", values_to = "v") |>
+  mutate(var = factor(var, INFRA_VARS), state = fct_reorder(state, v, mean)) |>
+  ggplot(aes(var, state, fill = v)) + geom_tile(colour = "white") +
+  scale_fill_viridis_c(option = "viridis", name = "% of schools") +
+  labs(x = NULL, y = NULL) + theme(axis.text.x = element_text(angle = 30, hjust = 1))
+```
+
+```{r fig-corr, fig.cap="Correlations between outcomes, controls and DPS density (2021-22).", fig.height=5.2}
+vars <- c("ger_sec", "dropout_sec", "transition_sec_hs", "ptr_sec", "infra_index", "dps_per_million_students")
+cm <- cor(cs[vars], use = "pairwise.complete.obs") |> as.data.frame() |>
+  tibble::rownames_to_column("a") |> pivot_longer(-a, names_to = "b", values_to = "r")
+ggplot(cm, aes(a, b, fill = r)) + geom_tile(colour = "white") + geom_text(aes(label = sprintf("%.2f", r)), size = 3.3) +
+  scale_fill_gradient2(low = "#c0392b", mid = "white", high = "#1b6ca8", limits = c(-1, 1)) +
+  labs(x = NULL, y = NULL) + theme(axis.text.x = element_text(angle = 30, hjust = 1))
+```
+
+# Q1: Do states with more DPS branches have better secondary outcomes?
+
+Model (one per outcome, 2021-22, *n* = 36): `outcome ~ DPS per million students + secondary PTR + infrastructure index`, OLS with HC3-robust standard errors.
+
+```{r reg-table}
+reg_c |> filter(spec == "main", term != "(Intercept)") |>
+  mutate(outcome = OUTCOMES[outcome],
+         term = c(dps_per_million_students = "DPS per million students", ptr_sec = "Secondary PTR",
+                  infra_index = "Infrastructure index")[term],
+         `95% CI` = sprintf("[%.2f, %.2f]", ci_low, ci_high)) |>
+  select(Outcome = outcome, Term = term, Estimate = estimate, `Robust SE` = se_robust,
+         `p (robust)` = p_robust, `p (OLS)` = p_ols, `95% CI (OLS)` = `95% CI`) |>
+  kable(digits = 3, caption = "Regression coefficients (outcome units: percentage points, or pupils per teacher).")
+reg_d |> filter(spec == "main") |>
+  transmute(Outcome = OUTCOMES[outcome], n, `R²` = r2, `adj. R²` = adj_r2, `F-test p` = f_p) |>
+  kable(digits = 3, caption = "Model fit.")
+holm |> transmute(Outcome = OUTCOMES[outcome], `DPS coef.` = estimate, `robust p` = p_robust, `Holm-adjusted p` = p_holm) |>
+  kable(digits = 3, caption = "DPS coefficient, adjusted for testing three outcomes.")
+```
+
+```{r fig-forest, fig.cap="DPS-density coefficient with 95% CI (OLS) in every specification.", fig.height=4.2}
+reg_c |> filter(term == "dps_per_million_students", !is.na(ci_low)) |>
+  mutate(outcome = OUTCOMES[outcome]) |>
+  ggplot(aes(estimate, spec)) + geom_vline(xintercept = 0, linetype = 2, colour = "grey50") +
+  geom_pointrange(aes(xmin = ci_low, xmax = ci_high), colour = "#1b6ca8") +
+  facet_wrap(~outcome, ncol = 1) + labs(x = "coefficient on DPS branches per million students", y = NULL)
+```
+
+```{r fig-scatter-plotly, fig.cap="Interactive: DPS density vs secondary dropout (2021-22). Bubble size = enrolment.", fig.height=5.5}
+p <- ggplot(cs, aes(dps_per_million_students, dropout_sec, colour = region, size = enrolment_total / 1e6,
+                    text = sprintf("%s<br>DPS/million: %.2f<br>Dropout: %.1f%%<br>PTR: %.0f", state, dps_per_million_students, dropout_sec, ptr_sec))) +
+  geom_point(alpha = .8) + scale_colour_manual(values = REGION_COLS) + scale_size(range = c(2, 9), guide = "none") +
+  geom_smooth(mapping = aes(dps_per_million_students, dropout_sec), data = cs, method = "lm", se = FALSE,
+              colour = "grey30", linewidth = .6, inherit.aes = FALSE) +
+  labs(x = "DPS branches per million students", y = "Secondary dropout rate (%)", colour = NULL)
+ggplotly(p, tooltip = "text")
+```
+
+```{r fig-scatter-all, fig.cap="The same relationship for all three outcomes (OLS line, no controls).", fig.height=3.8}
+cs |> pivot_longer(c(ger_sec, dropout_sec, transition_sec_hs), names_to = "o", values_to = "v") |>
+  mutate(o = OUTCOMES[o]) |>
+  ggplot(aes(dps_per_million_students, v)) + geom_point(aes(colour = region), size = 2) +
+  geom_smooth(method = "lm", colour = "grey30", fill = "grey85") +
+  scale_colour_manual(values = REGION_COLS) + facet_wrap(~o, scales = "free_y") +
+  labs(x = "DPS branches per million students", y = NULL, colour = NULL)
+```
+
+## Assumption checks
+
+```{r diag-table}
+reg_d |> filter(spec == "main") |>
+  transmute(Outcome = OUTCOMES[outcome], `Shapiro-Wilk p (residuals)` = shapiro_p,
+            `Breusch-Pagan p` = breusch_pagan_p, `max VIF` = max_vif,
+            `max Cook's D` = max_cooks, `obs. with D > 4/n` = n_cooks_gt_4n) |>
+  kable(digits = 3, caption = "Residual diagnostics.")
+```
+
+```{r fig-diag, fig.cap="Diagnostic plots for the dropout model: residuals vs fitted, normal Q-Q, and Cook's distance.", fig.height=3.8}
+fit <- regs$dropout_sec$fit
+d <- tibble(fitted = fitted(fit), resid = resid(fit), std = rstandard(fit),
+            cook = cooks.distance(fit), state = cs$state)
+p1 <- ggplot(d, aes(fitted, resid)) + geom_hline(yintercept = 0, linetype = 2) + geom_point(colour = "#1b6ca8") +
+  geom_smooth(se = FALSE, colour = "#c0392b", linewidth = .6) + labs(title = "Residuals vs fitted")
+p2 <- ggplot(d, aes(sample = std)) + stat_qq(colour = "#1b6ca8") + stat_qq_line(colour = "#c0392b") + labs(title = "Normal Q-Q")
+p3 <- ggplot(d, aes(seq_along(cook), cook)) + geom_col(fill = "#2a9d8f") + geom_hline(yintercept = 4 / nrow(d), linetype = 2) +
+  labs(title = "Cook's distance", x = "observation", y = NULL)
+p1 + p2 + p3
+```
+
+# Q2: Do outcomes differ by region?
+
+```{r anova-table}
+an_s |> transmute(Outcome = OUTCOMES[outcome], `F(5,30)` = F, `p (ANOVA)` = p, `η²` = eta_sq,
+                  `Shapiro p (resid.)` = shapiro_resid_p, `Levene p` = levene_p,
+                  `Welch p` = welch_p, `Kruskal-Wallis p` = kruskal_p) |>
+  kable(digits = 3, caption = "One-way ANOVA by region (2021-22) with assumption checks and robust alternatives.")
+```
+
+```{r fig-region-box, fig.cap="Outcomes by region (each point is a state/UT).", fig.height=4}
+cs |> pivot_longer(c(ger_sec, dropout_sec, transition_sec_hs), names_to = "o", values_to = "v") |>
+  mutate(o = OUTCOMES[o]) |>
+  ggplot(aes(fct_reorder(region, v, median), v, fill = region)) +
+  geom_boxplot(alpha = .5, outlier.shape = NA) + geom_jitter(width = .12, size = 1.6) +
+  scale_fill_manual(values = REGION_COLS, guide = "none") + facet_wrap(~o, scales = "free_y") +
+  labs(x = NULL, y = NULL) + theme(axis.text.x = element_text(angle = 30, hjust = 1))
+```
+
+```{r fig-tukey, fig.cap="Tukey HSD 95% simultaneous intervals for all region pairs.", fig.height=6.5}
+an_t |> mutate(outcome = OUTCOMES[outcome]) |>
+  ggplot(aes(diff, fct_reorder(pair, diff), colour = p_adj < .05)) + geom_vline(xintercept = 0, linetype = 2) +
+  geom_pointrange(aes(xmin = lwr, xmax = upr), size = .3) +
+  scale_colour_manual(values = c(`FALSE` = "grey55", `TRUE` = "#c0392b"), name = "p(adj) < .05") +
+  facet_wrap(~outcome, scales = "free_x") + labs(x = "difference in means", y = NULL)
+```
+
+```{r tukey-sig}
+an_t |> filter(p_adj < .05) |> mutate(outcome = OUTCOMES[outcome]) |>
+  select(Outcome = outcome, Pair = pair, Difference = diff, Lower = lwr, Upper = upr, `p (adj)` = p_adj) |>
+  kable(digits = 3, caption = "Region pairs significant at 5% after Tukey adjustment.")
+```
+
+```{r region-means}
+an_g |> filter(outcome == "dropout_sec") |> select(region, n, mean, sd) |>
+  kable(digits = 2, caption = "Secondary dropout rate by region, 2021-22 (group sizes are small: 3 to 8 states).")
+```
+
+# Q3: Trends 2019-20 to 2021-22
+
+```{r fig-trend-plotly, fig.cap="Interactive: secondary GER by state/UT over the three UDISE+ years (hover; double-click a legend entry to isolate a region).", fig.height=5.5}
+p <- ap |> filter(!is.na(ger_sec)) |>
+  ggplot(aes(year, ger_sec, group = state, colour = region,
+             text = sprintf("%s<br>%s<br>GER %.1f", state, year, ger_sec))) +
+  geom_line(alpha = .7) + geom_point(size = 1.2) + scale_colour_manual(values = REGION_COLS) +
+  labs(x = NULL, y = "Secondary GER (%)", colour = NULL)
+ggplotly(p, tooltip = "text")
+```
+
+```{r fig-trend-bars, fig.cap="Fastest-improving states (slope of a straight line through the three years; only states with all three years).", fig.height=4.4}
+top <- bind_rows(
+  trend |> filter(outcome == "ger_sec", n_years == 3) |> arrange(desc(slope)) |> head(8) |> mutate(panel = "Secondary GER: largest rise (pp/yr)"),
+  trend |> filter(outcome == "dropout_sec", n_years == 3) |> arrange(slope) |> head(8) |> mutate(panel = "Secondary dropout: largest fall (pp/yr)"))
+ggplot(top, aes(slope, fct_reorder(state, abs(slope)), fill = region)) + geom_col() +
+  scale_fill_manual(values = REGION_COLS) + facet_wrap(~panel, scales = "free") + labs(x = "change per year", y = NULL, fill = NULL)
+```
+
+```{r fig-slope-national, fig.cap="Median state value of each outcome by year.", fig.height=3.4}
+ap |> pivot_longer(c(ger_sec, dropout_sec, transition_sec_hs), names_to = "o", values_to = "v") |>
+  mutate(o = OUTCOMES[o]) |> group_by(year, o) |> summarise(med = median(v, na.rm = TRUE), .groups = "drop") |>
+  ggplot(aes(year, med, group = o)) + geom_line(colour = "#1b6ca8") + geom_point(size = 2.5, colour = "#1b6ca8") +
+  facet_wrap(~o, scales = "free_y") + labs(x = NULL, y = "median across states/UTs")
+```
+
+```{r trend-table}
+trend |> filter(outcome == "ger_sec", n_years == 3) |> arrange(desc(slope)) |> head(5) |>
+  select(State = state, Region = region, `GER 2019-20` = first, `GER 2021-22` = last, `Slope (pp/yr)` = slope) |>
+  kable(digits = 2, caption = "Five largest secondary-GER gains per year.")
+```
+
+Trends use only three points per state, span the COVID-19 period, and the Dadra & Nagar Haveli and Daman & Diu UT has no 2019-20 ratios (merger), so it is excluded from the rankings.
+
+# Findings
+
+```{r findings-numbers}
+r_d <- reg_c |> filter(spec == "main", outcome == "dropout_sec")
+g <- function(df, t) df |> filter(term == t)
+n_pos <- sum(cs$dps_branches > 0)
+t3 <- trend |> filter(n_years == 3)
+top_ger  <- t3 |> filter(outcome == "ger_sec") |> arrange(desc(slope)) |> head(3) |> pull(state)
+top_drop <- t3 |> filter(outcome == "dropout_sec") |> arrange(slope) |> head(2) |> pull(state)
+```
+
+1. **DPS branch density is not associated with secondary outcomes** once PTR and infrastructure are controlled (Holm-adjusted *p* between `r fmt_p(min(holm$p_holm))` and `r fmt_p(max(holm$p_holm))` across the three outcomes; confidence intervals include zero and the sign flips across specifications), and this holds in the pooled 3-year model with state-clustered errors. The power is low: 36 states, of which `r n_pos` have any listed branch.
+2. **Infrastructure and staffing matter more.** Each extra point of the infrastructure index goes with `r sprintf("%.2f", g(r_d, "infra_index")$estimate)` pp lower dropout (robust *p* = `r fmt_p(g(r_d, "infra_index")$p_robust)`); each extra pupil per teacher goes with `r sprintf("%.2f", g(r_d, "ptr_sec")$estimate)` pp higher dropout (*p* = `r fmt_p(g(r_d, "ptr_sec")$p_robust)`).
+3. **Regions differ for dropout and transition,** mainly North vs East (Tukey), though Welch/Kruskal tests give mixed support, so treat it as suggestive.
+4. **Access is rising almost everywhere;** `r paste(top_ger, collapse = ", ")` gained most in secondary GER, and `r paste(top_drop, collapse = " and ")` cut dropout the most (states with all three years).
+
+# Limitations
+
+* **Ecological and observational.** State-level aggregates (n = 36) cannot support claims about individual DPS schools; associations are not causal, and richer states may both attract DPS branches and have better outcomes.
+* **DPS data.** The branch list is a single 2024-25 snapshot of branches listed on dpsfamily.org (not all Delhi Public Schools in India); the live site was down, so Internet Archive copies were used. Zero branches can mean "not listed".
+* **Source quality.** UDISE+ tables were converted from PDFs by a third party; headers are sometimes garbled. The parser was validated by state sums matching India totals, and the ten analysis variables were checked by hand against raw rows, but the 3,000+ other series are not individually verified. 2019-20 is missing ratio values for the merged Dadra & Nagar Haveli and Daman & Diu.
+* **Definitions drift.** Same-named indicators can change definition between years (e.g. the library indicator, excluded from the infrastructure index). UDISE+ population denominators also change between years.
+* **Multiple testing.** Three outcomes were tested; DPS p-values are Holm-adjusted. Region sample sizes are small (3 to 8), and the ANOVA/Tukey result is not robust to Welch's test.

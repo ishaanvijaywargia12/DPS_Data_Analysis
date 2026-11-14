@@ -8,10 +8,13 @@ load_india_states <- function(path = "data/raw/geo/india_states.geojson", tol = 
   g <- st_read(path, quiet = TRUE) |> st_make_valid()
   g$state <- standardize_state(g$st_nm)
   stopifnot(!anyNA(g$state))
-  sf_use_s2(FALSE)
+  suppressMessages(sf_use_s2(FALSE))
   out <- g |> group_by(state) |> summarise(geometry = st_union(geometry), .groups = "drop") |>
     st_transform(7755)                        # India Albers (metres) for simplification
-  out <- st_simplify(out, dTolerance = tol, preserveTopology = TRUE) |> st_transform(4326)
+  out <- st_simplify(out, dTolerance = tol, preserveTopology = TRUE) |>
+    st_make_valid() |> st_collection_extract("POLYGON") |>
+    group_by(state) |> summarise(geometry = st_union(geometry), .groups = "drop") |>
+    st_cast("MULTIPOLYGON") |> st_transform(4326)
   stopifnot(setequal(out$state, STATE_REGIONS$state))
   out
 }

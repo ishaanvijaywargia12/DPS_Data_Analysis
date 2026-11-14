@@ -1,4 +1,3 @@
-- The project is out-of-sync -- use `renv::status()` for details.
 analysis panel: 108 state-years; 36 states/UTs; 3 years
 
 == Regression main spec (2021-22, n= 36 )
@@ -54,33 +53,33 @@ analysis panel: 108 state-years; 36 states/UTs; 3 years
 
 == Tukey (p_adj<0.05)
 # A tibble: 2 × 6
-  pair         diff     lwr    upr    p_adj outcome          
-  <chr>       <dbl>   <dbl>  <dbl>    <dbl> <chr>            
-1 North-East -13.11 -23.69  -2.533 0.008504 dropout_sec      
-2 North-East  26.51   4.977 48.05  0.009074 transition_sec_hs
+  pair           diff     lwr    upr    p_adj outcome          
+  <chr>         <dbl>   <dbl>  <dbl>    <dbl> <chr>            
+1 North - East -13.11 -23.69  -2.533 0.008504 dropout_sec      
+2 North - East  26.51   4.977 48.05  0.009074 transition_sec_hs
 
 == Group means
 # A tibble: 18 × 5
-   region         n   mean      sd outcome          
-   <fct>      <int>  <dbl>   <dbl> <chr>            
- 1 Central        3 72.53   5.006  ger_sec          
- 2 East           4 75.45  10.76   ger_sec          
- 3 North          8 86.76  18.03   ger_sec          
- 4 North-East     8 78.51  10.81   ger_sec          
- 5 South          8 84.46  13.48   ger_sec          
- 6 West           5 81.22   7.712  ger_sec          
- 7 Central        3  9.833  0.2309 dropout_sec      
- 8 East           4 18.77   7.439  dropout_sec      
- 9 North          8  5.662  5.133  dropout_sec      
-10 North-East     8 13.08   6.679  dropout_sec      
-11 South          8  8.25   5.857  dropout_sec      
-12 West           5 10.96   4.026  dropout_sec      
-13 Central        3 85.67   4.649  transition_sec_hs
-14 East           4 67.88  16.59   transition_sec_hs
-15 North          8 94.39  10.51   transition_sec_hs
-16 North-East     8 81.66  13.17   transition_sec_hs
-17 South          8 84.55  11.53   transition_sec_hs
-18 West           5 83.04   7.455  transition_sec_hs
+   region        n   mean      sd outcome          
+   <fct>     <int>  <dbl>   <dbl> <chr>            
+ 1 Central       3 72.53   5.006  ger_sec          
+ 2 East          4 75.45  10.76   ger_sec          
+ 3 North         8 86.76  18.03   ger_sec          
+ 4 Northeast     8 78.51  10.81   ger_sec          
+ 5 South         8 84.46  13.48   ger_sec          
+ 6 West          5 81.22   7.712  ger_sec          
+ 7 Central       3  9.833  0.2309 dropout_sec      
+ 8 East          4 18.77   7.439  dropout_sec      
+ 9 North         8  5.662  5.133  dropout_sec      
+10 Northeast     8 13.08   6.679  dropout_sec      
+11 South         8  8.25   5.857  dropout_sec      
+12 West          5 10.96   4.026  dropout_sec      
+13 Central       3 85.67   4.649  transition_sec_hs
+14 East          4 67.88  16.59   transition_sec_hs
+15 North         8 94.39  10.51   transition_sec_hs
+16 Northeast     8 81.66  13.17   transition_sec_hs
+17 South         8 84.55  11.53   transition_sec_hs
+18 West          5 83.04   7.455  transition_sec_hs
 
 == Trends: top 5 improving
 # A tibble: 5 × 7
@@ -92,10 +91,10 @@ analysis panel: 108 state-years; 36 states/UTs; 3 years
 4 Telangana  South        3  88    94.1 3.050 ger_sec
 5 Tamil Nadu South        3  90.5  95.6 2.550 ger_sec
 # A tibble: 5 × 7
-  state                                    region     n_years first  last   slope outcome    
-  <chr>                                    <chr>        <int> <dbl> <dbl>   <dbl> <chr>      
-1 Dadra and Nagar Haveli and Daman and Diu West             2  22.4   9.5 -12.90  dropout_sec
-2 Arunachal Pradesh                        North-East       3  34.3  11.7 -11.30  dropout_sec
-3 Tripura                                  North-East       3  26.7   8.3  -9.200 dropout_sec
-4 Madhya Pradesh                           Central          3  23.2  10.1  -6.550 dropout_sec
-5 Assam                                    North-East       3  32.3  20.3  -6.000 dropout_sec
+  state                                    region    n_years first  last   slope outcome    
+  <chr>                                    <chr>       <int> <dbl> <dbl>   <dbl> <chr>      
+1 Dadra and Nagar Haveli and Daman and Diu West            2  22.4   9.5 -12.90  dropout_sec
+2 Arunachal Pradesh                        Northeast       3  34.3  11.7 -11.30  dropout_sec
+3 Tripura                                  Northeast       3  26.7   8.3  -9.200 dropout_sec
+4 Madhya Pradesh                           Central         3  23.2  10.1  -6.550 dropout_sec
+5 Assam                                    Northeast       3  32.3  20.3  -6.000 dropout_sec

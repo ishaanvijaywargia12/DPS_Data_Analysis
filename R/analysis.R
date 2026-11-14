@@ -41,6 +41,15 @@ fit_pooled <- function(data, outcome) {
          outcome = outcome, spec = "pooled 3 yrs, year FE, state-clustered SE", n = nobs(fit))
 }
 
+# TukeyHSD names pairs "A-B"; resolve against the known levels so that levels
+# containing a hyphen cannot be mis-split. Returns "A - B".
+pretty_pairs <- function(x, lv) {
+  g <- expand.grid(a = lv, b = lv, stringsAsFactors = FALSE)
+  g <- g[g$a != g$b, ]
+  key <- paste(g$a, g$b, sep = "-")
+  vapply(x, function(z) { i <- match(z, key); paste(g$a[i], "-", g$b[i]) }, character(1), USE.NAMES = FALSE)
+}
+
 #' One-way ANOVA by region + assumptions + Tukey HSD.
 fit_anova <- function(data, outcome) {
   d   <- data |> filter(!is.na(.data[[outcome]])) |> mutate(region = factor(region))
@@ -49,8 +58,8 @@ fit_anova <- function(data, outcome) {
   tab <- tidy(fit)
   ss  <- tab$sumsq
   tuk <- TukeyHSD(fit)$region |> as.data.frame() |> rownames_to_column("pair") |>
-    as_tibble() |> rename(diff = diff, lwr = lwr, upr = upr, p_adj = `p adj`) |>
-    mutate(outcome = outcome)
+    as_tibble() |> rename(p_adj = `p adj`) |>
+    mutate(pair = pretty_pairs(pair, levels(d$region)), outcome = outcome)
   list(
     summary = tibble(outcome = outcome, n = nrow(d), k_regions = nlevels(d$region),
                      F = tab$statistic[1], df1 = tab$df[1], df2 = tab$df[2],

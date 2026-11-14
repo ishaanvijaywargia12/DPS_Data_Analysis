@@ -13,7 +13,7 @@ panel <- built$panel |>
   group_by(indicator_key) |> mutate(indicator = first(indicator)) |> ungroup()
 readr::write_csv(built$cleaning_log, "data/processed/cleaning_log.csv")
 readr::write_csv(select(panel, state, year, indicator, value, unit, table_id, source_file),
-                 "data/processed/udise_long.csv")
+                 "data/processed/udise_long.csv.gz")
 cat_ <- indicator_catalog(panel)
 readr::write_csv(cat_, "data/processed/indicator_catalog.csv")
 

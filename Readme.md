@@ -1,130 +1,43 @@
-# Web Scraping and Data Analysis for UDise and DPS Data
+# Education Performance Analytics: UDISE+ and DPS branches
 
-## Dataset Description
+A reproducible R pipeline that scrapes **UDISE+ 2019-20 to 2021-22** for **36 states/UTs** and the **177 DPS branches** listed on dpsfamily.org, builds a tidy `state, year, indicator, value` panel, and tests whether DPS branch density relates to secondary-school outcomes. The write-up is a Quarto report with 15 figures (3 interactive).
 
-This project collects and processes two key datasets:
+**Report:** [`report.html`](report.html) (self-contained; also copied to `docs/index.html` for GitHub Pages). _Published link: add here after you publish (see `RESULTS.md`)._
 
-1. **UDise Data:**  
-   This dataset is scraped from a GitHub repository containing UDise CSV files for the 2021-22 academic year. The data includes various educational performance indicators (e.g., primary, upper primary, secondary, and higher secondary metrics) across Indian states and union territories.
+![DPS density and dropout by state](figures/readme_maps.png)
 
-2. **DPS Branch Data:**  
-   This dataset is scraped from DPS branch webpages (pages 1 to 10) of the DPS Family website. It contains branch-specific details such as school IDs, school names, states, and websites.
+## Key findings (state level, observational, n = 36)
 
-The two datasets are merged based on standardized state names to facilitate a comprehensive analysis of educational performance across regions.
+- **DPS density shows no detectable association** with secondary GER, dropout or transition after controlling for pupil-teacher ratio and an infrastructure index (all Holm-adjusted p = 1.00; confidence intervals include zero).
+- **Infrastructure and staffing do relate to outcomes:** a higher infrastructure index goes with lower dropout (robust p = 0.005) and higher transition (p = 0.008); a higher secondary PTR goes with higher dropout (p = 0.007).
+- **Regions differ in dropout** (one-way ANOVA p = 0.014; Tukey: North vs East), but the result is fragile (Welch p = 0.12).
 
-## Libraries Used
+Details, limitations and every number's provenance: [`RESULTS.md`](RESULTS.md).
 
-- **httr** – For handling HTTP requests.
-- **jsonlite** – To parse JSON data from the GitHub API.
-- **rvest** – For web scraping HTML content.
-- **dplyr** – For data manipulation and cleaning.
-- **readr** – To read CSV files.
-- **stringr** – For string manipulation.
-- **janitor** – For cleaning column names.
-- **purrr** – For functional programming and list manipulation.
-- **tidyr** – For data reshaping.
-- **ggplot2** – For creating visualizations.
+## Run it
 
-## Data Sources
+```bash
+Rscript -e 'renv::restore()'   # once: install the locked package versions
+./run_all.sh                   # scrape (cached) -> parse -> analysis -> report
+```
 
-- **GitHub Repository:**  
-  UDise CSV files for the academic year 2021-22 are retrieved using the GitHub API.
+Raw downloads are cached in `data/raw/`; delete it to re-download.
 
-- **DPS Website:**  
-  DPS branch data is extracted from DPS Family website pages (e.g., [https://dpsfamily.org/school-in-india1.html](https://dpsfamily.org/school-in-india1.html) through [https://dpsfamily.org/school-in-india10.html](https://dpsfamily.org/school-in-india10.html)).
+## Layout
 
-## Tools Used
+| Path | What |
+|---|---|
+| `Web_Scraping_DA.R` | Entry point: scrape, parse, tidy panel, DPS branches |
+| `R/scrape_udise.R`, `R/scrape_dps.R` | Cached scrapers (httr, jsonlite, rvest) |
+| `R/parse_udise.R`, `R/build_panel.R`, `R/clean_states.R` | PDF-table parser, tidy panel, state-name lookup |
+| `R/analysis_vars.R`, `R/analysis.R`, `R/geo.R` | Harmonised variables, regression/ANOVA/trends, map boundaries |
+| `02_analysis.R`, `03_metrics.R`, `04_readme_figure.R` | Pipeline steps |
+| `report.qmd` | Quarto report |
+| `data/raw`, `data/processed`, `output/` | Cached raw files, tidy panel and logs, model outputs |
+| `legacy/`, `Dataset/` | The original single script and its 177-row merged dataset |
 
-- **R** – For data processing and analysis.
-- **RStudio** – For script execution and visualization.
-- **rvest & httr** – For web scraping.
-- **ggplot2** – For data visualization.
+## Data sources
 
-## Columns in the Final Merged Dataset
-
-- **School_ID:** Unique identifier for each DPS branch.
-- **School_Name:** Name of the DPS branch.
-- **State:** The state/union territory where the branch is located.
-- **Website:** Website URL of the DPS branch.
-- **primary_1_to_5:** Indicator for primary (classes 1–5) performance.
-- **upper_primary_6_to_8:** Indicator for upper primary (classes 6–8) performance.
-- **secondary_9_10:** Indicator for secondary (classes 9–10) performance.
-- **higher_secondary_11_12:** Indicator for higher secondary (classes 11–12) performance.
-
-## Data Characteristics
-
-- **Time Period:**  
-  Data represents the academic year 2021-22 (UDise) and current DPS branch details.
-
-- **Coverage:**  
-  Merged data for multiple Indian states/UTs.
-
-- **Metrics:**  
-  Educational performance indicators alongside DPS branch information.
-
-## Data Wrangling Steps
-
-1. **Web Scraping:**
-   - Retrieved UDise data using the GitHub API.
-   - Scraped DPS branch data from multiple pages using CSS selectors.
-
-2. **Data Cleaning:**
-   - Standardized column names and state names.
-   - Removed columns with excessive missing values.
-
-3. **Data Merging:**
-   - Merged the two datasets based on a standardized state name.
-
-4. **Data Transformation:**
-   - Converted key educational performance columns to numeric types.
-   - Imputed missing numeric values with the column medians.
-
-5. **Output:**
-   - The final merged dataset is saved as `final_merged_dataset.csv`.
-
-## Potential Use Cases
-
-- **Educational Performance Analysis:**  
-  Compare educational performance across states using the UDise indicators.
-
-- **School Performance Benchmarking:**  
-  Evaluate DPS branch performance in relation to state-level educational metrics.
-
-- **Policy Impact Studies:**  
-  Analyze how various factors impact educational outcomes across regions.
-
-## Challenges Faced and Resolutions
-
-- **Web Scraping Issues:**
-  - *Challenge:* Inconsistent HTML structures and connection errors.  
-    *Resolution:* Refined CSS selectors using tools like SelectorGadget and implemented error handling with `tryCatch()`.
-
-- **API Rate Limits:**
-  - *Challenge:* GitHub API rate limits causing HTTP 403 errors.  
-    *Resolution:* Added appropriate HTTP headers (e.g., User-Agent) and used personal access tokens when needed.
-
-- **Data Merging:**
-  - *Challenge:* Differing column structures between datasets.  
-    *Resolution:* Standardized column names and data types before merging.
-
-## Limitations and Considerations
-
-- **Data Completeness:**  
-  Some datasets (especially older or dynamically loaded data) might have missing fields.
-
-- **Accuracy:**  
-  Educational performance metrics and branch information are subject to periodic updates and revisions.
-
-- **Coverage:**  
-  The analysis focuses on DPS branches and UDise data for a single academic year, which may limit longitudinal studies.
-
-## Notes for Researchers
-
-- **Data Preparation:**  
-  The final dataset is pre-processed and merged to support further analysis; however, researchers may need to adjust cleaning steps based on specific study requirements.
-
-- **Future Enhancements:**  
-  Incorporating additional data sources (e.g., socioeconomic indicators) could enhance the depth of analysis.
-
-- **Usage:**  
-  The dataset is ready for further visualization, statistical analysis, and predictive modeling studies related to educational performance and school performance benchmarking.
+- UDISE+ report tables (PDF-to-CSV) from the public repo `gsidhu/udise-csv-data`; rights belong to DoSEL, MoE, GoI.
+- DPS branch pages `dpsfamily.org/school-in-india1..10.html` (Internet Archive snapshots were used because the live site returned HTTP 500; see `RESULTS.md`).
+- State boundaries: `udit-001/india-maps-data` (district polygons dissolved to states).
