@@ -1,0 +1,6 @@
+.DS_Store
+renv/library/
+renv/staging/
+.Rproj.user/
+*_files/
+.quarto/

@@ -1,0 +1,396 @@
+year,file,status,n_rows,n_states,n_columns
+2019-20,Table 1.1 Number of schools by level of school education - page 24.csv,ok,190,38,5
+2019-20,Table 1.2 Number of schools by management and school category - page 25.csv,ok,418,38,11
+2019-20,Table 1.3 Number of schools by management and school category - page 26.csv,ok,418,38,11
+2019-20,Table 1.4 Number of schools by management and school category - page 27.csv,ok,418,38,11
+2019-20,Table 1.5 Number of schools by management and school category - page 28.csv,ok,418,38,11
+2019-20,Table 1.6 Number of schools by management and school category - page 29.csv,ok,418,38,11
+2019-20,Table 2.1 Number of teachers by management and school category - page 30.csv,ok,418,38,11
+2019-20,Table 2.10 Number of teachers by management and classes taught - page 39.csv,ok,380,38,10
+2019-20,Table 2.11 Pupil Teacher Ratio (PTR) by level of school education - page 40.csv,ok,152,38,4
+2019-20,Table 2.12 (continued) Number of teachers by management - page 42.csv,ok,342,38,9
+2019-20,Table 2.12 (continued) Number of teachers by management - page 43.csv,ok,342,38,9
+2019-20,Table 2.12 Number of teachers by management - page 41.csv,ok,456,38,12
+2019-20,Table 2.13 (continued) Number of teachers by management - page 45.csv,ok,342,38,9
+2019-20,Table 2.13 (continued) Number of teachers by management - page 46.csv,ok,342,38,9
+2019-20,Table 2.13 Number of teachers by management - page 44.csv,ok,456,38,12
+2019-20,Table 2.14 (continued) Number of teachers by management - page 48.csv,ok,342,38,9
+2019-20,Table 2.14 (continued) Number of teachers by management - page 49.csv,ok,342,38,9
+2019-20,Table 2.14 Number of teachers by management - page 47.csv,ok,456,38,12
+2019-20,Table 2.15 (continued) Number of teachers by management - page 51.csv,ok,342,38,9
+2019-20,Table 2.15 (continued) Number of teachers by management - page 52.csv,ok,342,38,9
+2019-20,Table 2.15 Number of teachers by management - page 50.csv,ok,456,38,12
+2019-20,Table 2.16 (continued) Number of teachers by management - page 54.csv,ok,342,38,9
+2019-20,Table 2.16 (continued) Number of teachers by management - page 55.csv,ok,342,38,9
+2019-20,Table 2.16 Number of teachers by management - page 53.csv,ok,456,38,12
+2019-20,Table 2.2 Number of teachers by management and school category - page 31.csv,ok,418,38,11
+2019-20,Table 2.3 Number of teachers by management and school category - page 32.csv,ok,418,38,11
+2019-20,Table 2.4 Number of teachers by management and school category - page 33.csv,ok,418,38,11
+2019-20,Table 2.5 Number of teachers by management and school category - page 34.csv,ok,418,38,11
+2019-20,Table 2.6 Number of teachers by management and classes taught - page 35.csv,ok,380,38,10
+2019-20,Table 2.7 Number of teachers by management and classes taught - page 36.csv,ok,380,38,10
+2019-20,Table 2.8 Number of teachers by management and classes taught - page 37.csv,ok,380,38,10
+2019-20,Table 2.9 Number of teachers by management and classes taught - page 38.csv,ok,380,38,10
+2019-20,Table 3.1 Enrolment of students by school management and level of school education - page 56.csv,ok,266,38,7
+2019-20,Table 3.10 (continued) Enrolment of students by gender - page 70.csv,ok,456,38,12
+2019-20,Table 3.10 Enrolment of students by gender - page 69.csv,ok,456,38,12
+2019-20,Table 3.11 (continued) Enrolment of CWSN by gender and level of education.csv.csv,ok,342,38,9
+2019-20,Table 3.11 Enrolment of CWSN by gender and level of education.csv,ok,342,38,9
+2019-20,Table 3.12 New admission of students in Class 1 who have preschool experience by gender.csv,ok,456,38,12
+2019-20,Table 3.13 (continued) Enrolment of students by gender - page 75.csv,ok,342,38,9
+2019-20,Table 3.13 (continued) Enrolment of students by gender - page 76.csv,ok,342,38,9
+2019-20,Table 3.13 (continued) Enrolment of students by gender - page 77.csv,ok,342,38,9
+2019-20,Table 3.13 (continued) Enrolment of students by gender - page 78.csv,ok,228,38,6
+2019-20,Table 3.13 (continued) Enrolment of students by gender - page 79.csv,ok,228,38,6
+2019-20,Table 3.13 (continued) Enrolment of students by gender - page 80.csv,ok,342,38,9
+2019-20,Table 3.13 (continued) Enrolment of students by gender - page 81.csv,ok,228,38,6
+2019-20,Table 3.13 (continued) Enrolment of students by gender - page 82.csv,ok,342,38,9
+2019-20,Table 3.13 (continued) Enrolment of students by gender - page 83.csv,ok,228,38,6
+2019-20,Table 3.13 (continued) Enrolment of students by gender - page 84.csv,ok,342,38,9
+2019-20,Table 3.13 (continued) Enrolment of students by gender - page 85.csv,ok,228,38,6
+2019-20,Table 3.13 Enrolment of students by gender - page 74.csv,ok,342,38,9
+2019-20,Table 3.2 Enrolment of students by school management and level of school education - page 57.csv,ok,266,38,7
+2019-20,Table 3.3 Enrolment of students by school management and level of school education - page 58.csv,ok,266,38,7
+2019-20,Table 3.4 Enrolment of students by school management and level of school education - page 59.csv,ok,266,38,7
+2019-20,Table 3.5 Enrolment of students by school management and level of school education - page 60.csv,ok,266,38,7
+2019-20,Table 3.6 (continued) Enrolment of students by gender - page 62.csv,ok,456,38,12
+2019-20,Table 3.6 Enrolment of students by gender - page 61.csv,ok,456,38,12
+2019-20,Table 3.7 (continued) Enrolment of students by gender - page 64.csv,ok,456,38,12
+2019-20,Table 3.7 Enrolment of students by gender - page 63.csv,ok,456,38,12
+2019-20,Table 3.8 (continued) Enrolment of students by gender - page 66.csv,ok,456,38,12
+2019-20,Table 3.8 Enrolment of students by gender - page 65.csv,ok,456,38,12
+2019-20,Table 3.9 (continued) Enrolment of students by gender - page 68.csv,ok,456,38,12
+2019-20,Table 3.9 Enrolment of students by gender - page 67.csv,ok,456,38,12
+2019-20,Table 4 Number of schools by affiliation board and level of school education - page 86.csv,ok,532,38,14
+2019-20,Table 5.1 Gross Enrolment Ratio (GER) by Gender and Level of school education - page 87.csv,ok,570,38,15
+2019-20,"Table 5.10 Percentage of all minority groups’ enrolment to total enrolment by Gender and Level of school education, 2019-20.csv",ok,684,38,18
+2019-20,Table 5.11 Promotion Rate by level of school education and gender - page 97.csv,ok,342,38,9
+2019-20,Table 5.12 Repetition Rate by level of school education and gender - page 98.csv,ok,342,38,9
+2019-20,Table 5.13 Dropout Rate by level of school education and gender - page 99.csv,ok,342,38,9
+2019-20,Table 5.14 Transition Rate by level of education and gender - page 100.csv,ok,342,38,9
+2019-20,Table 5.15 Retention Rate by level of education and gender - page 101.csv,ok,456,38,12
+2019-20,Table 5.2 Gross Enrolment Ratio (GER) by Gender and Level of school education - page 88.csv,ok,570,38,15
+2019-20,Table 5.3 Gross Enrolment Ratio (GER) by Gender and Level of school education - page 89.csv,ok,570,38,15
+2019-20,Table 5.4 Net Enrolment Rate (NER) by Gender and Level of school education - page 90.csv,ok,570,38,15
+2019-20,Table 5.5 Adjusted Net Enrolment Rate (ANER) by Gender and Level of school education - page 91.csv,ok,456,38,12
+2019-20,Table 5.6 Age Specific Enrolment Rate (ASER) by Gender and Level of school education - page 92.csv,ok,570,38,15
+2019-20,Table 5.7 Gender Parity Index (GPI) of GER by Level of school education - page 93.csv,ok,190,38,5
+2019-20,Table 5.8 Percentage of OBC enrolment to total enrolment by gender and level of school education.csv,ok,684,38,18
+2019-20,Table 5.9 Percentage of Muslim minority enrolment to total enrolment by Gender and Level of school education.csv,ok,684,38,18
+2019-20,Table 6.1 (continued) Number of schools by management - page 103.csv,ok,380,38,10
+2019-20,Table 6.1 Number of schools by management - page 102.csv,ok,570,38,15
+2019-20,Table 6.10 Number of schools by management and availability of functional computer - page 116.csv,ok,570,38,15
+2019-20,Table 6.11 Number of schools by management and availability of internet facility - page 117.csv,ok,570,38,15
+2019-20,Table 6.12 (continued) Number of schools by management and availability of Children With Special Needs (CWSN) friendly toilet and functional CWSN friendly toilet.csv,ok,380,38,10
+2019-20,Table 6.12 Number of schools by management and availability of Children With Special Needs (CWSN) friendly toilet and functional CWSN friendly toilet.csv,ok,570,38,15
+2019-20,Table 6.13 Number of schools by management and availability ramps for Children With Special Needs (CWSN).csv,ok,570,38,15
+2019-20,Table 6.14 Number of schools by management and availability of ramps with handrails for Children With Special Needs (CWSN).csv,ok,570,38,15
+2019-20,Table 6.15 Number of schools by availability of drinking water facility within school premises and major source of drinking water – all types of management.csv,ok,380,38,10
+2019-20,Table 6.16 Number of schools by availability of drinking water facility within school premises and major source of drinking water – Government schools.csv,ok,380,38,10
+2019-20,Table 6.17 Number of schools by availability of drinking water facility within school premises and major source of drinking water – Government aided schools.csv,ok,380,38,10
+2019-20,Table 6.18 Number of schools by availability of drinking water facility within school premises and major source of drinking water – Private unaided schools.csv,ok,380,38,10
+2019-20,Table 6.19 Number of schools by availability of drinking water facility within school premises and major source of drinking water – other schools.csv,ok,380,38,10
+2019-20,Table 6.2 (continued) Number of schools by management - page 105.csv,ok,380,38,10
+2019-20,Table 6.2 Number of schools by management - page 104.csv,ok,570,38,15
+2019-20,Table 6.3 (continued) Number of schools by management - page 107.csv,ok,380,38,10
+2019-20,Table 6.3 Number of schools by management - page 106.csv,ok,570,38,15
+2019-20,Table 6.4 (continued) Number of schools by management - page 109.csv,ok,380,38,10
+2019-20,Table 6.4 Number of schools by management - page 108.csv,ok,570,38,15
+2019-20,Table 6.5 (continued) Number of schools by management - page 111.csv,ok,380,38,10
+2019-20,Table 6.5 Number of schools by management - page 110.csv,ok,570,38,15
+2019-20,Table 6.6 Number of schools by management and availability of hand wash facility - page 112.csv,ok,570,38,15
+2019-20,Table 6.7 Number of schools by management and availability of library facility - page 113.csv,ok,570,38,15
+2019-20,Table 6.8 Number of schools which conducted medical checkups in the last academic year by? - page 114.csv,ok,570,38,15
+2019-20,Table 6.9 Number of schools by management and availability of computer facility - page 115.csv,ok,570,38,15
+2019-20,Table 7 Number of Secondary and Higher Secondary schools having vocational courses under NSQF by management and enrolment under vocational courses.csv,ok,570,38,15
+2019-20,Table 8.1 (continued) Population projection by gender and age group - page 129.csv,ok,342,38,9
+2019-20,Table 8.1 Population projection by gender and age group - page 128.csv,ok,342,38,9
+2019-20,Table 8.2 Population projection by gender and age group - page 130.csv,ok,342,38,9
+2019-20,Table 8.2(continued) Population projection by gender and age group - page 131.csv,ok,342,38,9
+2019-20,Table 8.3 (continued) Population projection by Gender - page 133.csv,ok,342,38,9
+2019-20,Table 8.3 Population projection by Gender - page 132.csv,ok,342,38,9
+2020-21,Table 1.1 Number of schools by level of school education - page 25.csv,ok,185,37,5
+2020-21,Table 1.10  Number of primary schools having AWC or Pre-Primary Sections - page 34.csv,ok,148,37,4
+2020-21,Table 1.11  Number of primary schools having AWC or Pre-Primary Sections - page 35.csv,ok,148,37,4
+2020-21,Table 1.2 Number of schools by management and school category.csv,ok,407,37,11
+2020-21,Table 1.3 Number of schools by management and school category - page 27.csv,ok,407,37,11
+2020-21,Table 1.4 Number of schools by management and school category - page 28.csv,ok,407,37,11
+2020-21,Table 1.5 Number of schools by management and school category - page 29.csv,ok,407,37,11
+2020-21,Table 1.6 Number of schools by management and school category - page 30.csv,ok,407,37,11
+2020-21,Table 1.7 Number of primary schools having AWC or Pre-Primary Sections - page 31.csv,ok,148,37,4
+2020-21,Table 1.8  Number of primary schools having AWC or Pre-Primary Sections - page 32.csv,ok,148,37,4
+2020-21,Table 1.9  Number of primary schools having AWC or Pre-Primary Sections - page 33.csv,ok,148,37,4
+2020-21,Table 2.1 Number of teachers by management and school category - page 36.csv,ok,407,37,11
+2020-21,Table 2.10 Number of teachers by management and classes taught - page 45.csv,ok,370,37,10
+2020-21,Table 2.11 Pupil Teacher Ratio (PTR) by level of school education - page 46.csv,ok,148,37,4
+2020-21,Table 2.12 (continued) Number of teachers by management - page 48.csv,ok,333,37,9
+2020-21,Table 2.12 (continued) Number of teachers by management - page 49.csv,ok,333,37,9
+2020-21,Table 2.12 Number of teachers by management - page 47.csv,ok,444,37,12
+2020-21,Table 2.13 (continued) Number of teachers by management - page 51.csv,ok,333,37,9
+2020-21,Table 2.13 (continued) Number of teachers by management - page 52.csv,ok,333,37,9
+2020-21,Table 2.13 Number of teachers by management - page 50.csv,ok,444,37,12
+2020-21,Table 2.14 (continued) Number of teachers by management - page 54.csv,ok,333,37,9
+2020-21,Table 2.14 (continued) Number of teachers by management - page 55.csv,ok,333,37,9
+2020-21,Table 2.14 Number of teachers by management - page 53.csv,ok,444,37,12
+2020-21,Table 2.15 (continued) Number of teachers by management - page 57.csv,ok,333,37,9
+2020-21,Table 2.15 (continued) Number of teachers by management - page 58.csv,ok,333,37,9
+2020-21,Table 2.15 Number of teachers by management - page 56.csv,ok,444,37,12
+2020-21,Table 2.16 (continued) Number of teachers by management - page 60.csv,ok,333,37,9
+2020-21,Table 2.16 (continued) Number of teachers by management - page 61.csv,ok,333,37,9
+2020-21,Table 2.16 Number of teachers by management - page 59.csv,ok,444,37,12
+2020-21,Table 2.2 Number of teachers by management and school category - page 37.csv,ok,407,37,11
+2020-21,Table 2.3 Number of teachers by management and school category - page 38.csv,ok,407,37,11
+2020-21,Table 2.4 Number of teachers by management and school category - page 39.csv,ok,407,37,11
+2020-21,Table 2.5 Number of teachers by management and school category - page 40.csv,ok,407,37,11
+2020-21,Table 2.6 Number of teachers by management and classes taught - page 41.csv,ok,370,37,10
+2020-21,Table 2.7 Number of teachers by management and classes taught - page 42.csv,ok,370,37,10
+2020-21,Table 2.9 Number of teachers by management and classes taught - page 43.csv,ok,370,37,10
+2020-21,Table 2.9 Number of teachers by management and classes taught - page 44.csv,ok,370,37,10
+2020-21,Table 3.1 Enrolment of students by school management and level of school education - page 62.csv,ok,259,37,7
+2020-21,Table 3.10 (continued) Enrolment of students by gender - page 76.csv,ok,444,37,12
+2020-21,"Table 3.10 Enrolment of students by gender, school management and level of school education.csv",ok,444,37,12
+2020-21,Table 3.11 (continued) Enrolment of Children With Special Needs (CWSN) by Gender and Level of School Education - page 78.csv,ok,333,37,9
+2020-21,Table 3.11 Enrolment of Children With Special Needs (CWSN) by Gender and Level of School Education - page 77.csv,ok,333,37,9
+2020-21,Table 3.12 New admission of students in class 1 who have pre-school experience by gender - page 79.csv,ok,444,37,12
+2020-21,Table 3.13 New admission of students in class 1 who have pre-school experience by gender - page 80.csv,ok,444,37,12
+2020-21,Table 3.14 New admission of students in class 1 who have pre-school experience by gender - page 81.csv,ok,444,37,12
+2020-21,Table 3.15 New admission of students in class 1 who have pre-school experience by gender - page 82.csv,ok,444,37,12
+2020-21,Table 3.16 New admission of students in class 1 who have pre-school experience by gender - page 83.csv,ok,444,37,12
+2020-21,Table 3.17 (continued) Enrolment of students by gender - page 85.csv,ok,333,37,9
+2020-21,Table 3.17 (continued) Enrolment of students by gender - page 86.csv,ok,333,37,9
+2020-21,Table 3.17 (continued) Enrolment of students by gender - page 87.csv,ok,333,37,9
+2020-21,Table 3.17 (continued) Enrolment of students by gender - page 88.csv,ok,222,37,6
+2020-21,Table 3.17 (continued) Enrolment of students by gender - page 90.csv,ok,333,37,9
+2020-21,Table 3.17 (continued) Enrolment of students by gender - page 91.csv,ok,222,37,6
+2020-21,Table 3.17 (continued) Enrolment of students by gender - page 92.csv,ok,333,37,9
+2020-21,Table 3.17 (continued) Enrolment of students by gender - page 93.csv,ok,222,37,6
+2020-21,Table 3.17 (continued) Enrolment of students by gender - page 94.csv,ok,333,37,9
+2020-21,Table 3.17 (continued) Enrolment of students by gender - page 95.csv,ok,222,37,6
+2020-21,"Table 3.17 (continued) Enrolment of students by gender, age-group and level of education.csv",ok,222,37,6
+2020-21,"Table 3.17 Enrolment of students by gender, age-group and level of education.csv",ok,333,37,9
+2020-21,Table 3.2 Enrolment of students by school management and level of school education - page 63.csv,ok,259,37,7
+2020-21,Table 3.3 Enrolment of students by school management and level of school education - page 64.csv,ok,259,37,7
+2020-21,Table 3.4 Enrolment of students by school management and level of school education - page 65.csv,ok,259,37,7
+2020-21,Table 3.5 Enrolment of students by school management and level of school education - page 66.csv,ok,259,37,7
+2020-21,Table 3.6 (continued) Enrolment of students by gender - page 68.csv,ok,444,37,12
+2020-21,Table 3.6 Enrolment of students by gender - page 67.csv,ok,444,37,12
+2020-21,Table 3.7 (continued) Enrolment of students by gender - page 70.csv,ok,444,37,12
+2020-21,Table 3.7 Enrolment of students by gender - page 69.csv,ok,444,37,12
+2020-21,Table 3.8 (continued) Enrolment of students by gender - page 72.csv,ok,444,37,12
+2020-21,Table 3.8 Enrolment of students by gender - page 71.csv,ok,444,37,12
+2020-21,Table 3.9 (continued) Enrolment of students by gender - page 74.csv,ok,444,37,12
+2020-21,Table 3.9 Enrolment of students by gender - page 73.csv,ok,444,37,12
+2020-21,Table 4 Number of schools by affiliation board and level of school education - page 96.csv,ok,518,37,14
+2020-21,Table 5.1 Gross Enrolment Ratio (GER) by Gender and Level of School Education.csv,ok,555,37,15
+2020-21,Table 5.10 Percentage of all minority groups’ enrolment to total enrolment by Gender and Level of School Education - page 106.csv,ok,666,37,18
+2020-21,Table 5.11 Promotion Rate by level of education and gender - page 107.csv,ok,333,37,9
+2020-21,Table 5.12 Repetition Rate by level of education and gender.csv,ok,333,37,9
+2020-21,Table 5.13 Dropout Rate by level of education and gender - page 109.csv,ok,333,37,9
+2020-21,Table 5.14 Transition Rate by level of education and gender - page 110.csv,ok,333,37,9
+2020-21,Table 5.15 Retention Rate by level of education and gender - page 111.csv,ok,444,37,12
+2020-21,Table 5.2 Gross Enrolment Ratio (GER) by Gender and Level of School Education - page 98.csv,ok,555,37,15
+2020-21,Table 5.3 Gross Enrolment Ratio (GER) by Gender and Level of School Education - page 99.csv,ok,555,37,15
+2020-21,Table 5.4 Net Enrolment Rate (NER) by Gender and Level of School Education - page 100.csv,ok,555,37,15
+2020-21,Table 5.5 Adjusted Net Enrolment Rate (ANER) by Gender and Level of School Education.csv,ok,444,37,12
+2020-21,Table 5.6 Age Specific Enrolment Rate (ASER) by Gender and Level of School Education.csv,ok,555,37,15
+2020-21,Table 5.7 Gender Parity Index (GPI) of GER by Level of School Education - page 103.csv,ok,185,37,5
+2020-21,Table 5.8 Percentage of OBC enrolment to total enrolment by Gender and Level of School Education - page 104.csv,ok,666,37,18
+2020-21,Table 5.9 Percentage of Muslim minority enrolment to total enrolment by Gender and Level of School Education - page 105.csv,ok,666,37,18
+2020-21,Table 6.1 (continued) Percentage of schools by management and availability of electricity and functional electricity - page 113.csv,ok,370,37,10
+2020-21,Table 6.1 Number of schools by management and availability of electricity and functional electricity - page 112.csv,ok,555,37,15
+2020-21,Table 6.10 Number of schools by management and availability of  functional computer facility - page 126.csv,ok,555,37,15
+2020-21,Table 6.11  Number of schools by management and availability of internet facility - page 127.csv,ok,555,37,15
+2020-21,Table 6.12 (continued) Percentage of schools by management and availability of Children With Special Needs (CWSN) friendly toilet and functional CWSN toilets- page 129.csv,ok,370,37,10
+2020-21,Table 6.12 Number of schools by management and availability of Children With Special Needs (CWSN) friendly toilet and functional CWSN fr iendly to? - page 128.csv,ok,555,37,15
+2020-21,Table 6.13 Number of schools by management and availability ramps for Children With Special Needs (CWSN) - page 130.csv,ok,555,37,15
+2020-21,Table 6.14 Number of schools by management and availability of ramps with handrails for Children With Special Needs (CWSN) - page 131.csv,ok,555,37,15
+2020-21,Table 6.15 Number of schools by availability of drinking water facility within school premises and major source of drinking water – all types of manage? - page 132.csv,ok,370,37,10
+2020-21,Table 6.16 Number of schools by availability of drinking water facility within school premises and major source of drinking water – Government school? - page 133.csv,ok,370,37,10
+2020-21,Table 6.17 Number of schools by availability of drinking water facility within school premises and major source of drinking water – Government aided schools - page 134.csv,ok,370,37,10
+2020-21,Table 6.18 Number of schools by availability of drinking water facility within school premises and major source of drinking water – Private unaided schools - page 135.csv,ok,370,37,10
+2020-21,Table 6.19 Number of schools by availability of drinking water facility within school premises and major source of drinking water – other schools - page 136.csv,ok,370,37,10
+2020-21,Table 6.2 (continued) Percentage of schools by management and availability of drinking water and functional drinking water - page 115.csv,ok,370,37,10
+2020-21,Table 6.2 Number of schools by management and availability of drinking water and functional drinking water - page 114.csv,ok,555,37,15
+2020-21,Table 6.3 (continued) Percentage of schools by management and availability of boy’s toilet and functional boy’s toilet - page 117.csv,ok,370,37,10
+2020-21,Table 6.3 Number of schools by management and availability of boy’s toilet and functional boy’s toilet.csv,ok,555,37,15
+2020-21,Table 6.4 (continued) Percentage of schools by management and availability of girl’s toilet and functional girl’s toilet.csv,ok,370,37,10
+2020-21,Table 6.4 Number of schools by management and availability of girl’s toilet and functional girl’s toilet - page 118.csv,ok,555,37,15
+2020-21,Table 6.5 (continued) Percentage of schools by management and availability of toilets and functional toilets.csv,ok,370,37,10
+2020-21,Table 6.5 Number of schools by management and availability of toilets and functional toilets - page 120.csv,ok,555,37,15
+2020-21,Table 6.6 Number of schools by management and availability of hand wash facility - page 122.csv,ok,555,37,15
+2020-21,Table 6.7 Number of schools by management and availability of library facility - page 123.csv,ok,555,37,15
+2020-21,Table 6.8 Number of schools which conducted medical checkups in the last academic year by school management - page 124.csv,ok,555,37,15
+2020-21,Table 6.9 Number of schools by management and availability of computer facility - page 125.csv,ok,555,37,15
+2020-21,Table 7 Number of Secondary and Higher Secondary schools having vocational courses under NSQF by management and enrolment under vocational courses - page 137.csv,ok,555,37,15
+2020-21,Table 8.1 (continued) Population projection by Gender - page 139.csv,ok,333,37,9
+2020-21,"Table 8.1 Population projection by Gender, Social Groups and age-group.csv",ok,333,37,9
+2020-21,Table 8.2 (continued) Population projection by Gender - page 141.csv,ok,333,37,9
+2020-21,"Table 8.2 Population projection by Gender, Social Groups and age-group.csv",ok,333,37,9
+2020-21,Table 8.3 (continued) Population projection by Gender - page 143.csv,ok,333,37,9
+2020-21,Table 8.3 Population projection by Gender - page 142.csv,ok,333,37,9
+2021-22,"Table 10.1 Number of Schools having functional Desktops, PCs available- page 177.csv",ok,555,37,15
+2021-22,"Table 10.2 Number of Schools having functional Laptop, Notebook available, 2021-22 - page 178.csv",ok,555,37,15
+2021-22,Table 10.3 Number of Schools having functional Tablets available- page 179.csv,ok,555,37,15
+2021-22,"Table 10.4 Number of Schools having PCs with functional Integrated Teaching Learning Devices available, 2021-22 - page 180.csv",ok,555,37,15
+2021-22,Table 10.5 Number of Schools having functional Projector available- page 181.csv,ok,555,37,15
+2021-22,"Table 10.6 Number of Schools having functional Smart Classrooms used for teaching with Digital Boards,  Smart Boards,  Virtual Classroo - page 182.csv",ok,555,37,15
+2021-22,"Table 10.7 Number of Schools having functional Mobile phones used for teaching purposes, 2021-22 - page 183.csv",ok,555,37,15
+2021-22,Table 10.8 Number of Schools having Digital Library available- page 184.csv,ok,555,37,15
+2021-22,"Table 10.9 Number of Government and Government Aided Schools with Upper Primary, Secondary and Higher Secondary sections having IC - page 185.csv",ok,370,37,10
+2021-22,"Table 11.1 Number of Government and Government Aided Schools created learning outcome based assessment items by education level, 2 - page 187.csv",ok,333,37,9
+2021-22,Table 11.2 Number of Government and Government Aided Schools created criterion-referenced items in Previous Academic Year by ed - page 188.csv,ok,333,37,9
+2021-22,Table 11.3 Number of Government and Government Aided Schools actively undertaking academic enrichment activities by education level - page 189.csv,ok,444,37,12
+2021-22,"Table 11.4 Number of Government and Government Aided Schools where teachers created teaching aids, tools for teaching and learning - page 190.csv",ok,444,37,12
+2021-22,Table 11.5 Number of Government and Government Aided Schools identifying Hard Spots in Learning Outcomes by education level and - page 191.csv,ok,444,37,12
+2021-22,Table 11.6 Number of Government and Government Aided Schools providing orientation on cyber safety to students by education level a - page 192.csv,ok,444,37,12
+2021-22,Table 11.7 Number of Government and Government Aided Schools providing training on psycho-social aspects to students by education - page 193.csv,ok,444,37,12
+2021-22,Table 11.8 Number of Government and Government Aided Schools which have introduced peer learning by education level and managem - page 194.csv,ok,444,37,12
+2021-22,"Table 12.1 Population projection by Gender, Social Groups and age-group, 2021,, - page 196.csv",ok,333,37,9
+2021-22,"Table 12.1(continued) Population projection by Gender, Social Groups and age-group, 2021 - page 197.csv",ok,333,37,9
+2021-22,"Table 12.2 Population projection by Gender, Social Groups and age-group, 2021 - page 198.csv",ok,333,37,9
+2021-22,"Table 12.2(continued) Population projection by Gender, Social Groups and age-group, 2021 - page 199.csv",ok,333,37,9
+2021-22,"Table 12.3 (continued) Population projection by Gender, Social Groups and age-group, 2021 - page 201.csv",ok,333,37,9
+2021-22,"Table 12.3 Population projection by Gender, Social Groups and age-group, 2021 - page 200.csv",ok,333,37,9
+2021-22,Table 13 UIDAI and Projected Population figures - 2021 - page 203.csv,ok,210,35,6
+2021-22,Table 2 (continued) State wise highlights of the UDISE+ 2021-22 data - page 28.csv,ok,481,37,13
+2021-22,Table 2 (continued) State wise highlights of the UDISE+ 2021-22 data - page 29.csv,ok,481,37,13
+2021-22,Table 2 State wise highlights of the UDISE+ 2021-22 data - page 27.csv,ok,259,37,7
+2021-22,Table 3.1 Number of schools by level of school education- page 31.csv,ok,190,37,5
+2021-22,"Table 3.10 Number of primary schools having AWC or Pre-Primary Sections, 2021-22 - page 40.csv",ok,148,37,4
+2021-22,Table 3.11 Number of primary schools having AWC or Pre-Primary Sections- page 41.csv,ok,148,37,4
+2021-22,"Table 3.12 Number of schools by affiliation board and level of school education, 2021-22 - page 42.csv",ok,518,37,14
+2021-22,Table 3.2 Number of schools by management and school category- page 32.csv,ok,407,37,11
+2021-22,Table 3.3 Number of schools by management and school category- page 33.csv,ok,407,37,11
+2021-22,Table 3.4 Number of schools by management and school category- page 34.csv,ok,407,37,11
+2021-22,Table 3.5 Number of schools by management and school category- page 35.csv,ok,407,37,11
+2021-22,Table 3.6 Number of schools by management and school category- page 36.csv,ok,407,37,11
+2021-22,"Table 3.7 Number of primary schools having AWC or Pre-Primary Sections, 2021-22 - page 37.csv",ok,148,37,4
+2021-22,Table 3.8 Number of primary schools having AWC or Pre-Primary Sections- page 38.csv,ok,148,37,4
+2021-22,"Table 3.9 Number of primary schools having AWC or Pre-Primary Sections, 2021-22 - page 39.csv",ok,148,37,4
+2021-22,"Table 4.1 Number of teachers by management and school category, 2021-22 - page 44.csv",ok,407,37,11
+2021-22,Table 4.10 Number of teachers by management and classes taught- page 53.csv,ok,370,37,10
+2021-22,Table 4.11 Pupil Teacher Ratio (PTR) by level of school education- page 54.csv,ok,148,37,4
+2021-22,"Table 4.12 (continued) Number of teachers by management, gender and classes taught, 2021-22 - page 56.csv",ok,333,37,9
+2021-22,"Table 4.12 (continued) Number of teachers by management, gender and classes taught, 2021-22 - page 57.csv",ok,333,37,9
+2021-22,"Table 4.12 Number of teachers by management, gender and classes taught, 2021-22 - page 55.csv",ok,444,37,12
+2021-22,"Table 4.13 (continued) Number of teachers by management, gender and classes taught, 2021-22 - page 59.csv",ok,333,37,9
+2021-22,"Table 4.13 (continued) Number of teachers by management, gender and classes taught, 2021-22 - page 60.csv",ok,333,37,9
+2021-22,"Table 4.13 Number of teachers by management, gender and classes taught, 2021-22 - page 58.csv",ok,444,37,12
+2021-22,"Table 4.14 (continued) Number of teachers by management, gender and classes taught, 2021-22 - page 62.csv",ok,333,37,9
+2021-22,"Table 4.14 (continued) Number of teachers by management, gender and classes taught, 2021-22 - page 63.csv",ok,333,37,9
+2021-22,"Table 4.14 Number of teachers by management, gender and classes taught, 2021-22 - page 61.csv",ok,444,37,12
+2021-22,"Table 4.15 (continued) Number of teachers by management, gender and classes taught, 2021-22 - page 65.csv",ok,333,37,9
+2021-22,"Table 4.15 (continued) Number of teachers by management, gender and classes taught, 2021-22 - page 66.csv",ok,333,37,9
+2021-22,"Table 4.15 Number of teachers by management, gender and classes taught, 2021-22 - page 64.csv",ok,444,37,12
+2021-22,"Table 4.16 (continued) Number of teachers by management, gender and classes taught, 2021-22 - page 68.csv",ok,333,37,9
+2021-22,"Table 4.16 (continued) Number of teachers by management, gender and classes taught, 2021-22 - page 69.csv",ok,333,37,9
+2021-22,"Table 4.16 Number of teachers by management, gender and classes taught, 2021-22 - page 67.csv",ok,444,37,12
+2021-22,"Table 4.17 (continued) Percentage of Trained Teachers by gender and level of school education, 2021-22 - page 71.csv",ok,222,37,6
+2021-22,"Table 4.17 Percentage of Trained Teachers by gender and level of school education, 2021-22 - page 70.csv",ok,333,37,9
+2021-22,Table 4.2 Number of teachers by management and school category- page 45.csv,ok,407,37,11
+2021-22,Table 4.3 Number of teachers by management and school category- page 46.csv,ok,407,37,11
+2021-22,Table 4.4 Number of teachers by management and school category- page 47.csv,ok,407,37,11
+2021-22,Table 4.5 Number of teachers by management and school category- page 48.csv,ok,407,37,11
+2021-22,Table 4.6 Number of teachers by management and classes taught- page 49.csv,ok,370,37,10
+2021-22,Table 4.7 Number of teachers by management and classes taught- page 50.csv,ok,370,37,10
+2021-22,Table 4.8 Number of teachers by management and classes taught- page 51.csv,ok,370,37,10
+2021-22,"Table 4.9 Number of teachers by management and classes taught, 2021-22 - page 52.csv",ok,370,37,10
+2021-22,"Table 5.1 Enrolment of students by school management and level of school education, 2021-22 - page 73.csv",ok,312,37,8
+2021-22,"Table 5.10 (continued) Enrolment of students by gender, school management and level of school education, 2021-22 - page 87.csv",ok,444,37,12
+2021-22,"Table 5.10 Enrolment of students by gender, school management and level of school education, 2021-22 - page 86.csv",ok,444,37,12
+2021-22,Table 5.11 Enrolment of Children With Special Needs (CWSN) by Gender and Level of School Education- page 88.csv,ok,333,37,9
+2021-22,Table 5.11(continued) Enrolment of Children With Special Needs (CWSN) by Gender and Level of School Education- page 89.csv,ok,333,37,9
+2021-22,"Table 5.12 New admission of students in class 1 who have pre-school experience by gender, 2021-22 - page 90.csv",ok,444,37,12
+2021-22,"Table 5.13 New admission of students in class 1 who have pre-school experience by gender, 2021-22 - page 91.csv",ok,444,37,12
+2021-22,"Table 5.14 New admission of students in class 1 who have pre-school experience by gender, 2021-22 - page 92.csv",ok,444,37,12
+2021-22,"Table 5.15 New admission of students in class 1 who have pre-school experience by gender, 2021-22 - page 93.csv",ok,444,37,12
+2021-22,"Table 5.16 New admission of students in class 1 who have pre-school experience by gender, 2021-22 - page 94.csv",ok,444,37,12
+2021-22,"Table 5.17 (continued) Enrolment of students by gender, age-group and level of education, 2021-22 - page 102.csv",ok,333,37,9
+2021-22,"Table 5.17 (continued) Enrolment of students by gender, age-group and level of education, 2021-22 - page 103.csv",ok,222,37,6
+2021-22,"Table 5.17 (continued) Enrolment of students by gender, age-group and level of education, 2021-22 - page 105.csv",ok,222,37,6
+2021-22,"Table 5.17 (continued) Enrolment of students by gender, age-group and level of education, 2021-22 - page 96.csv",ok,333,37,9
+2021-22,"Table 5.17 (continued) Enrolment of students by gender, age-group and level of education, 2021-22 - page 97.csv",ok,333,37,9
+2021-22,"Table 5.17 (continued) Enrolment of students by gender, age-group and level of education- page 100.csv",ok,222,37,6
+2021-22,"Table 5.17 (continued) Enrolment of students by gender, age-group and level of education- page 101.csv",ok,222,37,6
+2021-22,"Table 5.17 (continued) Enrolment of students by gender, age-group and level of education- page 104.csv",ok,333,37,9
+2021-22,"Table 5.17 (continued) Enrolment of students by gender, age-group and level of education- page 106.csv",ok,444,37,12
+2021-22,"Table 5.17 (continued) Enrolment of students by gender, age-group and level of education- page 98.csv",ok,444,37,12
+2021-22,"Table 5.17 (continued) Enrolment of students by gender, age-group and level of education- page 99.csv",ok,444,37,12
+2021-22,"Table 5.17 Enrolment of students by gender, age-group and level of education, 2021-22 - page 95.csv",ok,333,37,9
+2021-22,"Table 5.18 Number of Gifted Children Identified, provided mentor and participated in nurturance camps 2021-22, - page 107.csv",ok,148,37,4
+2021-22,"Table 5.2 Enrolment of students by school management and level of school education, 2021-22 - page 74.csv",ok,266,37,7
+2021-22,"Table 5.3 Enrolment of students by school management and level of school education, 2021-22 - page 75.csv",ok,266,37,7
+2021-22,"Table 5.4 Enrolment of students by school management and level of school education, 2021-22 - page 76.csv",ok,266,37,7
+2021-22,Table 5.5 Enrolment of students by school management and level of school education- page 77.csv,ok,266,37,7
+2021-22,"Table 5.6 (continued) Enrolment of students by gender, school management and level of school education, 2021-22 - page 79.csv",ok,444,37,12
+2021-22,"Table 5.6 Enrolment of students by gender, school management and level of school education, 2021-22 - page 78.csv",ok,444,37,12
+2021-22,"Table 5.7 (continued) Enrolment of students by gender, school management and level of school education, 2021-22 - page 81.csv",ok,444,37,12
+2021-22,"Table 5.7 Enrolment of students by gender, school management and level of school education, 2021-22 - page 80.csv",ok,444,37,12
+2021-22,"Table 5.8 (continued) Enrolment of students by gender, school management and level of school education, 2021-22 - page 83.csv",ok,444,37,12
+2021-22,"Table 5.8 Enrolment of students by gender, school management and level of school education, 2021-22 - page 82.csv",ok,444,37,12
+2021-22,"Table 5.9 (continued) Enrolment of students by gender, school management and level of school education, 2021-22 - page 85.csv",ok,444,37,12
+2021-22,"Table 5.9 Enrolment of students by gender, school management and level of school education, 2021-22 - page 84.csv",ok,444,37,12
+2021-22,"Table 6.1 Gross Enrolment Ratio (GER) by Gender and Level of School Education, 2021-22 - page 109.csv",ok,555,37,15
+2021-22,"Table 6.10 Percentage of all minority groups’ enrolment to total enrolment by Gender and Level of School Education, 2021-22 - page 118.csv",ok,666,37,18
+2021-22,Table 6.11 Promotion Rate by level of education and gender- page 119.csv,ok,333,37,9
+2021-22,"Table 6.12 Repetition Rate by level of education and gender, 2021-22 - page 120.csv",ok,333,37,9
+2021-22,Table 6.13 Dropout Rate by level of education and gender- page 121.csv,ok,333,37,9
+2021-22,Table 6.14 Transition Rate by level of education and gender- page 122.csv,ok,333,37,9
+2021-22,Table 6.15 Retention Rate by level of education and gender- page 123.csv,ok,444,37,12
+2021-22,"Table 6.2 Gross Enrolment Ratio (GER) by Gender and Level of School Education, 2021-22 - page 110.csv",ok,555,37,15
+2021-22,"Table 6.3 Gross Enrolment Ratio (GER) by Gender and Level of School Education, 2021-22 - page 111.csv",ok,555,37,15
+2021-22,"Table 6.4 Net Enrolment Rate (NER) by Gender and Level of School Education, 2021-22 - page 112.csv",ok,555,37,15
+2021-22,Table 6.5 Adjusted Net Enrolment Rate (ANER) by Gender and Level of School Education- page 113.csv,ok,444,37,12
+2021-22,Table 6.6 Age Specific Enrolment Rate (ASER) by Gender and Level of School Education- page 114.csv,ok,555,37,15
+2021-22,Table 6.7 Gender Parity Index (GPI) of GER by Level of School Education- page 115.csv,ok,185,37,5
+2021-22,Table 6.8 Percentage of OBC enrolment to total enrolment by Gender and Level of School Education- page 116.csv,ok,666,37,18
+2021-22,"Table 6.9 Percentage of Muslim minority enrolment to total enrolment by Gender and Level of School Education, 2021-22 - page 117.csv",ok,666,37,18
+2021-22,"Table 7.1 (continued) Percentage of schools by management and availability of electricity and functional electricity, 2021-22 - page 126.csv",ok,370,37,10
+2021-22,"Table 7.1 Number of schools by management and availability of electricity and functional electricity, 2021-22 - page 125.csv",ok,555,37,15
+2021-22,"Table 7.10 Number of schools by management and availability of functional computer facility, 2021-22 - page 139.csv",ok,555,37,15
+2021-22,"Table 7.11 Number of schools by management and availability of internet facility, 2021-22 - page 140.csv",ok,555,37,15
+2021-22,Table 7.12 (continued) Percentage of schools by management and availability of Children With Special Needs (CWSN) friendly toilet and functional CWSN friendly toilet- page 142.csv,ok,370,37,10
+2021-22,Table 7.12 Number of schools by management and availability of Children With Special Needs (CWSN) friendly toilet and functional CWSN friendly toilet - page 141.csv,ok,555,37,15
+2021-22,"Table 7.13 Number of schools by management and availability ramps for Children With Special Needs (CWSN), 2021-22 - page 143.csv",ok,555,37,15
+2021-22,"Table 7.14 Number of schools by management and availability of ramps with handrails for Children With Special Needs (CWSN), 2021- - page 144.csv",ok,555,37,15
+2021-22,Table 7.15 Number of schools by availability of drinking water facility within school premises and major source of drinking water – all types - page 145.csv,ok,370,37,10
+2021-22,Table 7.16 Number of schools by availability of drinking water facility within school premises and major source of drinking water – Gove - page 146.csv,ok,370,37,10
+2021-22,Table 7.17 Number of schools by availability of drinking water facility within school premises and major source of drinking water – Govern - page 147.csv,ok,370,37,10
+2021-22,Table 7.18 Number of schools by availability of drinking water facility within school premises and major source of drinking water –Private - page 148.csv,ok,370,37,10
+2021-22,Table 7.19 Number of schools by availability of drinking water facility within school premises and major source of drinking water – other - page 149.csv,ok,370,37,10
+2021-22,"Table 7.2 (continued) Percentage of schools by management and availability of drinking water and functional drinking water, 2021-22 - page 128.csv",ok,370,37,10
+2021-22,"Table 7.2 Number of schools by management and availability of drinking water and functional drinking water, 2021-22 - page 127.csv",ok,555,37,15
+2021-22,"Table 7.20 Number of schools by management and availability of Co-curricular activity room, arts and crafts room facility, 2021-22 - page 150.csv",ok,555,37,15
+2021-22,"Table 7.21 Number of schools by management and availability of Kitchen Garden facility, 2021-22 - page 151.csv",ok,555,37,15
+2021-22,"Table 7.22 Number of schools by management and availability of Rain Water Harvesting facility, 2021-22 - page 152.csv",ok,555,37,15
+2021-22,"Table 7.23 Number of Schools having Secondary sections by management and availability of Integrated Science Lab facility, 2021-22 - page 153.csv",ok,555,37,15
+2021-22,Table 7.24 Number of Schools having Solar panel available- page 154.csv,ok,555,37,15
+2021-22,"Table 7.25 Number of Books available in Library, Book Bank, Reading Corner per School- page 155.csv",ok,111,37,3
+2021-22,"Table 7.3 (continued) Percentage of schools by management and availability of boy’s toilet and functional boy’s toilet, 2021-22 - page 130.csv",ok,370,37,10
+2021-22,"Table 7.3 Number of schools by management and availability of boy’s toilet and functional boy’s toilet, 2021-22 - page 129.csv",ok,555,37,15
+2021-22,"Table 7.4 (continued) Percentage of schools by management and availability of girl’s toilet and functional girl’s toilet, 2021-22 - page 132.csv",ok,370,37,10
+2021-22,"Table 7.4 Number of schools by management and availability of girl’s toilet and functional girl’s toilet, 2021-22 - page 131.csv",ok,555,37,15
+2021-22,"Table 7.5 (continued) Percentage of schools by management and availability of toilets and functional toilets, 2021-22,, - page 134.csv",ok,370,37,10
+2021-22,"Table 7.5 Number of schools by management and availability of toilets and functional toilets, 2021-22 - page 133.csv",ok,555,37,15
+2021-22,Table 7.6 Number of schools by management and availability of hand wash facility- page 135.csv,ok,555,37,15
+2021-22,"Table 7.7 Number of schools by management and availability of Library,  Book Bank,  Reading Corner facility, 2021-22 - page 136.csv",ok,555,37,15
+2021-22,"Table 7.8 Number of schools which conducted medical checkups in the last academic year by school management, 2021-22 - page 137.csv",ok,555,37,15
+2021-22,Table 7.9 Number of schools by management and availability of computer facility- page 138.csv,ok,555,37,15
+2021-22,"Table 8.1 Number of Secondary schools having vocational courses under NSQF by management and enrolment under vocational courses, - page 157.csv",ok,555,37,15
+2021-22,Table 8.2 Number of Higher Secondary schools having vocational courses under NSQF by management and enrolment under vocational c - page 158.csv,ok,555,37,15
+2021-22,Table 8.3 Number of Secondary and Higher Secondary schools having vocational courses under NSQF by management and enrolment under vocational courses - page 159.csv,ok,555,37,15
+2021-22,Table 9.1 Number of Schools by Management- page 161.csv,ok,333,37,9
+2021-22,Table 9.10 Percentage of schools having functional CWSN friendly toilets by Management- page 170.csv,ok,333,37,9
+2021-22,Table 9.11 Percentage of schools having Digital library by Management- page 171.csv,ok,333,37,9
+2021-22,Table 9.12 Percentage of schools having Kitchen Gardens by Management- page 172.csv,ok,333,37,9
+2021-22,Table 9.13 Percentage of schools having Solar Panels by Management- page 173.csv,ok,333,37,9
+2021-22,Table 9.14 Percentage of schools having Tinkering labs by Management- page 174.csv,ok,333,37,9
+2021-22,Table 9.15 Number of Non-Teaching Staff by Management- page 175.csv,ok,333,37,9
+2021-22,"Table 9.2 Number of Teachers by Management, 2021-22 - page 162.csv",ok,333,37,9
+2021-22,Table 9.3 Number of Enrolments (Overall) by Management- page 163.csv,ok,333,37,9
+2021-22,Table 9.4 Number of Enrolments (Girls) by Management- page 164.csv,ok,333,37,9
+2021-22,Table 9.5 Number of Enrolments (Boys) by Management- page 165.csv,ok,333,37,9
+2021-22,Table 9.6 Percentage of schools having functional electricity by Management- page 166.csv,ok,333,37,9
+2021-22,"Table 9.7 Percentage of schools having functional toilets by Management, 2021-22 - page 167.csv",ok,333,37,9
+2021-22,Table 9.8 Percentage of schools having functional girls toilets by Management- page 168.csv,ok,333,37,9
+2021-22,Table 9.9 Percentage of schools having functional boys toilets by Management- page 169.csv,ok,333,37,9

@@ -1,0 +1,1779 @@
+[
+  {
+    "name": ".DS_Store",
+    "path": "UDISE 2019-20/csv_files/.DS_Store",
+    "sha": "5008ddfcf53c02e82d7eee2e57c38e5672ef89f6",
+    "size": 6148,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/.DS_Store?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/.DS_Store",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/5008ddfcf53c02e82d7eee2e57c38e5672ef89f6",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/.DS_Store",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/.DS_Store?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/5008ddfcf53c02e82d7eee2e57c38e5672ef89f6",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/.DS_Store"
+    }
+  },
+  {
+    "name": "Table 1.1 Number of schools by level of school education - page 24.csv",
+    "path": "UDISE 2019-20/csv_files/Table 1.1 Number of schools by level of school education - page 24.csv",
+    "sha": "e2c6d58ede31d70b9d6d2eef8a82df725a0a10f2",
+    "size": 1459,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%201.1%20Number%20of%20schools%20by%20level%20of%20school%20education%20-%20page%2024.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%201.1%20Number%20of%20schools%20by%20level%20of%20school%20education%20-%20page%2024.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/e2c6d58ede31d70b9d6d2eef8a82df725a0a10f2",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%201.1%20Number%20of%20schools%20by%20level%20of%20school%20education%20-%20page%2024.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%201.1%20Number%20of%20schools%20by%20level%20of%20school%20education%20-%20page%2024.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/e2c6d58ede31d70b9d6d2eef8a82df725a0a10f2",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%201.1%20Number%20of%20schools%20by%20level%20of%20school%20education%20-%20page%2024.csv"
+    }
+  },
+  {
+    "name": "Table 1.2 Number of schools by management and school category - page 25.csv",
+    "path": "UDISE 2019-20/csv_files/Table 1.2 Number of schools by management and school category - page 25.csv",
+    "sha": "d869c2623471f0ade9e6a3656a54354192b89dea",
+    "size": 2373,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%201.2%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2025.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%201.2%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2025.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/d869c2623471f0ade9e6a3656a54354192b89dea",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%201.2%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2025.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%201.2%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2025.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/d869c2623471f0ade9e6a3656a54354192b89dea",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%201.2%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2025.csv"
+    }
+  },
+  {
+    "name": "Table 1.3 Number of schools by management and school category - page 26.csv",
+    "path": "UDISE 2019-20/csv_files/Table 1.3 Number of schools by management and school category - page 26.csv",
+    "sha": "69f0603e73a9c33f40a1cef4cb2e29de2cbb03ff",
+    "size": 2209,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%201.3%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2026.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%201.3%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2026.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/69f0603e73a9c33f40a1cef4cb2e29de2cbb03ff",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%201.3%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2026.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%201.3%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2026.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/69f0603e73a9c33f40a1cef4cb2e29de2cbb03ff",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%201.3%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2026.csv"
+    }
+  },
+  {
+    "name": "Table 1.4 Number of schools by management and school category - page 27.csv",
+    "path": "UDISE 2019-20/csv_files/Table 1.4 Number of schools by management and school category - page 27.csv",
+    "sha": "3d9979d4c108c9689a0bdbfd2dd7b2dfef54b72a",
+    "size": 1853,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%201.4%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2027.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%201.4%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2027.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/3d9979d4c108c9689a0bdbfd2dd7b2dfef54b72a",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%201.4%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2027.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%201.4%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2027.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/3d9979d4c108c9689a0bdbfd2dd7b2dfef54b72a",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%201.4%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2027.csv"
+    }
+  },
+  {
+    "name": "Table 1.5 Number of schools by management and school category - page 28.csv",
+    "path": "UDISE 2019-20/csv_files/Table 1.5 Number of schools by management and school category - page 28.csv",
+    "sha": "2b87a396576674c46598708fc38e8453cb8a900d",
+    "size": 2122,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%201.5%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2028.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%201.5%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2028.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/2b87a396576674c46598708fc38e8453cb8a900d",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%201.5%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2028.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%201.5%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2028.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/2b87a396576674c46598708fc38e8453cb8a900d",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%201.5%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2028.csv"
+    }
+  },
+  {
+    "name": "Table 1.6 Number of schools by management and school category - page 29.csv",
+    "path": "UDISE 2019-20/csv_files/Table 1.6 Number of schools by management and school category - page 29.csv",
+    "sha": "d6819da1ad87575ed1b1b76b92118c82d7dc24e0",
+    "size": 1742,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%201.6%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2029.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%201.6%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2029.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/d6819da1ad87575ed1b1b76b92118c82d7dc24e0",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%201.6%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2029.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%201.6%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2029.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/d6819da1ad87575ed1b1b76b92118c82d7dc24e0",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%201.6%20Number%20of%20schools%20by%20management%20and%20school%20category%20-%20page%2029.csv"
+    }
+  },
+  {
+    "name": "Table 2.1 Number of teachers by management and school category - page 30.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.1 Number of teachers by management and school category - page 30.csv",
+    "sha": "4ed986a786918bc2a40854f23b27c88f9d1fbb10",
+    "size": 2782,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.1%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2030.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.1%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2030.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/4ed986a786918bc2a40854f23b27c88f9d1fbb10",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.1%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2030.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.1%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2030.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/4ed986a786918bc2a40854f23b27c88f9d1fbb10",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.1%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2030.csv"
+    }
+  },
+  {
+    "name": "Table 2.10 Number of teachers by management and classes taught - page 39.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.10 Number of teachers by management and classes taught - page 39.csv",
+    "sha": "bfe4b7f7357edf0698b024ee46e9f3ab52c6f6ba",
+    "size": 2068,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.10%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2039.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.10%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2039.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/bfe4b7f7357edf0698b024ee46e9f3ab52c6f6ba",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.10%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2039.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.10%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2039.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/bfe4b7f7357edf0698b024ee46e9f3ab52c6f6ba",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.10%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2039.csv"
+    }
+  },
+  {
+    "name": "Table 2.11 Pupil Teacher Ratio (PTR) by level of school education - page 40.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.11 Pupil Teacher Ratio (PTR) by level of school education - page 40.csv",
+    "sha": "8f6a9614208ae34f2bf189e7d33a20f43b1bf6b0",
+    "size": 1347,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.11%20Pupil%20Teacher%20Ratio%20(PTR)%20by%20level%20of%20school%20education%20-%20page%2040.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.11%20Pupil%20Teacher%20Ratio%20(PTR)%20by%20level%20of%20school%20education%20-%20page%2040.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/8f6a9614208ae34f2bf189e7d33a20f43b1bf6b0",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.11%20Pupil%20Teacher%20Ratio%20(PTR)%20by%20level%20of%20school%20education%20-%20page%2040.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.11%20Pupil%20Teacher%20Ratio%20(PTR)%20by%20level%20of%20school%20education%20-%20page%2040.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/8f6a9614208ae34f2bf189e7d33a20f43b1bf6b0",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.11%20Pupil%20Teacher%20Ratio%20(PTR)%20by%20level%20of%20school%20education%20-%20page%2040.csv"
+    }
+  },
+  {
+    "name": "Table 2.12 (continued) Number of teachers by management - page 42.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.12 (continued) Number of teachers by management - page 42.csv",
+    "sha": "076eedebff09097d613d65f9abcf5388d8b3cc5f",
+    "size": 2422,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.12%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2042.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.12%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2042.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/076eedebff09097d613d65f9abcf5388d8b3cc5f",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.12%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2042.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.12%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2042.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/076eedebff09097d613d65f9abcf5388d8b3cc5f",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.12%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2042.csv"
+    }
+  },
+  {
+    "name": "Table 2.12 (continued) Number of teachers by management - page 43.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.12 (continued) Number of teachers by management - page 43.csv",
+    "sha": "6b71a7c7198c5e26fd45d14c9bea21e75203f275",
+    "size": 2396,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.12%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2043.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.12%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2043.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/6b71a7c7198c5e26fd45d14c9bea21e75203f275",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.12%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2043.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.12%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2043.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/6b71a7c7198c5e26fd45d14c9bea21e75203f275",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.12%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2043.csv"
+    }
+  },
+  {
+    "name": "Table 2.12 Number of teachers by management - page 41.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.12 Number of teachers by management - page 41.csv",
+    "sha": "086060f5e547861f4962ef9bd8ea61145cab4c16",
+    "size": 3026,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.12%20Number%20of%20teachers%20by%20management%20-%20page%2041.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.12%20Number%20of%20teachers%20by%20management%20-%20page%2041.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/086060f5e547861f4962ef9bd8ea61145cab4c16",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.12%20Number%20of%20teachers%20by%20management%20-%20page%2041.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.12%20Number%20of%20teachers%20by%20management%20-%20page%2041.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/086060f5e547861f4962ef9bd8ea61145cab4c16",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.12%20Number%20of%20teachers%20by%20management%20-%20page%2041.csv"
+    }
+  },
+  {
+    "name": "Table 2.13 (continued) Number of teachers by management - page 45.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.13 (continued) Number of teachers by management - page 45.csv",
+    "sha": "7b04324d318c8b10d12be165ff31dd279591f524",
+    "size": 2234,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.13%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2045.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.13%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2045.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/7b04324d318c8b10d12be165ff31dd279591f524",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.13%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2045.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.13%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2045.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/7b04324d318c8b10d12be165ff31dd279591f524",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.13%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2045.csv"
+    }
+  },
+  {
+    "name": "Table 2.13 (continued) Number of teachers by management - page 46.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.13 (continued) Number of teachers by management - page 46.csv",
+    "sha": "28e71ef176cd70743e08187f0c6c51ffb7272b54",
+    "size": 2253,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.13%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2046.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.13%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2046.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/28e71ef176cd70743e08187f0c6c51ffb7272b54",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.13%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2046.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.13%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2046.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/28e71ef176cd70743e08187f0c6c51ffb7272b54",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.13%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2046.csv"
+    }
+  },
+  {
+    "name": "Table 2.13 Number of teachers by management - page 44.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.13 Number of teachers by management - page 44.csv",
+    "sha": "26c246cc3b1e68690e5db59068b214cb6dc24160",
+    "size": 2735,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.13%20Number%20of%20teachers%20by%20management%20-%20page%2044.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.13%20Number%20of%20teachers%20by%20management%20-%20page%2044.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/26c246cc3b1e68690e5db59068b214cb6dc24160",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.13%20Number%20of%20teachers%20by%20management%20-%20page%2044.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.13%20Number%20of%20teachers%20by%20management%20-%20page%2044.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/26c246cc3b1e68690e5db59068b214cb6dc24160",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.13%20Number%20of%20teachers%20by%20management%20-%20page%2044.csv"
+    }
+  },
+  {
+    "name": "Table 2.14 (continued) Number of teachers by management - page 48.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.14 (continued) Number of teachers by management - page 48.csv",
+    "sha": "0fba42d567c0234673d0ea16d8b2a7a3c927ba2a",
+    "size": 1848,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.14%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2048.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.14%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2048.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/0fba42d567c0234673d0ea16d8b2a7a3c927ba2a",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.14%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2048.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.14%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2048.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/0fba42d567c0234673d0ea16d8b2a7a3c927ba2a",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.14%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2048.csv"
+    }
+  },
+  {
+    "name": "Table 2.14 (continued) Number of teachers by management - page 49.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.14 (continued) Number of teachers by management - page 49.csv",
+    "sha": "24b6db4018c07b839d4327511beb9ca1a76fd5ec",
+    "size": 1899,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.14%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2049.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.14%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2049.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/24b6db4018c07b839d4327511beb9ca1a76fd5ec",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.14%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2049.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.14%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2049.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/24b6db4018c07b839d4327511beb9ca1a76fd5ec",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.14%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2049.csv"
+    }
+  },
+  {
+    "name": "Table 2.14 Number of teachers by management - page 47.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.14 Number of teachers by management - page 47.csv",
+    "sha": "69fe631d787b4ab94b6307d7e56adb9fedcbc7e0",
+    "size": 2187,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.14%20Number%20of%20teachers%20by%20management%20-%20page%2047.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.14%20Number%20of%20teachers%20by%20management%20-%20page%2047.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/69fe631d787b4ab94b6307d7e56adb9fedcbc7e0",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.14%20Number%20of%20teachers%20by%20management%20-%20page%2047.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.14%20Number%20of%20teachers%20by%20management%20-%20page%2047.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/69fe631d787b4ab94b6307d7e56adb9fedcbc7e0",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.14%20Number%20of%20teachers%20by%20management%20-%20page%2047.csv"
+    }
+  },
+  {
+    "name": "Table 2.15 (continued) Number of teachers by management - page 51.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.15 (continued) Number of teachers by management - page 51.csv",
+    "sha": "673e466b0db1558ae3dc08e1263103da0a1469dc",
+    "size": 2292,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.15%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2051.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.15%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2051.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/673e466b0db1558ae3dc08e1263103da0a1469dc",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.15%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2051.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.15%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2051.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/673e466b0db1558ae3dc08e1263103da0a1469dc",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.15%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2051.csv"
+    }
+  },
+  {
+    "name": "Table 2.15 (continued) Number of teachers by management - page 52.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.15 (continued) Number of teachers by management - page 52.csv",
+    "sha": "1607ceba19089ea5af552548c197fb377088bc01",
+    "size": 2225,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.15%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2052.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.15%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2052.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/1607ceba19089ea5af552548c197fb377088bc01",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.15%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2052.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.15%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2052.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/1607ceba19089ea5af552548c197fb377088bc01",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.15%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2052.csv"
+    }
+  },
+  {
+    "name": "Table 2.15 Number of teachers by management - page 50.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.15 Number of teachers by management - page 50.csv",
+    "sha": "77e086b037b8b8260262f861bb45f3a13d082c68",
+    "size": 2831,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.15%20Number%20of%20teachers%20by%20management%20-%20page%2050.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.15%20Number%20of%20teachers%20by%20management%20-%20page%2050.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/77e086b037b8b8260262f861bb45f3a13d082c68",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.15%20Number%20of%20teachers%20by%20management%20-%20page%2050.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.15%20Number%20of%20teachers%20by%20management%20-%20page%2050.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/77e086b037b8b8260262f861bb45f3a13d082c68",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.15%20Number%20of%20teachers%20by%20management%20-%20page%2050.csv"
+    }
+  },
+  {
+    "name": "Table 2.16 (continued) Number of teachers by management - page 54.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.16 (continued) Number of teachers by management - page 54.csv",
+    "sha": "993d89bb23599ab06ea86fd044a3a62490544bcc",
+    "size": 1774,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.16%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2054.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.16%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2054.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/993d89bb23599ab06ea86fd044a3a62490544bcc",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.16%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2054.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.16%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2054.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/993d89bb23599ab06ea86fd044a3a62490544bcc",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.16%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2054.csv"
+    }
+  },
+  {
+    "name": "Table 2.16 (continued) Number of teachers by management - page 55.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.16 (continued) Number of teachers by management - page 55.csv",
+    "sha": "3793535ce90a6064772962dc56ec005c4597f947",
+    "size": 1609,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.16%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2055.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.16%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2055.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/3793535ce90a6064772962dc56ec005c4597f947",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.16%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2055.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.16%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2055.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/3793535ce90a6064772962dc56ec005c4597f947",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.16%20(continued)%20Number%20of%20teachers%20by%20management%20-%20page%2055.csv"
+    }
+  },
+  {
+    "name": "Table 2.16 Number of teachers by management - page 53.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.16 Number of teachers by management - page 53.csv",
+    "sha": "68281ae17d5e59d60425a8c0b8ddd1f1c667f791",
+    "size": 2202,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.16%20Number%20of%20teachers%20by%20management%20-%20page%2053.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.16%20Number%20of%20teachers%20by%20management%20-%20page%2053.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/68281ae17d5e59d60425a8c0b8ddd1f1c667f791",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.16%20Number%20of%20teachers%20by%20management%20-%20page%2053.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.16%20Number%20of%20teachers%20by%20management%20-%20page%2053.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/68281ae17d5e59d60425a8c0b8ddd1f1c667f791",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.16%20Number%20of%20teachers%20by%20management%20-%20page%2053.csv"
+    }
+  },
+  {
+    "name": "Table 2.2 Number of teachers by management and school category - page 31.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.2 Number of teachers by management and school category - page 31.csv",
+    "sha": "719dfeca2ec9f656ba252cbb8030c96164411a91",
+    "size": 2577,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.2%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2031.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.2%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2031.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/719dfeca2ec9f656ba252cbb8030c96164411a91",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.2%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2031.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.2%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2031.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/719dfeca2ec9f656ba252cbb8030c96164411a91",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.2%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2031.csv"
+    }
+  },
+  {
+    "name": "Table 2.3 Number of teachers by management and school category - page 32.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.3 Number of teachers by management and school category - page 32.csv",
+    "sha": "6bbea7b6c9333545d61a6ae740dd34be0ddd58e0",
+    "size": 2111,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.3%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2032.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.3%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2032.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/6bbea7b6c9333545d61a6ae740dd34be0ddd58e0",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.3%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2032.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.3%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2032.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/6bbea7b6c9333545d61a6ae740dd34be0ddd58e0",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.3%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2032.csv"
+    }
+  },
+  {
+    "name": "Table 2.4 Number of teachers by management and school category - page 33.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.4 Number of teachers by management and school category - page 33.csv",
+    "sha": "a63007af04ff3f383a151115dae35f5eb7f4414d",
+    "size": 2481,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.4%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2033.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.4%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2033.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/a63007af04ff3f383a151115dae35f5eb7f4414d",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.4%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2033.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.4%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2033.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/a63007af04ff3f383a151115dae35f5eb7f4414d",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.4%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2033.csv"
+    }
+  },
+  {
+    "name": "Table 2.5 Number of teachers by management and school category - page 34.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.5 Number of teachers by management and school category - page 34.csv",
+    "sha": "6a347881dfb96c4e3d8e9db203484e3465d7cc0b",
+    "size": 1920,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.5%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2034.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.5%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2034.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/6a347881dfb96c4e3d8e9db203484e3465d7cc0b",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.5%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2034.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.5%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2034.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/6a347881dfb96c4e3d8e9db203484e3465d7cc0b",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.5%20Number%20of%20teachers%20by%20management%20and%20school%20category%20-%20page%2034.csv"
+    }
+  },
+  {
+    "name": "Table 2.6 Number of teachers by management and classes taught - page 35.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.6 Number of teachers by management and classes taught - page 35.csv",
+    "sha": "14c6b7bb844ea034a463feb58d7de8c8ec44194a",
+    "size": 2886,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.6%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2035.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.6%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2035.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/14c6b7bb844ea034a463feb58d7de8c8ec44194a",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.6%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2035.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.6%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2035.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/14c6b7bb844ea034a463feb58d7de8c8ec44194a",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.6%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2035.csv"
+    }
+  },
+  {
+    "name": "Table 2.7 Number of teachers by management and classes taught - page 36.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.7 Number of teachers by management and classes taught - page 36.csv",
+    "sha": "3921e1d755f46f1ff4ab0f82b41998185791aaf4",
+    "size": 2667,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.7%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2036.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.7%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2036.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/3921e1d755f46f1ff4ab0f82b41998185791aaf4",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.7%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2036.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.7%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2036.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/3921e1d755f46f1ff4ab0f82b41998185791aaf4",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.7%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2036.csv"
+    }
+  },
+  {
+    "name": "Table 2.8 Number of teachers by management and classes taught - page 37.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.8 Number of teachers by management and classes taught - page 37.csv",
+    "sha": "8ff66d0bdcfbfd619a6702394dd2dd95cbbc0664",
+    "size": 2230,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.8%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2037.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.8%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2037.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/8ff66d0bdcfbfd619a6702394dd2dd95cbbc0664",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.8%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2037.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.8%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2037.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/8ff66d0bdcfbfd619a6702394dd2dd95cbbc0664",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.8%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2037.csv"
+    }
+  },
+  {
+    "name": "Table 2.9 Number of teachers by management and classes taught - page 38.csv",
+    "path": "UDISE 2019-20/csv_files/Table 2.9 Number of teachers by management and classes taught - page 38.csv",
+    "sha": "4eec086219471e39638de46a37ddc8b0186d1525",
+    "size": 2724,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.9%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2038.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.9%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2038.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/4eec086219471e39638de46a37ddc8b0186d1525",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%202.9%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2038.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%202.9%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2038.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/4eec086219471e39638de46a37ddc8b0186d1525",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%202.9%20Number%20of%20teachers%20by%20management%20and%20classes%20taught%20-%20page%2038.csv"
+    }
+  },
+  {
+    "name": "Table 3.1 Enrolment of students by school management and level of school education - page 56.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.1 Enrolment of students by school management and level of school education - page 56.csv",
+    "sha": "bc12c95f8520be8aa37b8ec974e861687a6971f3",
+    "size": 2617,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.1%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2056.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.1%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2056.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/bc12c95f8520be8aa37b8ec974e861687a6971f3",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.1%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2056.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.1%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2056.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/bc12c95f8520be8aa37b8ec974e861687a6971f3",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.1%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2056.csv"
+    }
+  },
+  {
+    "name": "Table 3.10 (continued) Enrolment of students by gender - page 70.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.10 (continued) Enrolment of students by gender - page 70.csv",
+    "sha": "9b9896072ce992157b9297b5fcdf9c362ff44570",
+    "size": 2713,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.10%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2070.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.10%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2070.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/9b9896072ce992157b9297b5fcdf9c362ff44570",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.10%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2070.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.10%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2070.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/9b9896072ce992157b9297b5fcdf9c362ff44570",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.10%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2070.csv"
+    }
+  },
+  {
+    "name": "Table 3.10 Enrolment of students by gender - page 69.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.10 Enrolment of students by gender - page 69.csv",
+    "sha": "c97cd744e1103a92cf60d7f9517f26aa30198c9e",
+    "size": 2751,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.10%20Enrolment%20of%20students%20by%20gender%20-%20page%2069.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.10%20Enrolment%20of%20students%20by%20gender%20-%20page%2069.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/c97cd744e1103a92cf60d7f9517f26aa30198c9e",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.10%20Enrolment%20of%20students%20by%20gender%20-%20page%2069.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.10%20Enrolment%20of%20students%20by%20gender%20-%20page%2069.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/c97cd744e1103a92cf60d7f9517f26aa30198c9e",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.10%20Enrolment%20of%20students%20by%20gender%20-%20page%2069.csv"
+    }
+  },
+  {
+    "name": "Table 3.11 (continued) Enrolment of CWSN by gender and level of education.csv.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.11 (continued) Enrolment of CWSN by gender and level of education.csv.csv",
+    "sha": "fcae102a7e79d7d185bf9ffc7ce93d0f732d610f",
+    "size": 2304,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.11%20(continued)%20Enrolment%20of%20CWSN%20by%20gender%20and%20level%20of%20education.csv.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.11%20(continued)%20Enrolment%20of%20CWSN%20by%20gender%20and%20level%20of%20education.csv.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/fcae102a7e79d7d185bf9ffc7ce93d0f732d610f",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.11%20(continued)%20Enrolment%20of%20CWSN%20by%20gender%20and%20level%20of%20education.csv.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.11%20(continued)%20Enrolment%20of%20CWSN%20by%20gender%20and%20level%20of%20education.csv.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/fcae102a7e79d7d185bf9ffc7ce93d0f732d610f",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.11%20(continued)%20Enrolment%20of%20CWSN%20by%20gender%20and%20level%20of%20education.csv.csv"
+    }
+  },
+  {
+    "name": "Table 3.11 Enrolment of CWSN by gender and level of education.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.11 Enrolment of CWSN by gender and level of education.csv",
+    "sha": "3db03ba1cb3e7491a14fd777a3d879fd3262ae77",
+    "size": 2441,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.11%20Enrolment%20of%20CWSN%20by%20gender%20and%20level%20of%20education.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.11%20Enrolment%20of%20CWSN%20by%20gender%20and%20level%20of%20education.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/3db03ba1cb3e7491a14fd777a3d879fd3262ae77",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.11%20Enrolment%20of%20CWSN%20by%20gender%20and%20level%20of%20education.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.11%20Enrolment%20of%20CWSN%20by%20gender%20and%20level%20of%20education.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/3db03ba1cb3e7491a14fd777a3d879fd3262ae77",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.11%20Enrolment%20of%20CWSN%20by%20gender%20and%20level%20of%20education.csv"
+    }
+  },
+  {
+    "name": "Table 3.12 New admission of students in Class 1 who have preschool experience by gender.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.12 New admission of students in Class 1 who have preschool experience by gender.csv",
+    "sha": "68013ba6980e2a59c3a5736032728dd3be5c5d8a",
+    "size": 3630,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.12%20New%20admission%20of%20students%20in%20Class%201%20who%20have%20preschool%20experience%20by%20gender.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.12%20New%20admission%20of%20students%20in%20Class%201%20who%20have%20preschool%20experience%20by%20gender.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/68013ba6980e2a59c3a5736032728dd3be5c5d8a",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.12%20New%20admission%20of%20students%20in%20Class%201%20who%20have%20preschool%20experience%20by%20gender.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.12%20New%20admission%20of%20students%20in%20Class%201%20who%20have%20preschool%20experience%20by%20gender.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/68013ba6980e2a59c3a5736032728dd3be5c5d8a",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.12%20New%20admission%20of%20students%20in%20Class%201%20who%20have%20preschool%20experience%20by%20gender.csv"
+    }
+  },
+  {
+    "name": "Table 3.13 (continued) Enrolment of students by gender - page 75.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.13 (continued) Enrolment of students by gender - page 75.csv",
+    "sha": "287a2701090039cb5aa847f1931cfc597bee7eec",
+    "size": 2978,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2075.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2075.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/287a2701090039cb5aa847f1931cfc597bee7eec",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2075.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2075.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/287a2701090039cb5aa847f1931cfc597bee7eec",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2075.csv"
+    }
+  },
+  {
+    "name": "Table 3.13 (continued) Enrolment of students by gender - page 76.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.13 (continued) Enrolment of students by gender - page 76.csv",
+    "sha": "20a616418b40d73c93b8d894e15b8e4eaa8e30cf",
+    "size": 2780,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2076.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2076.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/20a616418b40d73c93b8d894e15b8e4eaa8e30cf",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2076.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2076.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/20a616418b40d73c93b8d894e15b8e4eaa8e30cf",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2076.csv"
+    }
+  },
+  {
+    "name": "Table 3.13 (continued) Enrolment of students by gender - page 77.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.13 (continued) Enrolment of students by gender - page 77.csv",
+    "sha": "925f74a5df2c65f9c7bfcc294f0f5bb3e2d67fed",
+    "size": 2955,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2077.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2077.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/925f74a5df2c65f9c7bfcc294f0f5bb3e2d67fed",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2077.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2077.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/925f74a5df2c65f9c7bfcc294f0f5bb3e2d67fed",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2077.csv"
+    }
+  },
+  {
+    "name": "Table 3.13 (continued) Enrolment of students by gender - page 78.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.13 (continued) Enrolment of students by gender - page 78.csv",
+    "sha": "76421f69808ecbe9e38ff783dec4feae658411c8",
+    "size": 2049,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2078.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2078.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/76421f69808ecbe9e38ff783dec4feae658411c8",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2078.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2078.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/76421f69808ecbe9e38ff783dec4feae658411c8",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2078.csv"
+    }
+  },
+  {
+    "name": "Table 3.13 (continued) Enrolment of students by gender - page 79.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.13 (continued) Enrolment of students by gender - page 79.csv",
+    "sha": "9dfb095a25d024eeaf75556f291e2ca876f9c14d",
+    "size": 2050,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2079.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2079.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/9dfb095a25d024eeaf75556f291e2ca876f9c14d",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2079.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2079.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/9dfb095a25d024eeaf75556f291e2ca876f9c14d",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2079.csv"
+    }
+  },
+  {
+    "name": "Table 3.13 (continued) Enrolment of students by gender - page 80.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.13 (continued) Enrolment of students by gender - page 80.csv",
+    "sha": "eafaa538c8826be41f01c1f99f99d1a8ee64faca",
+    "size": 2561,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2080.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2080.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/eafaa538c8826be41f01c1f99f99d1a8ee64faca",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2080.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2080.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/eafaa538c8826be41f01c1f99f99d1a8ee64faca",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2080.csv"
+    }
+  },
+  {
+    "name": "Table 3.13 (continued) Enrolment of students by gender - page 81.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.13 (continued) Enrolment of students by gender - page 81.csv",
+    "sha": "1fd0b29fd32f17ba0f87f0605937882224f2a4fc",
+    "size": 1988,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2081.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2081.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/1fd0b29fd32f17ba0f87f0605937882224f2a4fc",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2081.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2081.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/1fd0b29fd32f17ba0f87f0605937882224f2a4fc",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2081.csv"
+    }
+  },
+  {
+    "name": "Table 3.13 (continued) Enrolment of students by gender - page 82.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.13 (continued) Enrolment of students by gender - page 82.csv",
+    "sha": "d2b231efadad40173e19d8ea9388bd340737d208",
+    "size": 2298,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2082.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2082.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/d2b231efadad40173e19d8ea9388bd340737d208",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2082.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2082.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/d2b231efadad40173e19d8ea9388bd340737d208",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2082.csv"
+    }
+  },
+  {
+    "name": "Table 3.13 (continued) Enrolment of students by gender - page 83.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.13 (continued) Enrolment of students by gender - page 83.csv",
+    "sha": "305528240efbcc2b23bdfb6c1510bf6da8ca98bc",
+    "size": 1998,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2083.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2083.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/305528240efbcc2b23bdfb6c1510bf6da8ca98bc",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2083.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2083.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/305528240efbcc2b23bdfb6c1510bf6da8ca98bc",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2083.csv"
+    }
+  },
+  {
+    "name": "Table 3.13 (continued) Enrolment of students by gender - page 84.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.13 (continued) Enrolment of students by gender - page 84.csv",
+    "sha": "4a64721e68e560beb5c14b3f1f93d0150a177bde",
+    "size": 1950,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2084.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2084.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/4a64721e68e560beb5c14b3f1f93d0150a177bde",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2084.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2084.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/4a64721e68e560beb5c14b3f1f93d0150a177bde",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2084.csv"
+    }
+  },
+  {
+    "name": "Table 3.13 (continued) Enrolment of students by gender - page 85.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.13 (continued) Enrolment of students by gender - page 85.csv",
+    "sha": "e4b9d4495ec5efe173aa8c534fa0cc2f0589195e",
+    "size": 1810,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2085.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2085.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/e4b9d4495ec5efe173aa8c534fa0cc2f0589195e",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2085.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2085.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/e4b9d4495ec5efe173aa8c534fa0cc2f0589195e",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2085.csv"
+    }
+  },
+  {
+    "name": "Table 3.13 Enrolment of students by gender - page 74.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.13 Enrolment of students by gender - page 74.csv",
+    "sha": "115f61eaa589baf915a4a18bebb6f212507988d5",
+    "size": 3081,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20Enrolment%20of%20students%20by%20gender%20-%20page%2074.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20Enrolment%20of%20students%20by%20gender%20-%20page%2074.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/115f61eaa589baf915a4a18bebb6f212507988d5",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.13%20Enrolment%20of%20students%20by%20gender%20-%20page%2074.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.13%20Enrolment%20of%20students%20by%20gender%20-%20page%2074.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/115f61eaa589baf915a4a18bebb6f212507988d5",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.13%20Enrolment%20of%20students%20by%20gender%20-%20page%2074.csv"
+    }
+  },
+  {
+    "name": "Table 3.2 Enrolment of students by school management and level of school education - page 57.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.2 Enrolment of students by school management and level of school education - page 57.csv",
+    "sha": "adc1cdffa09f2a8fe0a5ae9a7ca3d1a4382ac76f",
+    "size": 2498,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.2%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2057.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.2%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2057.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/adc1cdffa09f2a8fe0a5ae9a7ca3d1a4382ac76f",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.2%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2057.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.2%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2057.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/adc1cdffa09f2a8fe0a5ae9a7ca3d1a4382ac76f",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.2%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2057.csv"
+    }
+  },
+  {
+    "name": "Table 3.3 Enrolment of students by school management and level of school education - page 58.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.3 Enrolment of students by school management and level of school education - page 58.csv",
+    "sha": "da1315db621097ef0b1257fa7bba04838c8482ba",
+    "size": 2119,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.3%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2058.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.3%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2058.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/da1315db621097ef0b1257fa7bba04838c8482ba",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.3%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2058.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.3%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2058.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/da1315db621097ef0b1257fa7bba04838c8482ba",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.3%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2058.csv"
+    }
+  },
+  {
+    "name": "Table 3.4 Enrolment of students by school management and level of school education - page 59.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.4 Enrolment of students by school management and level of school education - page 59.csv",
+    "sha": "c490387ec48c95be5561d52bbf657d4721aae148",
+    "size": 2495,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.4%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2059.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.4%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2059.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/c490387ec48c95be5561d52bbf657d4721aae148",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.4%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2059.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.4%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2059.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/c490387ec48c95be5561d52bbf657d4721aae148",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.4%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2059.csv"
+    }
+  },
+  {
+    "name": "Table 3.5 Enrolment of students by school management and level of school education - page 60.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.5 Enrolment of students by school management and level of school education - page 60.csv",
+    "sha": "c819819da7cd3e4d09cfef8c5d5d1321223af9d3",
+    "size": 1887,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.5%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2060.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.5%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2060.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/c819819da7cd3e4d09cfef8c5d5d1321223af9d3",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.5%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2060.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.5%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2060.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/c819819da7cd3e4d09cfef8c5d5d1321223af9d3",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.5%20Enrolment%20of%20students%20by%20school%20management%20and%20level%20of%20school%20education%20-%20page%2060.csv"
+    }
+  },
+  {
+    "name": "Table 3.6 (continued) Enrolment of students by gender - page 62.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.6 (continued) Enrolment of students by gender - page 62.csv",
+    "sha": "7531680c2a852911daf20b2e85cd21e2efb367aa",
+    "size": 4055,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.6%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2062.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.6%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2062.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/7531680c2a852911daf20b2e85cd21e2efb367aa",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.6%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2062.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.6%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2062.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/7531680c2a852911daf20b2e85cd21e2efb367aa",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.6%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2062.csv"
+    }
+  },
+  {
+    "name": "Table 3.6 Enrolment of students by gender - page 61.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.6 Enrolment of students by gender - page 61.csv",
+    "sha": "c31972f8fa906bf8854cd251dade2b3c7ae1aa82",
+    "size": 3901,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.6%20Enrolment%20of%20students%20by%20gender%20-%20page%2061.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.6%20Enrolment%20of%20students%20by%20gender%20-%20page%2061.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/c31972f8fa906bf8854cd251dade2b3c7ae1aa82",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.6%20Enrolment%20of%20students%20by%20gender%20-%20page%2061.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.6%20Enrolment%20of%20students%20by%20gender%20-%20page%2061.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/c31972f8fa906bf8854cd251dade2b3c7ae1aa82",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.6%20Enrolment%20of%20students%20by%20gender%20-%20page%2061.csv"
+    }
+  },
+  {
+    "name": "Table 3.7 (continued) Enrolment of students by gender - page 64.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.7 (continued) Enrolment of students by gender - page 64.csv",
+    "sha": "2d8933556aac6197277c035b306fcfc01dbdf7f9",
+    "size": 3877,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.7%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2064.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.7%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2064.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/2d8933556aac6197277c035b306fcfc01dbdf7f9",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.7%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2064.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.7%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2064.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/2d8933556aac6197277c035b306fcfc01dbdf7f9",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.7%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2064.csv"
+    }
+  },
+  {
+    "name": "Table 3.7 Enrolment of students by gender - page 63.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.7 Enrolment of students by gender - page 63.csv",
+    "sha": "db07121b0d8211ff8bf38d333b6003a4ec5ee291",
+    "size": 3668,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.7%20Enrolment%20of%20students%20by%20gender%20-%20page%2063.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.7%20Enrolment%20of%20students%20by%20gender%20-%20page%2063.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/db07121b0d8211ff8bf38d333b6003a4ec5ee291",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.7%20Enrolment%20of%20students%20by%20gender%20-%20page%2063.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.7%20Enrolment%20of%20students%20by%20gender%20-%20page%2063.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/db07121b0d8211ff8bf38d333b6003a4ec5ee291",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.7%20Enrolment%20of%20students%20by%20gender%20-%20page%2063.csv"
+    }
+  },
+  {
+    "name": "Table 3.8 (continued) Enrolment of students by gender - page 66.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.8 (continued) Enrolment of students by gender - page 66.csv",
+    "sha": "58154f2955f3b7c81da0c8e09daa12b91bf078bb",
+    "size": 3296,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.8%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2066.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.8%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2066.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/58154f2955f3b7c81da0c8e09daa12b91bf078bb",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.8%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2066.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.8%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2066.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/58154f2955f3b7c81da0c8e09daa12b91bf078bb",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.8%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2066.csv"
+    }
+  },
+  {
+    "name": "Table 3.8 Enrolment of students by gender - page 65.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.8 Enrolment of students by gender - page 65.csv",
+    "sha": "bfaa4f243f5a62d475d0ecea47421105343b9786",
+    "size": 2969,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.8%20Enrolment%20of%20students%20by%20gender%20-%20page%2065.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.8%20Enrolment%20of%20students%20by%20gender%20-%20page%2065.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/bfaa4f243f5a62d475d0ecea47421105343b9786",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.8%20Enrolment%20of%20students%20by%20gender%20-%20page%2065.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.8%20Enrolment%20of%20students%20by%20gender%20-%20page%2065.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/bfaa4f243f5a62d475d0ecea47421105343b9786",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.8%20Enrolment%20of%20students%20by%20gender%20-%20page%2065.csv"
+    }
+  },
+  {
+    "name": "Table 3.9 (continued) Enrolment of students by gender - page 68.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.9 (continued) Enrolment of students by gender - page 68.csv",
+    "sha": "5c60036e6fd46a1de63996182cfb7d1d1160419d",
+    "size": 3796,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.9%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2068.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.9%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2068.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/5c60036e6fd46a1de63996182cfb7d1d1160419d",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.9%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2068.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.9%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2068.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/5c60036e6fd46a1de63996182cfb7d1d1160419d",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.9%20(continued)%20Enrolment%20of%20students%20by%20gender%20-%20page%2068.csv"
+    }
+  },
+  {
+    "name": "Table 3.9 Enrolment of students by gender - page 67.csv",
+    "path": "UDISE 2019-20/csv_files/Table 3.9 Enrolment of students by gender - page 67.csv",
+    "sha": "41603121f787377991df087e83e07be149fbc7cb",
+    "size": 3689,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.9%20Enrolment%20of%20students%20by%20gender%20-%20page%2067.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.9%20Enrolment%20of%20students%20by%20gender%20-%20page%2067.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/41603121f787377991df087e83e07be149fbc7cb",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%203.9%20Enrolment%20of%20students%20by%20gender%20-%20page%2067.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%203.9%20Enrolment%20of%20students%20by%20gender%20-%20page%2067.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/41603121f787377991df087e83e07be149fbc7cb",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%203.9%20Enrolment%20of%20students%20by%20gender%20-%20page%2067.csv"
+    }
+  },
+  {
+    "name": "Table 4 Number of schools by affiliation board and level of school education - page 86.csv",
+    "path": "UDISE 2019-20/csv_files/Table 4 Number of schools by affiliation board and level of school education - page 86.csv",
+    "sha": "faa1b74f40544d5e85c36eeef91b7c4ba84226b6",
+    "size": 2919,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%204%20Number%20of%20schools%20by%20affiliation%20board%20and%20level%20of%20school%20education%20-%20page%2086.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%204%20Number%20of%20schools%20by%20affiliation%20board%20and%20level%20of%20school%20education%20-%20page%2086.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/faa1b74f40544d5e85c36eeef91b7c4ba84226b6",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%204%20Number%20of%20schools%20by%20affiliation%20board%20and%20level%20of%20school%20education%20-%20page%2086.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%204%20Number%20of%20schools%20by%20affiliation%20board%20and%20level%20of%20school%20education%20-%20page%2086.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/faa1b74f40544d5e85c36eeef91b7c4ba84226b6",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%204%20Number%20of%20schools%20by%20affiliation%20board%20and%20level%20of%20school%20education%20-%20page%2086.csv"
+    }
+  },
+  {
+    "name": "Table 5.1 Gross Enrolment Ratio (GER) by Gender and Level of school education - page 87.csv",
+    "path": "UDISE 2019-20/csv_files/Table 5.1 Gross Enrolment Ratio (GER) by Gender and Level of school education - page 87.csv",
+    "sha": "8f5bb92d85c7039a6ff949a9f2a5f32258c2f3c3",
+    "size": 3807,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.1%20Gross%20Enrolment%20Ratio%20(GER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2087.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.1%20Gross%20Enrolment%20Ratio%20(GER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2087.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/8f5bb92d85c7039a6ff949a9f2a5f32258c2f3c3",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%205.1%20Gross%20Enrolment%20Ratio%20(GER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2087.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.1%20Gross%20Enrolment%20Ratio%20(GER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2087.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/8f5bb92d85c7039a6ff949a9f2a5f32258c2f3c3",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.1%20Gross%20Enrolment%20Ratio%20(GER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2087.csv"
+    }
+  },
+  {
+    "name": "Table 5.10 Percentage of all minority groups’ enrolment to total enrolment by Gender and Level of school education, 2019-20.csv",
+    "path": "UDISE 2019-20/csv_files/Table 5.10 Percentage of all minority groups’ enrolment to total enrolment by Gender and Level of school education, 2019-20.csv",
+    "sha": "d0d0aca4f96dc52ba070147cdda65cb983ef20da",
+    "size": 4783,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.10%20Percentage%20of%20all%20minority%20groups%E2%80%99%20enrolment%20to%20total%20enrolment%20by%20Gender%20and%20Level%20of%20school%20education,%202019-20.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.10%20Percentage%20of%20all%20minority%20groups%E2%80%99%20enrolment%20to%20total%20enrolment%20by%20Gender%20and%20Level%20of%20school%20education,%202019-20.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/d0d0aca4f96dc52ba070147cdda65cb983ef20da",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table 5.10 Percentage of all minority groups’ enrolment to total enrolment by Gender and Level of school education, 2019-20.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.10%20Percentage%20of%20all%20minority%20groups%E2%80%99%20enrolment%20to%20total%20enrolment%20by%20Gender%20and%20Level%20of%20school%20education,%202019-20.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/d0d0aca4f96dc52ba070147cdda65cb983ef20da",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.10%20Percentage%20of%20all%20minority%20groups%E2%80%99%20enrolment%20to%20total%20enrolment%20by%20Gender%20and%20Level%20of%20school%20education,%202019-20.csv"
+    }
+  },
+  {
+    "name": "Table 5.11 Promotion Rate by level of school education and gender - page 97.csv",
+    "path": "UDISE 2019-20/csv_files/Table 5.11 Promotion Rate by level of school education and gender - page 97.csv",
+    "sha": "5c62d3bb7447fab7b379ac190bbd10013c35c946",
+    "size": 2313,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.11%20Promotion%20Rate%20by%20level%20of%20school%20education%20and%20gender%20-%20page%2097.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.11%20Promotion%20Rate%20by%20level%20of%20school%20education%20and%20gender%20-%20page%2097.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/5c62d3bb7447fab7b379ac190bbd10013c35c946",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%205.11%20Promotion%20Rate%20by%20level%20of%20school%20education%20and%20gender%20-%20page%2097.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.11%20Promotion%20Rate%20by%20level%20of%20school%20education%20and%20gender%20-%20page%2097.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/5c62d3bb7447fab7b379ac190bbd10013c35c946",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.11%20Promotion%20Rate%20by%20level%20of%20school%20education%20and%20gender%20-%20page%2097.csv"
+    }
+  },
+  {
+    "name": "Table 5.12 Repetition Rate by level of school education and gender - page 98.csv",
+    "path": "UDISE 2019-20/csv_files/Table 5.12 Repetition Rate by level of school education and gender - page 98.csv",
+    "sha": "f34cac76d4c3732a5a0b1e4e68066f6fd01f4b9b",
+    "size": 2034,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.12%20Repetition%20Rate%20by%20level%20of%20school%20education%20and%20gender%20-%20page%2098.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.12%20Repetition%20Rate%20by%20level%20of%20school%20education%20and%20gender%20-%20page%2098.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/f34cac76d4c3732a5a0b1e4e68066f6fd01f4b9b",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%205.12%20Repetition%20Rate%20by%20level%20of%20school%20education%20and%20gender%20-%20page%2098.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.12%20Repetition%20Rate%20by%20level%20of%20school%20education%20and%20gender%20-%20page%2098.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/f34cac76d4c3732a5a0b1e4e68066f6fd01f4b9b",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.12%20Repetition%20Rate%20by%20level%20of%20school%20education%20and%20gender%20-%20page%2098.csv"
+    }
+  },
+  {
+    "name": "Table 5.13 Dropout Rate by level of school education and gender - page 99.csv",
+    "path": "UDISE 2019-20/csv_files/Table 5.13 Dropout Rate by level of school education and gender - page 99.csv",
+    "sha": "c8e882c07ce031a7c6dc457c7cb6478f3f294ed8",
+    "size": 2108,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.13%20Dropout%20Rate%20by%20level%20of%20school%20education%20and%20gender%20-%20page%2099.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.13%20Dropout%20Rate%20by%20level%20of%20school%20education%20and%20gender%20-%20page%2099.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/c8e882c07ce031a7c6dc457c7cb6478f3f294ed8",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%205.13%20Dropout%20Rate%20by%20level%20of%20school%20education%20and%20gender%20-%20page%2099.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.13%20Dropout%20Rate%20by%20level%20of%20school%20education%20and%20gender%20-%20page%2099.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/c8e882c07ce031a7c6dc457c7cb6478f3f294ed8",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.13%20Dropout%20Rate%20by%20level%20of%20school%20education%20and%20gender%20-%20page%2099.csv"
+    }
+  },
+  {
+    "name": "Table 5.14 Transition Rate by level of education and gender - page 100.csv",
+    "path": "UDISE 2019-20/csv_files/Table 5.14 Transition Rate by level of education and gender - page 100.csv",
+    "sha": "0b6bde9c4f169f7df8bca51c7585ea152a02b7cb",
+    "size": 2702,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.14%20Transition%20Rate%20by%20level%20of%20education%20and%20gender%20-%20page%20100.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.14%20Transition%20Rate%20by%20level%20of%20education%20and%20gender%20-%20page%20100.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/0b6bde9c4f169f7df8bca51c7585ea152a02b7cb",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%205.14%20Transition%20Rate%20by%20level%20of%20education%20and%20gender%20-%20page%20100.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.14%20Transition%20Rate%20by%20level%20of%20education%20and%20gender%20-%20page%20100.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/0b6bde9c4f169f7df8bca51c7585ea152a02b7cb",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.14%20Transition%20Rate%20by%20level%20of%20education%20and%20gender%20-%20page%20100.csv"
+    }
+  },
+  {
+    "name": "Table 5.15 Retention Rate by level of education and gender - page 101.csv",
+    "path": "UDISE 2019-20/csv_files/Table 5.15 Retention Rate by level of education and gender - page 101.csv",
+    "sha": "37312021d1786d1019d1bf171daaf63149d3868a",
+    "size": 2852,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.15%20Retention%20Rate%20by%20level%20of%20education%20and%20gender%20-%20page%20101.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.15%20Retention%20Rate%20by%20level%20of%20education%20and%20gender%20-%20page%20101.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/37312021d1786d1019d1bf171daaf63149d3868a",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%205.15%20Retention%20Rate%20by%20level%20of%20education%20and%20gender%20-%20page%20101.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.15%20Retention%20Rate%20by%20level%20of%20education%20and%20gender%20-%20page%20101.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/37312021d1786d1019d1bf171daaf63149d3868a",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.15%20Retention%20Rate%20by%20level%20of%20education%20and%20gender%20-%20page%20101.csv"
+    }
+  },
+  {
+    "name": "Table 5.2 Gross Enrolment Ratio (GER) by Gender and Level of school education - page 88.csv",
+    "path": "UDISE 2019-20/csv_files/Table 5.2 Gross Enrolment Ratio (GER) by Gender and Level of school education - page 88.csv",
+    "sha": "1132141bde88c34ccaf3411fcaea30d4b5b8e3e4",
+    "size": 3865,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.2%20Gross%20Enrolment%20Ratio%20(GER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2088.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.2%20Gross%20Enrolment%20Ratio%20(GER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2088.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/1132141bde88c34ccaf3411fcaea30d4b5b8e3e4",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%205.2%20Gross%20Enrolment%20Ratio%20(GER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2088.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.2%20Gross%20Enrolment%20Ratio%20(GER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2088.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/1132141bde88c34ccaf3411fcaea30d4b5b8e3e4",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.2%20Gross%20Enrolment%20Ratio%20(GER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2088.csv"
+    }
+  },
+  {
+    "name": "Table 5.3 Gross Enrolment Ratio (GER) by Gender and Level of school education - page 89.csv",
+    "path": "UDISE 2019-20/csv_files/Table 5.3 Gross Enrolment Ratio (GER) by Gender and Level of school education - page 89.csv",
+    "sha": "815f1dfa3ce4b9f950ced0345183207052b5bea4",
+    "size": 3747,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.3%20Gross%20Enrolment%20Ratio%20(GER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2089.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.3%20Gross%20Enrolment%20Ratio%20(GER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2089.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/815f1dfa3ce4b9f950ced0345183207052b5bea4",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%205.3%20Gross%20Enrolment%20Ratio%20(GER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2089.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.3%20Gross%20Enrolment%20Ratio%20(GER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2089.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/815f1dfa3ce4b9f950ced0345183207052b5bea4",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.3%20Gross%20Enrolment%20Ratio%20(GER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2089.csv"
+    }
+  },
+  {
+    "name": "Table 5.4 Net Enrolment Rate (NER) by Gender and Level of school education - page 90.csv",
+    "path": "UDISE 2019-20/csv_files/Table 5.4 Net Enrolment Rate (NER) by Gender and Level of school education - page 90.csv",
+    "sha": "7f0bba592d726bfc20bb9134a6c9160ae217721a",
+    "size": 3593,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.4%20Net%20Enrolment%20Rate%20(NER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2090.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.4%20Net%20Enrolment%20Rate%20(NER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2090.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/7f0bba592d726bfc20bb9134a6c9160ae217721a",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%205.4%20Net%20Enrolment%20Rate%20(NER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2090.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.4%20Net%20Enrolment%20Rate%20(NER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2090.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/7f0bba592d726bfc20bb9134a6c9160ae217721a",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.4%20Net%20Enrolment%20Rate%20(NER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2090.csv"
+    }
+  },
+  {
+    "name": "Table 5.5 Adjusted Net Enrolment Rate (ANER) by Gender and Level of school education - page 91.csv",
+    "path": "UDISE 2019-20/csv_files/Table 5.5 Adjusted Net Enrolment Rate (ANER) by Gender and Level of school education - page 91.csv",
+    "sha": "cd4d5cf45bebfe90c53b1a5ca10c9eaa319ecf88",
+    "size": 2947,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.5%20Adjusted%20Net%20Enrolment%20Rate%20(ANER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2091.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.5%20Adjusted%20Net%20Enrolment%20Rate%20(ANER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2091.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/cd4d5cf45bebfe90c53b1a5ca10c9eaa319ecf88",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%205.5%20Adjusted%20Net%20Enrolment%20Rate%20(ANER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2091.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.5%20Adjusted%20Net%20Enrolment%20Rate%20(ANER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2091.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/cd4d5cf45bebfe90c53b1a5ca10c9eaa319ecf88",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.5%20Adjusted%20Net%20Enrolment%20Rate%20(ANER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2091.csv"
+    }
+  },
+  {
+    "name": "Table 5.6 Age Specific Enrolment Rate (ASER) by Gender and Level of school education - page 92.csv",
+    "path": "UDISE 2019-20/csv_files/Table 5.6 Age Specific Enrolment Rate (ASER) by Gender and Level of school education - page 92.csv",
+    "sha": "9a7f2c03a8935e9b51db164fb226bd8cdfd719d0",
+    "size": 3545,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.6%20Age%20Specific%20Enrolment%20Rate%20(ASER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2092.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.6%20Age%20Specific%20Enrolment%20Rate%20(ASER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2092.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/9a7f2c03a8935e9b51db164fb226bd8cdfd719d0",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%205.6%20Age%20Specific%20Enrolment%20Rate%20(ASER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2092.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.6%20Age%20Specific%20Enrolment%20Rate%20(ASER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2092.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/9a7f2c03a8935e9b51db164fb226bd8cdfd719d0",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.6%20Age%20Specific%20Enrolment%20Rate%20(ASER)%20by%20Gender%20and%20Level%20of%20school%20education%20-%20page%2092.csv"
+    }
+  },
+  {
+    "name": "Table 5.7 Gender Parity Index (GPI) of GER by Level of school education - page 93.csv",
+    "path": "UDISE 2019-20/csv_files/Table 5.7 Gender Parity Index (GPI) of GER by Level of school education - page 93.csv",
+    "sha": "2648b09e887c864da4d8dfc74b2a96fbbc35a5ef",
+    "size": 1590,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.7%20Gender%20Parity%20Index%20(GPI)%20of%20GER%20by%20Level%20of%20school%20education%20-%20page%2093.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.7%20Gender%20Parity%20Index%20(GPI)%20of%20GER%20by%20Level%20of%20school%20education%20-%20page%2093.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/2648b09e887c864da4d8dfc74b2a96fbbc35a5ef",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%205.7%20Gender%20Parity%20Index%20(GPI)%20of%20GER%20by%20Level%20of%20school%20education%20-%20page%2093.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.7%20Gender%20Parity%20Index%20(GPI)%20of%20GER%20by%20Level%20of%20school%20education%20-%20page%2093.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/2648b09e887c864da4d8dfc74b2a96fbbc35a5ef",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.7%20Gender%20Parity%20Index%20(GPI)%20of%20GER%20by%20Level%20of%20school%20education%20-%20page%2093.csv"
+    }
+  },
+  {
+    "name": "Table 5.8 Percentage of OBC enrolment to total enrolment by gender and level of school education.csv",
+    "path": "UDISE 2019-20/csv_files/Table 5.8 Percentage of OBC enrolment to total enrolment by gender and level of school education.csv",
+    "sha": "ccb72357d4bf41d90415e5ac21a1ba8c9089676a",
+    "size": 4732,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.8%20Percentage%20of%20OBC%20enrolment%20to%20total%20enrolment%20by%20gender%20and%20level%20of%20school%20education.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.8%20Percentage%20of%20OBC%20enrolment%20to%20total%20enrolment%20by%20gender%20and%20level%20of%20school%20education.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/ccb72357d4bf41d90415e5ac21a1ba8c9089676a",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%205.8%20Percentage%20of%20OBC%20enrolment%20to%20total%20enrolment%20by%20gender%20and%20level%20of%20school%20education.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.8%20Percentage%20of%20OBC%20enrolment%20to%20total%20enrolment%20by%20gender%20and%20level%20of%20school%20education.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/ccb72357d4bf41d90415e5ac21a1ba8c9089676a",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.8%20Percentage%20of%20OBC%20enrolment%20to%20total%20enrolment%20by%20gender%20and%20level%20of%20school%20education.csv"
+    }
+  },
+  {
+    "name": "Table 5.9 Percentage of Muslim minority enrolment to total enrolment by Gender and Level of school education.csv",
+    "path": "UDISE 2019-20/csv_files/Table 5.9 Percentage of Muslim minority enrolment to total enrolment by Gender and Level of school education.csv",
+    "sha": "cf2bb2e21c44fa89eb29883f94e7b3e3bf8bbec4",
+    "size": 4520,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.9%20Percentage%20of%20Muslim%20minority%20enrolment%20to%20total%20enrolment%20by%20Gender%20and%20Level%20of%20school%20education.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.9%20Percentage%20of%20Muslim%20minority%20enrolment%20to%20total%20enrolment%20by%20Gender%20and%20Level%20of%20school%20education.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/cf2bb2e21c44fa89eb29883f94e7b3e3bf8bbec4",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%205.9%20Percentage%20of%20Muslim%20minority%20enrolment%20to%20total%20enrolment%20by%20Gender%20and%20Level%20of%20school%20education.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%205.9%20Percentage%20of%20Muslim%20minority%20enrolment%20to%20total%20enrolment%20by%20Gender%20and%20Level%20of%20school%20education.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/cf2bb2e21c44fa89eb29883f94e7b3e3bf8bbec4",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%205.9%20Percentage%20of%20Muslim%20minority%20enrolment%20to%20total%20enrolment%20by%20Gender%20and%20Level%20of%20school%20education.csv"
+    }
+  },
+  {
+    "name": "Table 6.1 (continued) Number of schools by management - page 103.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.1 (continued) Number of schools by management - page 103.csv",
+    "sha": "e235be77e1312bde6e69d185583946875334c7c4",
+    "size": 2706,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.1%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20103.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.1%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20103.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/e235be77e1312bde6e69d185583946875334c7c4",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.1%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20103.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.1%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20103.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/e235be77e1312bde6e69d185583946875334c7c4",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.1%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20103.csv"
+    }
+  },
+  {
+    "name": "Table 6.1 Number of schools by management - page 102.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.1 Number of schools by management - page 102.csv",
+    "sha": "9fb04805c15f2d66c2e0115323e1b7df2f82ff13",
+    "size": 3444,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.1%20Number%20of%20schools%20by%20management%20-%20page%20102.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.1%20Number%20of%20schools%20by%20management%20-%20page%20102.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/9fb04805c15f2d66c2e0115323e1b7df2f82ff13",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.1%20Number%20of%20schools%20by%20management%20-%20page%20102.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.1%20Number%20of%20schools%20by%20management%20-%20page%20102.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/9fb04805c15f2d66c2e0115323e1b7df2f82ff13",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.1%20Number%20of%20schools%20by%20management%20-%20page%20102.csv"
+    }
+  },
+  {
+    "name": "Table 6.10 Number of schools by management and availability of functional computer - page 116.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.10 Number of schools by management and availability of functional computer - page 116.csv",
+    "sha": "ca64e33a41b0b8b850840e367bc4bf9154ac8e56",
+    "size": 3586,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.10%20Number%20of%20schools%20by%20management%20and%20availability%20of%20functional%20computer%20-%20page%20116.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.10%20Number%20of%20schools%20by%20management%20and%20availability%20of%20functional%20computer%20-%20page%20116.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/ca64e33a41b0b8b850840e367bc4bf9154ac8e56",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.10%20Number%20of%20schools%20by%20management%20and%20availability%20of%20functional%20computer%20-%20page%20116.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.10%20Number%20of%20schools%20by%20management%20and%20availability%20of%20functional%20computer%20-%20page%20116.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/ca64e33a41b0b8b850840e367bc4bf9154ac8e56",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.10%20Number%20of%20schools%20by%20management%20and%20availability%20of%20functional%20computer%20-%20page%20116.csv"
+    }
+  },
+  {
+    "name": "Table 6.11 Number of schools by management and availability of internet facility - page 117.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.11 Number of schools by management and availability of internet facility - page 117.csv",
+    "sha": "78a09e9f728a588f7a1f666a86a084de1996a2a9",
+    "size": 3498,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.11%20Number%20of%20schools%20by%20management%20and%20availability%20of%20internet%20facility%20-%20page%20117.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.11%20Number%20of%20schools%20by%20management%20and%20availability%20of%20internet%20facility%20-%20page%20117.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/78a09e9f728a588f7a1f666a86a084de1996a2a9",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.11%20Number%20of%20schools%20by%20management%20and%20availability%20of%20internet%20facility%20-%20page%20117.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.11%20Number%20of%20schools%20by%20management%20and%20availability%20of%20internet%20facility%20-%20page%20117.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/78a09e9f728a588f7a1f666a86a084de1996a2a9",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.11%20Number%20of%20schools%20by%20management%20and%20availability%20of%20internet%20facility%20-%20page%20117.csv"
+    }
+  },
+  {
+    "name": "Table 6.12 (continued) Number of schools by management and availability of Children With Special Needs (CWSN) friendly toilet and functional CWSN friendly toilet.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.12 (continued) Number of schools by management and availability of Children With Special Needs (CWSN) friendly toilet and functional CWSN friendly toilet.csv",
+    "sha": "8da15efb387236c56aa637e2d0dff2dd722a1959",
+    "size": 2699,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.12%20(continued)%20Number%20of%20schools%20by%20management%20and%20availability%20of%20Children%20With%20Special%20Needs%20(CWSN)%20friendly%20toilet%20and%20functional%20CWSN%20friendly%20toilet.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.12%20(continued)%20Number%20of%20schools%20by%20management%20and%20availability%20of%20Children%20With%20Special%20Needs%20(CWSN)%20friendly%20toilet%20and%20functional%20CWSN%20friendly%20toilet.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/8da15efb387236c56aa637e2d0dff2dd722a1959",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.12%20(continued)%20Number%20of%20schools%20by%20management%20and%20availability%20of%20Children%20With%20Special%20Needs%20(CWSN)%20friendly%20toilet%20and%20functional%20CWSN%20friendly%20toilet.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.12%20(continued)%20Number%20of%20schools%20by%20management%20and%20availability%20of%20Children%20With%20Special%20Needs%20(CWSN)%20friendly%20toilet%20and%20functional%20CWSN%20friendly%20toilet.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/8da15efb387236c56aa637e2d0dff2dd722a1959",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.12%20(continued)%20Number%20of%20schools%20by%20management%20and%20availability%20of%20Children%20With%20Special%20Needs%20(CWSN)%20friendly%20toilet%20and%20functional%20CWSN%20friendly%20toilet.csv"
+    }
+  },
+  {
+    "name": "Table 6.12 Number of schools by management and availability of Children With Special Needs (CWSN) friendly toilet and functional CWSN friendly toilet.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.12 Number of schools by management and availability of Children With Special Needs (CWSN) friendly toilet and functional CWSN friendly toilet.csv",
+    "sha": "beedbc19b1c5a55bbf57ace6f9a056ed43526aa8",
+    "size": 3192,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.12%20Number%20of%20schools%20by%20management%20and%20availability%20of%20Children%20With%20Special%20Needs%20(CWSN)%20friendly%20toilet%20and%20functional%20CWSN%20friendly%20toilet.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.12%20Number%20of%20schools%20by%20management%20and%20availability%20of%20Children%20With%20Special%20Needs%20(CWSN)%20friendly%20toilet%20and%20functional%20CWSN%20friendly%20toilet.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/beedbc19b1c5a55bbf57ace6f9a056ed43526aa8",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.12%20Number%20of%20schools%20by%20management%20and%20availability%20of%20Children%20With%20Special%20Needs%20(CWSN)%20friendly%20toilet%20and%20functional%20CWSN%20friendly%20toilet.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.12%20Number%20of%20schools%20by%20management%20and%20availability%20of%20Children%20With%20Special%20Needs%20(CWSN)%20friendly%20toilet%20and%20functional%20CWSN%20friendly%20toilet.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/beedbc19b1c5a55bbf57ace6f9a056ed43526aa8",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.12%20Number%20of%20schools%20by%20management%20and%20availability%20of%20Children%20With%20Special%20Needs%20(CWSN)%20friendly%20toilet%20and%20functional%20CWSN%20friendly%20toilet.csv"
+    }
+  },
+  {
+    "name": "Table 6.13 Number of schools by management and availability ramps for Children With Special Needs (CWSN).csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.13 Number of schools by management and availability ramps for Children With Special Needs (CWSN).csv",
+    "sha": "293941af14594fecc850581154bb5b494ef0b7a8",
+    "size": 3550,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.13%20Number%20of%20schools%20by%20management%20and%20availability%20ramps%20for%20Children%20With%20Special%20Needs%20(CWSN).csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.13%20Number%20of%20schools%20by%20management%20and%20availability%20ramps%20for%20Children%20With%20Special%20Needs%20(CWSN).csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/293941af14594fecc850581154bb5b494ef0b7a8",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.13%20Number%20of%20schools%20by%20management%20and%20availability%20ramps%20for%20Children%20With%20Special%20Needs%20(CWSN).csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.13%20Number%20of%20schools%20by%20management%20and%20availability%20ramps%20for%20Children%20With%20Special%20Needs%20(CWSN).csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/293941af14594fecc850581154bb5b494ef0b7a8",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.13%20Number%20of%20schools%20by%20management%20and%20availability%20ramps%20for%20Children%20With%20Special%20Needs%20(CWSN).csv"
+    }
+  },
+  {
+    "name": "Table 6.14 Number of schools by management and availability of ramps with handrails for Children With Special Needs (CWSN).csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.14 Number of schools by management and availability of ramps with handrails for Children With Special Needs (CWSN).csv",
+    "sha": "02103c7f5bb7396dd79ecf1975dd10c422f0807b",
+    "size": 3501,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.14%20Number%20of%20schools%20by%20management%20and%20availability%20of%20ramps%20with%20handrails%20for%20Children%20With%20Special%20Needs%20(CWSN).csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.14%20Number%20of%20schools%20by%20management%20and%20availability%20of%20ramps%20with%20handrails%20for%20Children%20With%20Special%20Needs%20(CWSN).csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/02103c7f5bb7396dd79ecf1975dd10c422f0807b",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.14%20Number%20of%20schools%20by%20management%20and%20availability%20of%20ramps%20with%20handrails%20for%20Children%20With%20Special%20Needs%20(CWSN).csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.14%20Number%20of%20schools%20by%20management%20and%20availability%20of%20ramps%20with%20handrails%20for%20Children%20With%20Special%20Needs%20(CWSN).csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/02103c7f5bb7396dd79ecf1975dd10c422f0807b",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.14%20Number%20of%20schools%20by%20management%20and%20availability%20of%20ramps%20with%20handrails%20for%20Children%20With%20Special%20Needs%20(CWSN).csv"
+    }
+  },
+  {
+    "name": "Table 6.15 Number of schools by availability of drinking water facility within school premises and major source of drinking water – all types of management.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.15 Number of schools by availability of drinking water facility within school premises and major source of drinking water – all types of management.csv",
+    "sha": "df39ecd75c9aa6887c3df0c2e9c1df222e455333",
+    "size": 2560,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.15%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20all%20types%20of%20management.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.15%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20all%20types%20of%20management.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/df39ecd75c9aa6887c3df0c2e9c1df222e455333",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table 6.15 Number of schools by availability of drinking water facility within school premises and major source of drinking water – all types of management.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.15%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20all%20types%20of%20management.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/df39ecd75c9aa6887c3df0c2e9c1df222e455333",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.15%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20all%20types%20of%20management.csv"
+    }
+  },
+  {
+    "name": "Table 6.16 Number of schools by availability of drinking water facility within school premises and major source of drinking water – Government schools.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.16 Number of schools by availability of drinking water facility within school premises and major source of drinking water – Government schools.csv",
+    "sha": "10701f98fa4bb3d6c2f4859f505852b09caa9c56",
+    "size": 2499,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.16%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20Government%20schools.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.16%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20Government%20schools.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/10701f98fa4bb3d6c2f4859f505852b09caa9c56",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table 6.16 Number of schools by availability of drinking water facility within school premises and major source of drinking water – Government schools.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.16%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20Government%20schools.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/10701f98fa4bb3d6c2f4859f505852b09caa9c56",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.16%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20Government%20schools.csv"
+    }
+  },
+  {
+    "name": "Table 6.17 Number of schools by availability of drinking water facility within school premises and major source of drinking water – Government aided schools.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.17 Number of schools by availability of drinking water facility within school premises and major source of drinking water – Government aided schools.csv",
+    "sha": "ba32f2906cb39c3e70d02c8151df1cfb39e4b764",
+    "size": 2111,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.17%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20Government%20aided%20schools.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.17%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20Government%20aided%20schools.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/ba32f2906cb39c3e70d02c8151df1cfb39e4b764",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table 6.17 Number of schools by availability of drinking water facility within school premises and major source of drinking water – Government aided schools.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.17%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20Government%20aided%20schools.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/ba32f2906cb39c3e70d02c8151df1cfb39e4b764",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.17%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20Government%20aided%20schools.csv"
+    }
+  },
+  {
+    "name": "Table 6.18 Number of schools by availability of drinking water facility within school premises and major source of drinking water – Private unaided schools.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.18 Number of schools by availability of drinking water facility within school premises and major source of drinking water – Private unaided schools.csv",
+    "sha": "bf6a2e8cdd21853e3232129f5add7c2eb7d67982",
+    "size": 2356,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.18%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20Private%20unaided%20schools.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.18%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20Private%20unaided%20schools.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/bf6a2e8cdd21853e3232129f5add7c2eb7d67982",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table 6.18 Number of schools by availability of drinking water facility within school premises and major source of drinking water – Private unaided schools.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.18%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20Private%20unaided%20schools.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/bf6a2e8cdd21853e3232129f5add7c2eb7d67982",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.18%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20Private%20unaided%20schools.csv"
+    }
+  },
+  {
+    "name": "Table 6.19 Number of schools by availability of drinking water facility within school premises and major source of drinking water – other schools.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.19 Number of schools by availability of drinking water facility within school premises and major source of drinking water – other schools.csv",
+    "sha": "960dd6769de189894abf9f8f89e28091f2d727b5",
+    "size": 2065,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.19%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20other%20schools.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.19%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20other%20schools.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/960dd6769de189894abf9f8f89e28091f2d727b5",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table 6.19 Number of schools by availability of drinking water facility within school premises and major source of drinking water – other schools.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.19%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20other%20schools.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/960dd6769de189894abf9f8f89e28091f2d727b5",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.19%20Number%20of%20schools%20by%20availability%20of%20drinking%20water%20facility%20within%20school%20premises%20and%20major%20source%20of%20drinking%20water%20%E2%80%93%20other%20schools.csv"
+    }
+  },
+  {
+    "name": "Table 6.2 (continued) Number of schools by management - page 105.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.2 (continued) Number of schools by management - page 105.csv",
+    "sha": "5416d52f4a2dfe7045ec277f15c8be9c0d07d8ff",
+    "size": 2678,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.2%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20105.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.2%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20105.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/5416d52f4a2dfe7045ec277f15c8be9c0d07d8ff",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.2%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20105.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.2%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20105.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/5416d52f4a2dfe7045ec277f15c8be9c0d07d8ff",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.2%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20105.csv"
+    }
+  },
+  {
+    "name": "Table 6.2 Number of schools by management - page 104.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.2 Number of schools by management - page 104.csv",
+    "sha": "7d1ab6d8175cf23927ae12f8c885d587d06a9b09",
+    "size": 3469,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.2%20Number%20of%20schools%20by%20management%20-%20page%20104.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.2%20Number%20of%20schools%20by%20management%20-%20page%20104.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/7d1ab6d8175cf23927ae12f8c885d587d06a9b09",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.2%20Number%20of%20schools%20by%20management%20-%20page%20104.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.2%20Number%20of%20schools%20by%20management%20-%20page%20104.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/7d1ab6d8175cf23927ae12f8c885d587d06a9b09",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.2%20Number%20of%20schools%20by%20management%20-%20page%20104.csv"
+    }
+  },
+  {
+    "name": "Table 6.3 (continued) Number of schools by management - page 107.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.3 (continued) Number of schools by management - page 107.csv",
+    "sha": "01017f8a3aec8dab59bebe5dd8b53367a00ad821",
+    "size": 2815,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.3%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20107.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.3%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20107.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/01017f8a3aec8dab59bebe5dd8b53367a00ad821",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.3%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20107.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.3%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20107.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/01017f8a3aec8dab59bebe5dd8b53367a00ad821",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.3%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20107.csv"
+    }
+  },
+  {
+    "name": "Table 6.3 Number of schools by management - page 106.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.3 Number of schools by management - page 106.csv",
+    "sha": "9abacd99416e1b0f30cc8c8e3a033e192a43ec77",
+    "size": 3497,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.3%20Number%20of%20schools%20by%20management%20-%20page%20106.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.3%20Number%20of%20schools%20by%20management%20-%20page%20106.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/9abacd99416e1b0f30cc8c8e3a033e192a43ec77",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.3%20Number%20of%20schools%20by%20management%20-%20page%20106.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.3%20Number%20of%20schools%20by%20management%20-%20page%20106.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/9abacd99416e1b0f30cc8c8e3a033e192a43ec77",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.3%20Number%20of%20schools%20by%20management%20-%20page%20106.csv"
+    }
+  },
+  {
+    "name": "Table 6.4 (continued) Number of schools by management - page 109.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.4 (continued) Number of schools by management - page 109.csv",
+    "sha": "7fcff9a8d37f0e6e4cd2818ca911ef3d2704d1ad",
+    "size": 2776,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.4%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20109.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.4%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20109.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/7fcff9a8d37f0e6e4cd2818ca911ef3d2704d1ad",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.4%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20109.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.4%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20109.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/7fcff9a8d37f0e6e4cd2818ca911ef3d2704d1ad",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.4%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20109.csv"
+    }
+  },
+  {
+    "name": "Table 6.4 Number of schools by management - page 108.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.4 Number of schools by management - page 108.csv",
+    "sha": "d7294ec39ec7fb3644385645a86fa5edcfa67c59",
+    "size": 3493,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.4%20Number%20of%20schools%20by%20management%20-%20page%20108.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.4%20Number%20of%20schools%20by%20management%20-%20page%20108.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/d7294ec39ec7fb3644385645a86fa5edcfa67c59",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.4%20Number%20of%20schools%20by%20management%20-%20page%20108.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.4%20Number%20of%20schools%20by%20management%20-%20page%20108.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/d7294ec39ec7fb3644385645a86fa5edcfa67c59",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.4%20Number%20of%20schools%20by%20management%20-%20page%20108.csv"
+    }
+  },
+  {
+    "name": "Table 6.5 (continued) Number of schools by management - page 111.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.5 (continued) Number of schools by management - page 111.csv",
+    "sha": "b61ce615fada9065901a3c2255fa6cad7717309a",
+    "size": 2671,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.5%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20111.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.5%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20111.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/b61ce615fada9065901a3c2255fa6cad7717309a",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.5%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20111.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.5%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20111.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/b61ce615fada9065901a3c2255fa6cad7717309a",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.5%20(continued)%20Number%20of%20schools%20by%20management%20-%20page%20111.csv"
+    }
+  },
+  {
+    "name": "Table 6.5 Number of schools by management - page 110.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.5 Number of schools by management - page 110.csv",
+    "sha": "c065db4a4d0ce7384149b76aa0783ede2fdaa3d8",
+    "size": 3461,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.5%20Number%20of%20schools%20by%20management%20-%20page%20110.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.5%20Number%20of%20schools%20by%20management%20-%20page%20110.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/c065db4a4d0ce7384149b76aa0783ede2fdaa3d8",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.5%20Number%20of%20schools%20by%20management%20-%20page%20110.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.5%20Number%20of%20schools%20by%20management%20-%20page%20110.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/c065db4a4d0ce7384149b76aa0783ede2fdaa3d8",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.5%20Number%20of%20schools%20by%20management%20-%20page%20110.csv"
+    }
+  },
+  {
+    "name": "Table 6.6 Number of schools by management and availability of hand wash facility - page 112.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.6 Number of schools by management and availability of hand wash facility - page 112.csv",
+    "sha": "fef2e664ed055496ddffb6e3630dd4c97b1db4c1",
+    "size": 3563,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.6%20Number%20of%20schools%20by%20management%20and%20availability%20of%20hand%20wash%20facility%20-%20page%20112.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.6%20Number%20of%20schools%20by%20management%20and%20availability%20of%20hand%20wash%20facility%20-%20page%20112.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/fef2e664ed055496ddffb6e3630dd4c97b1db4c1",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.6%20Number%20of%20schools%20by%20management%20and%20availability%20of%20hand%20wash%20facility%20-%20page%20112.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.6%20Number%20of%20schools%20by%20management%20and%20availability%20of%20hand%20wash%20facility%20-%20page%20112.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/fef2e664ed055496ddffb6e3630dd4c97b1db4c1",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.6%20Number%20of%20schools%20by%20management%20and%20availability%20of%20hand%20wash%20facility%20-%20page%20112.csv"
+    }
+  },
+  {
+    "name": "Table 6.7 Number of schools by management and availability of library facility - page 113.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.7 Number of schools by management and availability of library facility - page 113.csv",
+    "sha": "c6230d9af0272bc3e633aeec87dba31ae551db91",
+    "size": 3558,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.7%20Number%20of%20schools%20by%20management%20and%20availability%20of%20library%20facility%20-%20page%20113.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.7%20Number%20of%20schools%20by%20management%20and%20availability%20of%20library%20facility%20-%20page%20113.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/c6230d9af0272bc3e633aeec87dba31ae551db91",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.7%20Number%20of%20schools%20by%20management%20and%20availability%20of%20library%20facility%20-%20page%20113.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.7%20Number%20of%20schools%20by%20management%20and%20availability%20of%20library%20facility%20-%20page%20113.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/c6230d9af0272bc3e633aeec87dba31ae551db91",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.7%20Number%20of%20schools%20by%20management%20and%20availability%20of%20library%20facility%20-%20page%20113.csv"
+    }
+  },
+  {
+    "name": "Table 6.8 Number of schools which conducted medical checkups in the last academic year by? - page 114.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.8 Number of schools which conducted medical checkups in the last academic year by? - page 114.csv",
+    "sha": "d089b179291d897f272fef371853fb60f9c7d542",
+    "size": 3647,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.8%20Number%20of%20schools%20which%20conducted%20medical%20checkups%20in%20the%20last%20academic%20year%20by%3F%20-%20page%20114.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.8%20Number%20of%20schools%20which%20conducted%20medical%20checkups%20in%20the%20last%20academic%20year%20by%3F%20-%20page%20114.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/d089b179291d897f272fef371853fb60f9c7d542",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.8%20Number%20of%20schools%20which%20conducted%20medical%20checkups%20in%20the%20last%20academic%20year%20by%3F%20-%20page%20114.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.8%20Number%20of%20schools%20which%20conducted%20medical%20checkups%20in%20the%20last%20academic%20year%20by%3F%20-%20page%20114.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/d089b179291d897f272fef371853fb60f9c7d542",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.8%20Number%20of%20schools%20which%20conducted%20medical%20checkups%20in%20the%20last%20academic%20year%20by%3F%20-%20page%20114.csv"
+    }
+  },
+  {
+    "name": "Table 6.9 Number of schools by management and availability of computer facility - page 115.csv",
+    "path": "UDISE 2019-20/csv_files/Table 6.9 Number of schools by management and availability of computer facility - page 115.csv",
+    "sha": "5050d51a9fa71899ee9af00b27d39e8c2f9d943b",
+    "size": 3565,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.9%20Number%20of%20schools%20by%20management%20and%20availability%20of%20computer%20facility%20-%20page%20115.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.9%20Number%20of%20schools%20by%20management%20and%20availability%20of%20computer%20facility%20-%20page%20115.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/5050d51a9fa71899ee9af00b27d39e8c2f9d943b",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%206.9%20Number%20of%20schools%20by%20management%20and%20availability%20of%20computer%20facility%20-%20page%20115.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%206.9%20Number%20of%20schools%20by%20management%20and%20availability%20of%20computer%20facility%20-%20page%20115.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/5050d51a9fa71899ee9af00b27d39e8c2f9d943b",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%206.9%20Number%20of%20schools%20by%20management%20and%20availability%20of%20computer%20facility%20-%20page%20115.csv"
+    }
+  },
+  {
+    "name": "Table 7 Number of Secondary and Higher Secondary schools having vocational courses under NSQF by management and enrolment under vocational courses.csv",
+    "path": "UDISE 2019-20/csv_files/Table 7 Number of Secondary and Higher Secondary schools having vocational courses under NSQF by management and enrolment under vocational courses.csv",
+    "sha": "69d35b8f77b698981185d813b378e948ce3c1008",
+    "size": 2897,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%207%20Number%20of%20Secondary%20and%20Higher%20Secondary%20schools%20having%20vocational%20courses%20under%20NSQF%20by%20management%20and%20enrolment%20under%20vocational%20courses.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%207%20Number%20of%20Secondary%20and%20Higher%20Secondary%20schools%20having%20vocational%20courses%20under%20NSQF%20by%20management%20and%20enrolment%20under%20vocational%20courses.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/69d35b8f77b698981185d813b378e948ce3c1008",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%207%20Number%20of%20Secondary%20and%20Higher%20Secondary%20schools%20having%20vocational%20courses%20under%20NSQF%20by%20management%20and%20enrolment%20under%20vocational%20courses.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%207%20Number%20of%20Secondary%20and%20Higher%20Secondary%20schools%20having%20vocational%20courses%20under%20NSQF%20by%20management%20and%20enrolment%20under%20vocational%20courses.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/69d35b8f77b698981185d813b378e948ce3c1008",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%207%20Number%20of%20Secondary%20and%20Higher%20Secondary%20schools%20having%20vocational%20courses%20under%20NSQF%20by%20management%20and%20enrolment%20under%20vocational%20courses.csv"
+    }
+  },
+  {
+    "name": "Table 8.1 (continued) Population projection by gender and age group - page 129.csv",
+    "path": "UDISE 2019-20/csv_files/Table 8.1 (continued) Population projection by gender and age group - page 129.csv",
+    "sha": "76a0e7d4c033defca004cbe35ae28dc955313d16",
+    "size": 3050,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%208.1%20(continued)%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20129.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%208.1%20(continued)%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20129.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/76a0e7d4c033defca004cbe35ae28dc955313d16",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%208.1%20(continued)%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20129.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%208.1%20(continued)%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20129.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/76a0e7d4c033defca004cbe35ae28dc955313d16",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%208.1%20(continued)%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20129.csv"
+    }
+  },
+  {
+    "name": "Table 8.1 Population projection by gender and age group - page 128.csv",
+    "path": "UDISE 2019-20/csv_files/Table 8.1 Population projection by gender and age group - page 128.csv",
+    "sha": "dc5c1696bd09e48b725fb66833e37700ee45da5e",
+    "size": 3063,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%208.1%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20128.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%208.1%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20128.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/dc5c1696bd09e48b725fb66833e37700ee45da5e",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%208.1%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20128.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%208.1%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20128.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/dc5c1696bd09e48b725fb66833e37700ee45da5e",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%208.1%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20128.csv"
+    }
+  },
+  {
+    "name": "Table 8.2 Population projection by gender and age group - page 130.csv",
+    "path": "UDISE 2019-20/csv_files/Table 8.2 Population projection by gender and age group - page 130.csv",
+    "sha": "2972104ab34ad6158f037534a70d917f65f41805",
+    "size": 2597,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%208.2%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20130.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%208.2%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20130.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/2972104ab34ad6158f037534a70d917f65f41805",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%208.2%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20130.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%208.2%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20130.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/2972104ab34ad6158f037534a70d917f65f41805",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%208.2%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20130.csv"
+    }
+  },
+  {
+    "name": "Table 8.2(continued) Population projection by gender and age group - page 131.csv",
+    "path": "UDISE 2019-20/csv_files/Table 8.2(continued) Population projection by gender and age group - page 131.csv",
+    "sha": "d8a3890d15dc8b07d6827a544b3de58fb6a7deeb",
+    "size": 2598,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%208.2(continued)%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20131.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%208.2(continued)%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20131.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/d8a3890d15dc8b07d6827a544b3de58fb6a7deeb",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%208.2(continued)%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20131.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%208.2(continued)%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20131.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/d8a3890d15dc8b07d6827a544b3de58fb6a7deeb",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%208.2(continued)%20Population%20projection%20by%20gender%20and%20age%20group%20-%20page%20131.csv"
+    }
+  },
+  {
+    "name": "Table 8.3 (continued) Population projection by Gender - page 133.csv",
+    "path": "UDISE 2019-20/csv_files/Table 8.3 (continued) Population projection by Gender - page 133.csv",
+    "sha": "94e202aabc5ba9a7b0a39b455c1e1ae49fa8f2cc",
+    "size": 2587,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%208.3%20(continued)%20Population%20projection%20by%20Gender%20-%20page%20133.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%208.3%20(continued)%20Population%20projection%20by%20Gender%20-%20page%20133.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/94e202aabc5ba9a7b0a39b455c1e1ae49fa8f2cc",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%208.3%20(continued)%20Population%20projection%20by%20Gender%20-%20page%20133.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%208.3%20(continued)%20Population%20projection%20by%20Gender%20-%20page%20133.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/94e202aabc5ba9a7b0a39b455c1e1ae49fa8f2cc",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%208.3%20(continued)%20Population%20projection%20by%20Gender%20-%20page%20133.csv"
+    }
+  },
+  {
+    "name": "Table 8.3 Population projection by Gender - page 132.csv",
+    "path": "UDISE 2019-20/csv_files/Table 8.3 Population projection by Gender - page 132.csv",
+    "sha": "04512b8739db17dfa84f7e11fd6485258cb8d613",
+    "size": 2595,
+    "url": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%208.3%20Population%20projection%20by%20Gender%20-%20page%20132.csv?ref=main",
+    "html_url": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%208.3%20Population%20projection%20by%20Gender%20-%20page%20132.csv",
+    "git_url": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/04512b8739db17dfa84f7e11fd6485258cb8d613",
+    "download_url": "https://raw.githubusercontent.com/gsidhu/udise-csv-data/main/UDISE%202019-20/csv_files/Table%208.3%20Population%20projection%20by%20Gender%20-%20page%20132.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/gsidhu/udise-csv-data/contents/UDISE%202019-20/csv_files/Table%208.3%20Population%20projection%20by%20Gender%20-%20page%20132.csv?ref=main",
+      "git": "https://api.github.com/repos/gsidhu/udise-csv-data/git/blobs/04512b8739db17dfa84f7e11fd6485258cb8d613",
+      "html": "https://github.com/gsidhu/udise-csv-data/blob/main/UDISE%202019-20/csv_files/Table%208.3%20Population%20projection%20by%20Gender%20-%20page%20132.csv"
+    }
+  }
+]
+
