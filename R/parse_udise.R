@@ -12,6 +12,21 @@ suppressPackageStartupMessages({
 })
 source("R/clean_states.R")
 
+# Normalised key used to match the "same" indicator across years (table
+# numbers and page numbers change between UDISE+ reports, titles mostly do not).
+indicator_key <- function(x) {
+  norm_part <- function(p) {
+    p |> str_to_lower() |>
+      str_replace_all("[\u2013\u2014\u2212]", "-") |>
+      str_replace_all("(\\d)\\s*to\\s*(\\d)", "\\1-\\2") |>
+      str_replace_all("\\bmale\\b", "boys") |> str_replace_all("\\bfemale\\b", "girls") |>
+      str_replace_all("[^a-z0-9]+", "")          # also repairs words split by PDF line breaks
+  }
+  vapply(str_split(x, fixed(" | ")),
+         function(parts) paste(norm_part(parts), collapse = "|"), character(1))
+}
+
+
 read_raw_matrix <- function(path) {
   n <- max(count.fields(path, sep = ",", quote = "\"", blank.lines.skip = FALSE), na.rm = TRUE)
   d <- utils::read.csv(path, header = FALSE, colClasses = "character",
@@ -54,6 +69,21 @@ fill_forward <- function(x) {
   x
 }
 
+
+#' Spread a header level whose labels are packed in consecutive cells starting
+#' at the first data column over the full data span (see parse_udise_file).
+spread_packed_level <- function(r, last_col) {
+  pos <- which(nzchar(r))
+  pos <- pos[pos > 1]
+  k <- length(pos); span <- last_col - 1
+  if (k >= 2 && pos[1] == 2 && all(diff(pos) == 1) && span %% k == 0 && span / k >= 2) {
+    out <- rep("", length(r))
+    out[2 + (seq_len(k) - 1) * (span / k)] <- r[pos]
+    return(out)
+  }
+  r
+}
+
 #' Parse one file. Returns list(data = tibble, note = character).
 parse_udise_file <- function(path, year) {
   meta <- table_meta(basename(path))
@@ -72,11 +102,24 @@ parse_udise_file <- function(path, year) {
   if (any(shifted)) vals[shifted, ] <- cbind(m[shifted, -1, drop = FALSE], "")
   first <- state_rows[1]
 
+  body <- vals[state_rows, , drop = FALSE]
+  states <- lab[state_rows]
+  keep_cols <- which(seq_len(nc) > 1 &
+                       apply(body, 2, function(col) any(!is.na(parse_num(col)))))
+  if (length(keep_cols) == 0) return(list(data = NULL, note = "no numeric columns", meta = meta))
+  last_col <- max(keep_cols)
+
   hdr_idx <- setdiff(seq_len(first - 1), which(apply(m, 1, is_numbering_row)))
   hdr <- m[hdr_idx, , drop = FALSE]
   if (length(hdr_idx) > 0) hdr[, 1] <- ""             # col 1 holds the state label, not data
   hdr <- hdr[apply(hdr, 1, function(r) any(nzchar(r))), , drop = FALSE]
-  # drop header lines that just repeat the title / "State/UT" labels and the page footnotes
+  hdr <- matrix(hdr, ncol = nc)
+  # The PDF->CSV conversion sometimes packs a merged header level (e.g. Primary,
+  # Upper Primary, Elementary...) into consecutive cells instead of leaving them
+  # above the first column of each group. Spread such a level evenly over the
+  # data columns when that divides exactly; otherwise leave it as extracted.
+  hdr <- t(apply(hdr, 1, spread_packed_level, last_col = last_col))
+  if (nc == 1) hdr <- t(hdr)
   paths <- if (nrow(hdr) == 0) rep("", nc) else {
     filled <- t(apply(hdr, 1, fill_forward))
     if (nc == 1) filled <- t(filled)
@@ -88,18 +131,13 @@ parse_udise_file <- function(path, year) {
   paths <- str_remove_all(paths, "(^|\\s\\|\\s)(India\\s*/\\s*State\\s*/\\s*UT|State\\s*/\\s*UT)")
   paths <- str_remove(paths, "^\\s*\\|\\s*")
 
-  body <- vals[state_rows, , drop = FALSE]
-  states <- lab[state_rows]
-  keep_cols <- which(seq_len(nc) > 1 &
-                       apply(body, 2, function(col) any(!is.na(parse_num(col)))))
-  if (length(keep_cols) == 0) return(list(data = NULL, note = "no numeric columns", meta = meta))
-
   hdrs <- ifelse(nzchar(paths[keep_cols]), paths[keep_cols], paste0("column ", keep_cols))
   # The PDF->CSV conversion often loses an upper header level (e.g. the
   # management type or social group). When one header path then repeats within
   # a file, number the repeats left to right so no column is lost or merged.
-  rep_n <- ave(seq_along(hdrs), hdrs, FUN = seq_along)
-  hdrs  <- ifelse(ave(rep_n, hdrs, FUN = max) > 1, paste0(hdrs, " (group ", rep_n, ")"), hdrs)
+  hkey  <- indicator_key(hdrs)
+  rep_n <- ave(seq_along(hdrs), hkey, FUN = seq_along)
+  hdrs  <- ifelse(ave(rep_n, hkey, FUN = max) > 1, paste0(hdrs, " (group ", rep_n, ")"), hdrs)
   out <- map2_df(keep_cols, hdrs, function(j, h) {
     tibble(state = states, col_index = j, header = h,
            value = parse_num(body[, j]), raw = body[, j])

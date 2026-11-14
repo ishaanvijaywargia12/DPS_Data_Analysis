@@ -4,13 +4,6 @@
 suppressPackageStartupMessages({ library(dplyr); library(tidyr); library(stringr); library(purrr) })
 source("R/clean_states.R")
 
-# Normalised key used to match the "same" indicator across years (table
-# numbers and page numbers change between UDISE+ reports, titles mostly do not).
-indicator_key <- function(x) {
-  x |> str_to_lower() |> str_replace_all("[–—−]", "-") |>
-    str_replace_all("[^a-z0-9]+", " ") |> str_squish()
-}
-
 # Heuristic: additive quantities (counts) vs ratios/rates/percentages.
 classify_unit <- function(title, header) {
   txt <- str_to_lower(paste(title, header))

@@ -1,7 +1,7 @@
 # Step 1 (entry point): scrape (cached) -> parse -> tidy panel. Run: Rscript Web_Scraping_DA.R
 # Refactored from the original single script (kept in legacy/Web_Scraping_DA_original.R).
 source("R/scrape_udise.R"); source("R/scrape_dps.R")
-source("R/parse_udise.R");  source("R/build_panel.R")
+source("R/parse_udise.R"); source("R/build_panel.R")
 dir.create("data/processed", showWarnings = FALSE, recursive = TRUE)
 
 manifest <- scrape_udise()

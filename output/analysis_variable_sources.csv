@@ -1,0 +1,34 @@
+var,year,indicator
+ger_sec,2019-20,Gross Enrolment Ratio (GER) by Gender and Level of school education | Gross Enrolment Ratio (GER) – All Social Groups | Secondary (9-10) | Total
+ger_sec,2020-21,Gross Enrolment Ratio (GER) by Gender and Level of school education | Gross Enrolment Ratio (GER) – All Social Groups | Secondary (9-10) | Total
+ger_sec,2021-22,Gross Enrolment Ratio (GER) by Gender and Level of school education | Gross Enrolment Ratio (GER) – All Social Groups | Secondary (9-10) | Total
+dropout_sec,2019-20,Dropout Rate by level of school education and gender | Dropout Rate | Secondary (9-10) | Total
+dropout_sec,2020-21,Dropout Rate by level of education and gender | Dropout Rate | Secondary (9-10) | Total
+dropout_sec,2021-22,Dropout Rate by level of education and gender | Dropout Rate | Secondary (9-10) | Total
+transition_sec_hs,2019-20,Transition Rate by level of education and gender | Transition Rate | Secondary to Higher Secondary (10 to 11) | Total
+transition_sec_hs,2020-21,Transition Rate by level of education and gender | Transition Rate | Secondary to Higher Secondary (10 to 11) | Total
+transition_sec_hs,2021-22,Transition Rate by level of education and gender | Transition Rate | Secondary to Higher Secondary (10 to 11) | Total
+ptr_sec,2019-20,Pupil Teacher Ratio (PTR) by level of school education | Pupil Teacher Ratio (PTR) | Secondary (9-10)
+ptr_sec,2020-21,Pupil Teacher Ratio (PTR) by level of school education | Pupil Teacher Ratio (PTR) | Secondary (9-10)
+ptr_sec,2021-22,Pupil Teacher Ratio (PTR) by level of school education | Pupil Teacher Ratio (PTR) | Secondary (9-10)
+elec,2019-20,Number of schools by management | % of Schools with functional electricity connection | All manage ment
+elec,2020-21,Percentage of schools by management and availability of electricity and functional electricity | % of Schools with functional electricity connection | All management
+elec,2021-22,Percentage of schools by management and availability of electricity and functional electricity | Percentage of Schools with functional electricity connection | All management
+water,2019-20,Number of schools by management | % of Schools with functional drinking water facility | All manage ment
+water,2020-21,Percentage of schools by management and availability of drinking water and functional drinking water | % of Schools with functional drinking water facility | All management
+water,2021-22,Percentage of schools by management and availability of drinking water and functional drinking water | Percentage of Schools with functional drinking water facility | All management
+girls_toilet,2019-20,Number of schools by management | % of Girls’ and Co-educational Schools with functional girl’s toilet facility | All manage ment
+girls_toilet,2020-21,Percentage of schools by management and availability of girl’s toilet and functional girl’s toilet | % of Girls’ and Co-educational Schools with functional girl’s toilet facility | All management
+girls_toilet,2021-22,Percentage of schools by management and availability of girl’s toilet and functional girl’s toilet | Percentage of Girls’ and Co-educational Schools with functional girl’s toilet facility | All management
+computer,2019-20,Number of schools by management and availability of computer facility | % of Schools with computer facility | All manage ment
+computer,2020-21,Number of schools by management and availability of computer facility | % of Schools with computer facility | All manage ment
+computer,2021-22,Number of schools by management and availability of computer facility | Percentage of Schools with computer facility | All manage ment
+internet,2019-20,Number of schools by management and availability of internet facility | % of Schools with internet facility available | All manage ment
+internet,2020-21,Number of schools by management and availability of internet facility | % of Schools with internet facility available | All manage ment
+internet,2021-22,Number of schools by management and availability of internet facility | Percentage of Schools with internet facility available | All manage ment
+handwash,2019-20,Number of schools by management and availability of hand wash facility | % of Schools with hand wash facility | All manage ment | (12)
+handwash,2020-21,Number of schools by management and availability of hand wash facility | % of Schools with hand wash facility | All manag ement
+handwash,2021-22,Number of schools by management and availability of hand wash facility | Percentage of Schools with hand wash facility | All manag ement
+enrolment_total,2019-20,Enrolment of students by school management and level of school education | Enrolment – all types of management | Total (Pre-primary to 12)
+enrolment_total,2020-21,Enrolment of students by school management and level of school education | Total (Pre-primary to 12)
+enrolment_total,2021-22,"Enrolment of students by school management and level of school education | Table 5.1: Enrolment of students by school management and level of school education, 2021-22"

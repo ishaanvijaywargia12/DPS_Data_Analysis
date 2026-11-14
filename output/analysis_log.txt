@@ -1,0 +1,101 @@
+- The project is out-of-sync -- use `renv::status()` for details.
+analysis panel: 108 state-years; 36 states/UTs; 3 years
+
+== Regression main spec (2021-22, n= 36 )
+# A tibble: 12 × 8
+   outcome           term                     estimate se_robust   p_robust        p_ols   ci_low  ci_high
+   <chr>             <chr>                       <dbl>     <dbl>      <dbl>        <dbl>    <dbl>    <dbl>
+ 1 ger_sec           (Intercept)               63.08    14.04    0.00008599 0.000003925  39.96    86.21   
+ 2 ger_sec           dps_per_million_students   0.5717   1.292   0.6611     0.6777       -2.205    3.348  
+ 3 ger_sec           ptr_sec                   -0.1591   0.2668  0.5550     0.4805       -0.6132   0.2950 
+ 4 ger_sec           infra_index                0.2567   0.1803  0.1642     0.07312      -0.02548  0.5390 
+ 5 dropout_sec       (Intercept)               21.59     5.673   0.0006013  0.0002301    10.99    32.20   
+ 6 dropout_sec       dps_per_million_students   0.1891   0.6779  0.7820     0.7641       -1.084    1.462  
+ 7 dropout_sec       ptr_sec                    0.2344   0.08122 0.006931   0.02854       0.02622  0.4426 
+ 8 dropout_sec       infra_index               -0.1924   0.06347 0.004796   0.004829     -0.3218  -0.06299
+ 9 transition_sec_hs (Intercept)               61.71    11.93    0.00001208 0.0000006328 41.39    82.03   
+10 transition_sec_hs dps_per_million_students   0.5702   1.083   0.6022     0.6372       -1.869    3.010  
+11 transition_sec_hs ptr_sec                   -0.4978   0.1425  0.001422   0.01610      -0.8968  -0.09875
+12 transition_sec_hs infra_index                0.3790   0.1331  0.007622   0.003886      0.1310   0.6269 
+# A tibble: 3 × 11
+  outcome           spec      n     r2  adj_r2      f_p shapiro_p breusch_pagan_p max_vif max_cooks n_cooks_gt_4n
+  <chr>             <chr> <int>  <dbl>   <dbl>    <dbl>     <dbl>           <dbl>   <dbl>     <dbl>         <int>
+1 ger_sec           main     36 0.1203 0.03787 0.2441      0.6116          0.6031   1.045    0.2185             5
+2 dropout_sec       main     36 0.3029 0.2375  0.008417    0.2854          0.8612   1.045    0.1564             1
+3 transition_sec_hs main     36 0.3463 0.2850  0.003180    0.7431          0.9045   1.045    0.1831             1
+# A tibble: 3 × 4
+  outcome           estimate p_robust p_holm
+  <chr>                <dbl>    <dbl>  <dbl>
+1 ger_sec             0.5717   0.6611      1
+2 dropout_sec         0.1891   0.7820      1
+3 transition_sec_hs   0.5702   0.6022      1
+
+== Sensitivity: DPS coefficient
+# A tibble: 9 × 5
+  outcome           spec                                          n estimate p_robust
+  <chr>             <chr>                                     <int>    <dbl>    <dbl>
+1 ger_sec           only states with >=1 DPS branch              23  -1.844    0.3843
+2 dropout_sec       only states with >=1 DPS branch              23  -0.2236   0.8522
+3 transition_sec_hs only states with >=1 DPS branch              23   1.629    0.4293
+4 ger_sec           excluding Delhi                              35   0.9060   0.4879
+5 dropout_sec       excluding Delhi                              35   0.1380   0.8442
+6 transition_sec_hs excluding Delhi                              35   0.7297   0.5184
+7 ger_sec           pooled 3 yrs, year FE, state-clustered SE   107   0.4633   0.7494
+8 dropout_sec       pooled 3 yrs, year FE, state-clustered SE   106   0.3680   0.7421
+9 transition_sec_hs pooled 3 yrs, year FE, state-clustered SE   106   0.4116   0.6741
+
+== ANOVA
+# A tibble: 3 × 12
+  outcome               n k_regions      F   df1   df2       p eta_sq shapiro_resid_p levene_p welch_p kruskal_p
+  <chr>             <int>     <int>  <dbl> <dbl> <dbl>   <dbl>  <dbl>           <dbl>    <dbl>   <dbl>     <dbl>
+1 ger_sec              36         6 0.8977     5    30 0.4953  0.1301          0.3310   0.5892  0.3026   0.3684 
+2 dropout_sec          36         6 3.452      5    30 0.01394 0.3652          0.1219   0.4911  0.1165   0.02464
+3 transition_sec_hs    36         6 2.935      5    30 0.02840 0.3285          0.6717   0.2720  0.1757   0.05970
+
+== Tukey (p_adj<0.05)
+# A tibble: 2 × 6
+  pair         diff     lwr    upr    p_adj outcome          
+  <chr>       <dbl>   <dbl>  <dbl>    <dbl> <chr>            
+1 North-East -13.11 -23.69  -2.533 0.008504 dropout_sec      
+2 North-East  26.51   4.977 48.05  0.009074 transition_sec_hs
+
+== Group means
+# A tibble: 18 × 5
+   region         n   mean      sd outcome          
+   <fct>      <int>  <dbl>   <dbl> <chr>            
+ 1 Central        3 72.53   5.006  ger_sec          
+ 2 East           4 75.45  10.76   ger_sec          
+ 3 North          8 86.76  18.03   ger_sec          
+ 4 North-East     8 78.51  10.81   ger_sec          
+ 5 South          8 84.46  13.48   ger_sec          
+ 6 West           5 81.22   7.712  ger_sec          
+ 7 Central        3  9.833  0.2309 dropout_sec      
+ 8 East           4 18.77   7.439  dropout_sec      
+ 9 North          8  5.662  5.133  dropout_sec      
+10 North-East     8 13.08   6.679  dropout_sec      
+11 South          8  8.25   5.857  dropout_sec      
+12 West           5 10.96   4.026  dropout_sec      
+13 Central        3 85.67   4.649  transition_sec_hs
+14 East           4 67.88  16.59   transition_sec_hs
+15 North          8 94.39  10.51   transition_sec_hs
+16 North-East     8 81.66  13.17   transition_sec_hs
+17 South          8 84.55  11.53   transition_sec_hs
+18 West           5 83.04   7.455  transition_sec_hs
+
+== Trends: top 5 improving
+# A tibble: 5 × 7
+  state      region n_years first  last slope outcome
+  <chr>      <chr>    <int> <dbl> <dbl> <dbl> <chr>  
+1 Karnataka  South        3  86.4  94.7 4.150 ger_sec
+2 Jharkhand  East         3  60.7  68.4 3.850 ger_sec
+3 Bihar      East         3  58.5  64.9 3.200 ger_sec
+4 Telangana  South        3  88    94.1 3.050 ger_sec
+5 Tamil Nadu South        3  90.5  95.6 2.550 ger_sec
+# A tibble: 5 × 7
+  state                                    region     n_years first  last   slope outcome    
+  <chr>                                    <chr>        <int> <dbl> <dbl>   <dbl> <chr>      
+1 Dadra and Nagar Haveli and Daman and Diu West             2  22.4   9.5 -12.90  dropout_sec
+2 Arunachal Pradesh                        North-East       3  34.3  11.7 -11.30  dropout_sec
+3 Tripura                                  North-East       3  26.7   8.3  -9.200 dropout_sec
+4 Madhya Pradesh                           Central          3  23.2  10.1  -6.550 dropout_sec
+5 Assam                                    North-East       3  32.3  20.3  -6.000 dropout_sec

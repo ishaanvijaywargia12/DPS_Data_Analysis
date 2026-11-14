@@ -1,7 +1,7 @@
 step,n,detail
 duplicate state rows inside one table column dropped (first kept),49,mostly repeated 'India' total rows in 2021-22 sub-tables
-indicators disambiguated with table id (same title+header in several tables of a year),57,see indicator labels with [Table x.y]
+indicators disambiguated with table id (same title+header in several tables of a year),69,see indicator labels with [Table x.y]
 "remaining duplicate (year, indicator, state) rows dropped (first kept)",0,identical title+header+table across pages
 non-numeric / empty state-row cells dropped,1200,"e.g. '#', '-', stray header text"
-2019-20 DNH + Daman & Diu: count indicators summed into merged UT,797,
+2019-20 DNH + Daman & Diu: count indicators summed into merged UT,861,
 2019-20 DNH / Daman & Diu rows replaced (ratio indicators left missing for merged UT),2388,
