@@ -12,6 +12,8 @@ A reproducible R pipeline that scrapes **UDISE+ 2019-20 to 2021-22** for **36 st
 - **Infrastructure and staffing do relate to outcomes:** a higher infrastructure index goes with lower dropout (robust p = 0.005) and higher transition (p = 0.008); a higher secondary PTR goes with higher dropout (p = 0.007).
 - **Regions differ in dropout** (one-way ANOVA p = 0.014; Tukey: North vs East), but the result is fragile (Welch p = 0.12).
 
+**Dashboard:** `app/` is an R Shiny dashboard (overview map, state explorer, comparisons, interactive regression/ANOVA, data download) over the same data; run it with `Rscript -e 'shiny::runApp("app")'`. Tests: `NOT_CRAN=true Rscript tests/run_tests.R`.
+
 Details, limitations and every number's provenance: [`RESULTS.md`](RESULTS.md).
 
 ## Run it

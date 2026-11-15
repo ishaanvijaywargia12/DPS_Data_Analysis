@@ -8,3 +8,4 @@ committed regression specs reproducible in the Model tab: 4 specs x 3 outcomes
 lines of app code (app.R + app/R): 622 
 app data bundle size (MB): 1.49 
 manifest: packages 84 files 14 
+max abs diff, 12 committed regression fits (estimate, robust SE, robust p, OLS p): 1.01e-13 

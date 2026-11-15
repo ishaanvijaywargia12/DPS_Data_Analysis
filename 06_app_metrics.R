@@ -18,3 +18,7 @@ cat("committed regression specs reproducible in the Model tab:", n_distinct(D$re
 cat("lines of app code (app.R + app/R):", sum(lengths(lapply(c("app/app.R", list.files("app/R", full.names = TRUE)), readLines))), "\n")
 cat("app data bundle size (MB):", round(sum(file.info(list.files("app/data", recursive = TRUE, full.names = TRUE))$size) / 1e6, 2), "\n")
 m <- jsonlite::read_json("app/manifest.json"); cat("manifest: packages", length(m$packages), "files", length(m$files), "\n")
+mx <- 0
+for (o in names(MODEL_OUTCOMES)) for (a in list(list(), list(only_dps_states = TRUE), list(exclude_delhi = TRUE), list(sample = POOLED))) {
+  r <- do.call(fit_model, c(list(D$panel, o, DEFAULT_PREDICTORS), a)); mx <- max(mx, compare_with_reference(r, D$ref$coefs)$max_abs_diff) }
+cat("max abs diff, 12 committed regression fits (estimate, robust SE, robust p, OLS p):", signif(mx, 3), "\n")
