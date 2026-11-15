@@ -1,0 +1,5 @@
+              file test_that_blocks expectations failed skipped errors
+1 test-app-smoke.R                1           16      0       0      0
+2 test-data-prep.R                8           42      0       0      0
+3    test-models.R                8          244      0       0      0
+TOTAL test_that blocks: 17 | expectations: 302 | failed: 0 | skipped: 0 | errors: 0 

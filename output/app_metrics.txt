@@ -1,0 +1,10 @@
+top-level tabs: 5 | sub-tabs (Compare, Model): 4 
+interactive plot outputs (renderPlotly): 7 | DT tables (renderDT): 8 
+indicators selectable: 134 (core 14 + extended UDISE+ rate series 120 )
+states/UTs: 36 | years: 3 | state-year-indicator values in dashboard (incl. national): 14720 | of which state-level: 14318 
+analysis panel rows: 108 | DPS branches: 177 | model predictors: 9 | outcomes: 3 
+Data tab datasets: 4 | rows: 108 / 14720 / 177 / 155779 
+committed regression specs reproducible in the Model tab: 4 specs x 3 outcomes
+lines of app code (app.R + app/R): 622 
+app data bundle size (MB): 1.49 
+manifest: packages 84 files 14 

@@ -1,0 +1,178 @@
+School_Name,state,Website,source
+DPS PATNA,Bihar,http://www.dpspatna.com/,scraped
+DPS PATNA EAST,Bihar,http://www.dpspatnaeast.com/,scraped
+DPS CHANDIGARH,Chandigarh,https://www.dpschd.com/,scraped
+"DPS ATAL NAGAR, NAVA RAIPUR",Chhattisgarh,https://www.dpsnavaraipur.in/,scraped
+DPS BALCO KORBA,Chhattisgarh,http://www.dpsbalco.com/,scraped
+DPS BHILAI,Chhattisgarh,http://www.dpsbhilai.in/,scraped
+DPS BILASPUR,Chhattisgarh,https://www.dpsbilaspur.com/,scraped
+DPS DURG,Chhattisgarh,http://www.dpsdurg.com/,scraped
+DPS KORBA,Chhattisgarh,http://www.dpskorba.in/,scraped
+DPS RAIPUR,Chhattisgarh,http://www.dpsraipur.com/,scraped
+DPS AHMEDABAD,Gujarat,http://www.calorxdps.org/,scraped
+DPS AHMEDABAD EAST,Gujarat,http://www.calorxdpseast.com/,scraped
+DPS Anand,Gujarat,https://dpsanand.com,scraped
+DPS Bharuch,Gujarat,www.dpsbharuch.com,scraped
+DPS Bharuch,Gujarat,www.dpsbharuch.com,legacy_csv
+DPS GANDHIDHAM,Gujarat,http://www.dpsgandhidham.org/,scraped
+DPS GANDHINAGAR,Gujarat,http://www.dps-gandhinagar.com/,scraped
+DPS GODHRA,Gujarat,NA,scraped
+"DPS HARNI, VADODARA",Gujarat,http://www.dpsharni.com/,scraped
+DPS Jamnagar,Gujarat,http://www.dpsjamnagar.edu.in/,scraped
+DPS SURAT,Gujarat,http://www.dpssurat.net/,scraped
+DPS TAPI SURAT,Gujarat,http://www.dpstapi.net/,scraped
+DPS VADODARA,Gujarat,http://www.dpsvadodara.com/,scraped
+DPS VAPI,Gujarat,https://www.dpsvapi.net/,scraped
+DPS Greater Faridabad,Haryana,http://www.dpsgfaridabad.com/,scraped
+DPS GURGAON,Haryana,http://dpsgurgaon.org/,scraped
+DPS HISAR,Haryana,http://www.dps-hisar.in/,scraped
+"DPS International Sector -50, Gurgaon",Haryana,http://www.dpsiedge.edu.in/,scraped
+DPS Kaithal,Haryana,http://www.dpskaithal.org.in/,scraped
+DPS KARNAL,Haryana,http://www.dpskarnal.com/,scraped
+DPS Mahender Garh,Haryana,http://www.dpsmahendrgarh.com/,scraped
+DPS MARUTI KUNJ,Haryana,http://www.dpsmarutikunj.org/,scraped
+DPS PALWAL,Haryana,http://www.dpspalwal.edu.in/,scraped
+DPS REWARI,Haryana,http://www.dpsrewari.com/,scraped
+"DPS Sector 84, Gurugram",Haryana,http://dpsgurugram84.com/,scraped
+"DPS Sector 102, Dwarka Expressway, Gurgaon",Haryana,http://www.dpsgurgaon.in/,scraped
+DPS Sikri (Ballabhgarh),Haryana,http://www.dpsballabgarh.edu.in/,scraped
+"DPS SUSHANT LOK, GURGAON",Haryana,http://www.dpssl.net/,scraped
+DPS YAMUNA NAGAR,Haryana,http://www.dpsynr.com/,scraped
+DPS MANALI,Himachal Pradesh,http://www.dpsmanali.in/,scraped
+DPS SHIMLA,Himachal Pradesh,https://dpsshimla.com/,scraped
+DPS ANANTNAG,Jammu and Kashmir,http://www.dpsanantnag.co.in/,scraped
+DPS BARAMULLA,Jammu and Kashmir,http://www.dpsbaramulla.net/,scraped
+DPS BUDGAM,Jammu and Kashmir,http://www.dpsbudgam.com/,scraped
+DPS JAMMU,Jammu and Kashmir,http://www.dpsjammu.com/,scraped
+DPS Kathua,Jammu and Kashmir,http://www.dpskathua.com,scraped
+DPS KATRA,Jammu and Kashmir,http://www.dpskatra.in,scraped
+DPS LEH,Jammu and Kashmir,http://www.dpsleh.com/,scraped
+DPS Nagbani,Jammu and Kashmir,http://www.dpsnagbani.com/,scraped
+DPS RAJOURI,Jammu and Kashmir,NA,scraped
+DPS SRINAGAR,Jammu and Kashmir,http://www.dpssrinagar.com/,scraped
+DPS UDHAMPUR,Jammu and Kashmir,http://www.dpsudhampur.in,scraped
+DPS DHANBAD,Jharkhand,http://www.dpsdhanbad.net/,scraped
+DPS Hazaribagh,Jharkhand,http://www.dpshazaribag.in/,scraped
+"DPS Chas, Bokaro (Mouza – Khamarbendi Bokaro)",Jharkhand,http://www.dpschasbokaro.com,scraped
+DPS RANCHI,Jharkhand,http://www.dpsranchi.com,scraped
+DPS BANGALORE- EAST,Karnataka,http://east.dpsbangalore.edu.in,scraped
+DPS BANGALORE – NORTH,Karnataka,http://east.dpsbangalore.edu.in/,scraped
+DPS BANGALORE - SOUTH,Karnataka,http://www.dpsbangalore.net/,scraped
+DPS BANGALORE WEST,Karnataka,#,scraped
+"DPS Electronic City, Bangalore",Karnataka,http://www.dpsecity.com/,scraped
+DPS MANGALORE,Karnataka,www.dpsmrpl.com,scraped
+DPS Mysore,Karnataka,http://dpsmysore.co.in/,scraped
+DPS VIJAYAPURA,Karnataka,http://www.dpsvijayapura.co.in/,scraped
+DPS Whitefield Bangalore,Karnataka,dpswhitefield.org,scraped
+DPS KOLLAM,Kerala,http://dpskollam.com/,scraped
+"DPS Chhatarpur, Khajuraho Highway",Madhya Pradesh,http://www.dpschhatarpur.org/,scraped
+DPS Chhindwada,Madhya Pradesh,NA,scraped
+DPS GWALIOR,Madhya Pradesh,http://www.dpsgwalior.com,scraped
+DPS INDORE,Madhya Pradesh,NA,scraped
+DPS JABALPUR - SANSKARDHANI,Madhya Pradesh,#,scraped
+DPS NIGAHI,Madhya Pradesh,http://www.dpsnigahi.org/,scraped
+DPS RAU INDORE,Madhya Pradesh,http://www.dpsrau.org/,scraped
+DPS UJJAIN,Madhya Pradesh,http://dpsujjain.org//,scraped
+DPS VIJAIPUR,Madhya Pradesh,http://www.dpsvijaipur.com/,scraped
+DPS VINDHYANAGAR,Madhya Pradesh,http://dpsvindhyanagar.edu.in,scraped
+DPS Amravati,Maharashtra,http://www.dpsamravati.com,scraped
+DPS HINJAWADI,Maharashtra,https://www.dpshinjawadi.com/,scraped
+"DPS Kamptee Road, Nagpur",Maharashtra,http://www.dpsnagpurcity.com/,scraped
+"DPS Lava, Nagpur",Maharashtra,http://www.dpsnagpurcity.com/,scraped
+DPS Mihan,Maharashtra,http://www.dpsmihan.com,scraped
+DPS Nasik,Maharashtra,http://www.dpsnashik.com/,scraped
+DPS Panvel,Maharashtra,http://www.dpspanvel.com/,scraped
+DPS PUNE,Maharashtra,http://www.dpspune.com/,scraped
+DPS KHANAPARA,Meghalaya,http://www.dpskhanapara.com/,scraped
+DPS DIMAPUR,Nagaland,http://dpsdimapur.org/,scraped
+DPS DAMANJODI,Odisha,http://www.dpsdamanjodi.com/,scraped
+DPS Dhenkanal,Odisha,http://www.dpsdhenkanal.com/,scraped
+DPS NALCO NAGAR,Odisha,http://dpsnalconagar.org/,scraped
+DPS PARADIP REFINARY,Odisha,http://dpsparadip.edu.in/,scraped
+DPS ROURKELA,Odisha,http://www.dpsrkl.in,scraped
+DPS Abohar,Punjab,http://www.dps.edu.in/,scraped
+DPS AMRITSAR,Punjab,http://www.dpsasr.com/,scraped
+DPS BATHINDA,Punjab,http://www.dpsbathinda.com,scraped
+DPS Ferozepur,Punjab,http://www.dpsferozepur.com/,scraped
+DPS Jalandhar,Punjab,http://www.dpsjalandhar.com/,scraped
+DPS Khanna,Punjab,http://www.dpskhanna.com/,scraped
+DPS LUDHIANA,Punjab,http://www.dpsludhiana.com/,scraped
+DPS Mohali,Punjab,http://www.dpsmohali.com/,scraped
+DPS Pathankot,Punjab,http://www.dpspathankot.com/,scraped
+DPS Patiala,Punjab,http://www.dpsmohali.com/,scraped
+DPS Rajpura,Punjab,http://dpsrajpura.com,scraped
+DPS Sangrur,Punjab,http://www.dpssangrur.com/,scraped
+DPS ABU ROAD,Rajasthan,http://dpsaburoad.com,scraped
+DPS JODHPUR,Rajasthan,http://www.dpsjodhpur.in/,scraped
+DPS Kota,Rajasthan,http://dpskota.com/,scraped
+"DPS Pali Road, Jodhpur",Rajasthan,http://dpsjodhpur.org/,scraped
+DPS JAIPUR,Rajasthan,https://www.dpsjaipur.com/,scraped
+DPS UDAIPUR,Rajasthan,https://www.dpsudaipur.com,scraped
+DPS GANGTOK Commencing from 2025,Sikkim,https://dpsgangtok.com/,scraped
+DPS Coimbatore,Tamil Nadu,https://www.dpscoimbatore.com,scraped
+"DPS Ghatkesar, Hyderabad East",Telangana,https://www.dpsghatkesar.org.in/,scraped
+DPS HYDERABAD,Telangana,http://www.dpshyderabad.com/,scraped
+DPS KOLLUR,Telangana,https://dpskollur.in/home/,scraped
+"DPS MAHENDRA HILLS, SECUNDERABAD",Telangana,#,scraped
+DPS Miyapur Hyderabad,Telangana,http://www.dpsmiyapur.com/,scraped
+DPS Nadergul Hyderabad,Telangana,http://www.dpsnadergul.in/,scraped
+"DPS NACHARAM CAMPUS, SECUNDERABAD",Telangana,http://www.dpssecunderabad.in/,scraped
+"DPS SAINIKPURI, SECUNDERABAD",Telangana,http://www.dps-secunderabad.in/,scraped
+DPS SHAMSHABAD,Telangana,#,scraped
+DPS JAFFERGUDA,Telangana,http://dpsjafferguda.com/,scraped
+DPS Warangal,Telangana,http://www.dpswarangal.in,scraped
+DPS DEHRADUN,Uttarakhand,http://www.dpsdehradun.in/,scraped
+DPS Haldwani,Uttarakhand,http://www.dpshld.com/,scraped
+DPS Kashipur,Uttarakhand,http://www.dpskashipur.edu.in/,scraped
+DPS PHERUPUR,Uttarakhand,http://www.dpspherupur.com/,scraped
+"DPS RANIPUR, HARDWAR",Uttarakhand,http://www.dpshardwar.com/,scraped
+"DPS Daulatpur, Haridwar",Uttarakhand,http://www.dpsdaulatpur.com/,scraped
+DPS Rishikesh,Uttarakhand,http://www.dpsrishikesh.com,scraped
+DPS Roorkee,Uttarakhand,http://www.dpsroorkee.com/,scraped
+DPS Rudrapur,Uttarakhand,http://www.dpsrudrapur.com,scraped
+DPS VIKASNAGAR,Uttarakhand,http://www.dps.ac.in/,scraped
+DPS AGRA,Uttar Pradesh,http://www.dps.ac.in/,scraped
+DPS ALIGARH,Uttar Pradesh,http://www.dpsaligarh.org/,scraped
+DPS PRAYAGRAJ,Uttar Pradesh,http://www.dpsallahabad.com/,scraped
+DPS Azaad Nagar Kanpur,Uttar Pradesh,http://www.dpsazaadnagar.com/,scraped
+DPS BADAUN,Uttar Pradesh,http://www.dpsbudaun.com,scraped
+DPS BAREILLY,Uttar Pradesh,NA,scraped
+DPS Barra Kanpur South,Uttar Pradesh,http://www.dpsbarra.com/,scraped
+DPS BIJNOR,Uttar Pradesh,http://www.dpsbijnor.com/,scraped
+"DPS Civil Lines, Aligarh",Uttar Pradesh,http://www.dpsclalg.org/,scraped
+DPS DADRI,Uttar Pradesh,http://www.dpsvndadri.com/,scraped
+DPS DEOBAND,Uttar Pradesh,http://www.dpsdeoband.com,scraped
+DPS ETAH,Uttar Pradesh,http://www.dpsetah.com/,scraped
+"DPS GOMTI NAGAR EXTENSION, LUCKNOW",Uttar Pradesh,http://www.dpsgomtinagar.com/,scraped
+DPS GORAKHPUR,Uttar Pradesh,https://www.dpsgorakhpur.co.in/,scraped
+DPS HAPUR,Uttar Pradesh,http://www.dpshapur.com/,scraped
+DPS Hathras,Uttar Pradesh,http://www.dpshathras.org/,scraped
+DPS LUCKNOW-INDIRA NAGAR,Uttar Pradesh,http://www.dpsindiranagar.com/,scraped
+DPS INDIRAPURAM,Uttar Pradesh,http://www.dpsindirapuram.com/,scraped
+DPS Jankipuram,Uttar Pradesh,http://www.dpsjankipuram.com/,scraped
+DPS Jhansi,Uttar Pradesh,http://www.dpsjhansi.in/,scraped
+DPS KASHI,Uttar Pradesh,http://www.dpskashi.com/,scraped
+DPS LUCKNOW - ELDECO,Uttar Pradesh,http://www.dpseldeco.com/,scraped
+DPS MATHURA,Uttar Pradesh,http://www.dpsmathura.edu.in/,scraped
+DPS MATHURA REFINERY,Uttar Pradesh,http://www.dpsmrn.org/,scraped
+DPS Modinagar,Uttar Pradesh,http://www.dpsmodinagar.com,scraped
+DPS MEERUT,Uttar Pradesh,http://www.dpsmeerut.in,scraped
+DPS PILIBHIT,Uttar Pradesh,NA,scraped
+DPS Rajnagar,Uttar Pradesh,http://www.dps.ind.in/,scraped
+DPS Rajnagar Extension (Ghaziabad),Uttar Pradesh,http://www.dpsrnext.com/,scraped
+DPS Saharanpur,Uttar Pradesh,http://www.dpssaharanpur.com/,scraped
+"DPS SIDDHARTHA VIHAR, GHAZIABAD",Uttar Pradesh,https://www.dpssv.in/,scraped
+DPS Shikohabad,Uttar Pradesh,www.shikohabaddps.in/,scraped
+"DPS Sector -132, Expressway, Gautam Buddh Nagar""",Uttar Pradesh,https://www.dps-gbn.org/,scraped
+DPS Dooars Ethelbari,West Bengal,http://www.dpsdooars.com/,scraped
+DPS Fulbari Jalpaiguri (Commencing 2018),West Bengal,https://www.dpsfulbarisiliguri.com/,scraped
+DPS Howrah (Domjur),West Bengal,https://www.dpshowrah.in/,scraped
+DPS Asansol,West Bengal,http://www.dpsasansol.com/,scraped
+"DPS BARASAT, KOLKATA",West Bengal,http://www.dpsmbarasat.in/,scraped
+DPS Durgapur,West Bengal,https://www.dpsdurgapur.com/,scraped
+"DPS Joka, Kolkata",West Bengal,http://www.dpsjoka.com/,scraped
+DPS KOLKATA - MEGACITY,West Bengal,http://www.dpsmegacity.in/,scraped
+DPS KOLKATA - NEWTOWN,West Bengal,http://www.dpsnewtownkolkata.com/,scraped
+DPS KOLKATA - RUBY PARK,West Bengal,https://www.dpskolkata.com/,scraped
+DPS RAMPURHAT,West Bengal,https://www.dpsrampurhat.org/,scraped
+DPS SILIGURI,West Bengal,http://www.dpssiliguri.com/,scraped
