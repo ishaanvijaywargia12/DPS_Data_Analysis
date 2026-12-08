@@ -4,3 +4,6 @@ renv/staging/
 .Rproj.user/
 *_files/
 .quarto/
+.Rhistory
+.RData
+.Ruserdata
