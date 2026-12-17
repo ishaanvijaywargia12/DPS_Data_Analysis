@@ -6,6 +6,8 @@ A reproducible R pipeline that scrapes three years of Indian school statistics (
 
 ![DPS density and dropout by state](figures/readme_maps.png)
 
+**Read the report: https://ishaanvijaywargia12.github.io/DPS_Data_Analysis/**
+
 ## Highlights
 
 - **395 UDISE+ tables parsed with 0 failures** into a tidy panel of 151,571 state-year-indicator values and 3,021 indicator series (234 defined identically in all 3 years).
@@ -121,7 +123,7 @@ Recorded in [output/test_results.txt](output/test_results.txt). The model tests 
 - **"3,021 series" overstates distinct concepts:** most are one measure split by gender, level, management or age group.
 - **Regions** are a six-zone grouping chosen for this project, not an official one, and the ANOVA results are fragile.
 - **Trends** are straight lines through three points that span COVID-19.
-- **Not published yet.** The report and dashboard run locally only; the dashboard has a deployment manifest (`app/manifest.json`) but has not been deployed. No CI.
+- **The dashboard is not hosted.** The report is published; the Shiny dashboard runs locally and has a deployment manifest (`app/manifest.json`). No CI.
 
 ## Repository layout
 
